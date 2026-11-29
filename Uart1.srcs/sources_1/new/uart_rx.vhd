@@ -118,7 +118,7 @@ begin
 		elsif (rising_edge(clk_rx_p)) then
 			case rx_state_s is
 				when IDLE =>
-					if (valid_p = '1' and ready_p = '1') then
+					if (valid_p = '1' AND ready_p = '1') then
 						valid_p <= '0';
 					end if;
 					if (falling_edge(rx_serial_p)) then

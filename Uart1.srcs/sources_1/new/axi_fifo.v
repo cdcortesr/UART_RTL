@@ -7,7 +7,7 @@
 
 `timescale 1ns / 1ps
 
-module axi_fifo_tx #(
+module axi_fifo #(
     parameter C_S_AXI_ADDR_WIDTH = 6,
     parameter C_S_AXI_DATA_WIDTH = 32,
     parameter data_bits_g = 8   // Number of data bits

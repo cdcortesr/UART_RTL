@@ -67,7 +67,7 @@ module axi_uart_tb(
         .rx_tick(rx_tick)
     );
 
-    axi_fifo_tx fifo
+    axi_fifo fifo
     (
         .s_axi_aclk(s_axi_aclk),
         .s_axi_aresetn(s_axi_aresetn),
@@ -161,7 +161,6 @@ module axi_uart_tb(
 
     initial begin
         s_axi_aclk = 0;
-        int_clk = 0;
     end
     integer i;
     initial begin
