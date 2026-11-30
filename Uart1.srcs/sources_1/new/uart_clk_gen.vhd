@@ -20,22 +20,6 @@
 
 
 
-
-package oversample_pkg is
-    type oversample_t is (x8, x16);
-	function to_real(o : oversample_t) return real;
-end package oversample_pkg;
-
-package body oversample_pkg is
-	function to_real(o : oversample_t) return real is
-    begin
-        case o is
-            when X8  => return 8.0;
-            when X16 => return 16.0;
-        end case;
-    end function;
-end package body oversample_pkg;
-
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
@@ -63,8 +47,7 @@ use work.oversample_pkg.ALL;
 entity uart_clk_gen is
     generic (
         BAUD_RATE	: integer := 115_200;		-- Target baud rate
-        MASTER_CLOCK: integer := 36_000_000;	-- System clock frequency: 36Mhz
-		OVERSAMPLE	: oversample_t := x16		-- x16 rx ticks per bit
+        MASTER_CLOCK: integer := 36_000_000	-- System clock frequency: 36Mhz
     );
     Port (
 		in_clk 	: in STD_LOGIC;
@@ -75,6 +58,7 @@ entity uart_clk_gen is
 end uart_clk_gen; 
 
 architecture Behavioral of uart_clk_gen is
+	constant 	OVERSAMPLE	: oversample_t := x16;		-- x16 rx ticks per bit
 	
 	-- Numerically Controlled Oscillator 
 	constant ratio_tx : real := real(MASTER_CLOCK)/real(BAUD_RATE);	

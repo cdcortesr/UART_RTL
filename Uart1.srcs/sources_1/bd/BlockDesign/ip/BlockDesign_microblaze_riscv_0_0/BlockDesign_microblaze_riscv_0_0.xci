@@ -1,11 +1,11 @@
 {
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
-    "xci_name": "design_1_microblaze_riscv_0_0",
+    "xci_name": "BlockDesign_microblaze_riscv_0_0",
     "cell_name": "microblaze_riscv_0",
     "component_reference": "xilinx.com:ip:microblaze_riscv:1.0",
     "ip_revision": "7",
-    "gen_directory": "../../../../../../Uart1.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0",
+    "gen_directory": "../../../../../../Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0",
     "parameters": {
       "component_parameters": {
         "C_FREQ": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -46,7 +46,7 @@
         "C_M_AXI_IP_THREAD_ID_WIDTH": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_M_AXI_IP_DATA_WIDTH": [ { "value": "32", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_M_AXI_IP_ADDR_WIDTH": [ { "value": "32", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_I_AXI": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_I_AXI": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_IP_AXI_MON": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_IC_AXI_MON": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_I_LMB": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -56,7 +56,7 @@
         "C_S_AXI": [ { "value": "0", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_TRACE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_LOCKSTEP_SELECT": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_ENABLE_DISCRETE_PORTS": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_ENABLE_DISCRETE_PORTS": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_M_AXI_DC_USER_SIGNALS": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_M_AXI_IC_USER_SIGNALS": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "G_TEMPLATE_LIST": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -245,7 +245,7 @@
         "C_S15_AXIS_DATA_WIDTH": [ { "value": "32", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_ICACHE_BASEADDR": [ { "value": "0x0000000000000000", "value_permission": "bd_and_user", "resolve_type": "user", "format": "bitString", "enabled": false, "usage": "all" } ],
         "C_ICACHE_HIGHADDR": [ { "value": "0x000000003fffffff", "value_permission": "bd_and_user", "resolve_type": "user", "format": "bitString", "enabled": false, "usage": "all" } ],
-        "C_USE_ICACHE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_ICACHE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_ICACHE_BYTE_SIZE": [ { "value": "8192", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_ICACHE_LINE_LEN": [ { "value": "4", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_ICACHE_VICTIMS": [ { "value": "0", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
@@ -262,7 +262,7 @@
         "C_M_AXI_IC_USER_VALUE": [ { "value": "31", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_DCACHE_BASEADDR": [ { "value": "0x0000000000000000", "value_permission": "bd_and_user", "resolve_type": "user", "format": "bitString", "enabled": false, "usage": "all" } ],
         "C_DCACHE_HIGHADDR": [ { "value": "0x000000003fffffff", "value_permission": "bd_and_user", "resolve_type": "user", "format": "bitString", "enabled": false, "usage": "all" } ],
-        "C_USE_DCACHE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_DCACHE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_DCACHE_BYTE_SIZE": [ { "value": "8192", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_DCACHE_LINE_LEN": [ { "value": "4", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_DCACHE_USE_WRITEBACK": [ { "value": "0", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
@@ -286,12 +286,12 @@
         "C_TRAP_ENHANCEMENT": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_SLEEP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_NON_SECURE": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_USE_BARREL": [ { "value": "2", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_BARREL": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_COUNTERS": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_SSTC": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_BRANCH_TARGET_CACHE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_BRANCH_TARGET_CACHE_SIZE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "Component_Name": [ { "value": "design_1_microblaze_riscv_0_0", "resolve_type": "user", "usage": "all" } ]
+        "Component_Name": [ { "value": "BlockDesign_microblaze_riscv_0_0", "resolve_type": "user", "usage": "all" } ]
       },
       "model_parameters": {
         "C_FREQ": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -315,7 +315,7 @@
         "C_PIADDR_SIZE": [ { "value": "32", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_DADDR_SIZE": [ { "value": "32", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_PDADDR_SIZE": [ { "value": "32", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_INSTANCE": [ { "value": "design_1_microblaze_riscv_0_0", "resolve_type": "generated", "usage": "all" } ],
+        "C_INSTANCE": [ { "value": "BlockDesign_microblaze_riscv_0_0", "resolve_type": "generated", "usage": "all" } ],
         "C_AVOID_PRIMITIVES": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_OPTIMIZATION": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_INTERCONNECT": [ { "value": "2", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -446,7 +446,7 @@
         "C_TRAP_ENHANCEMENT": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_USE_SLEEP": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_USE_MMU": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_USE_BARREL": [ { "value": "2", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C_USE_BARREL": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_USE_COUNTERS": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_USE_SSTC": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_USE_BRANCH_TARGET_CACHE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -556,7 +556,7 @@
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
         "IPREVISION": [ { "value": "7" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "../../../../../../Uart1.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "../../ipshared" } ],
         "SWVERSION": [ { "value": "2025.2" } ],
@@ -838,5 +838,5 @@
       }
     }
   },
-  "checksum": "eb7f9487"
+  "checksum": "4d805846"
 }

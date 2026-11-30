@@ -6,31 +6,6 @@
 -- VHDL-2008
 -- ----------------------------------------------------------------------------
 
-package cust_type_pkg is
-	-- FSM States
-	type state is (				
-		IDLE,
-		START,
-		DATA,
-		PARITY,
-		STOP
-	);
-	-- Custom types for limiting parity and oversampling
-	type parity_t is (		
-		ODD,
-		EVEN,
-		MARK,
-		SPACE,
-		NONE
-	);
-	
-	type oversample_t is (
-	   x16,
-	   x8
-	);
-end package cust_type_pkg;
-
-
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
@@ -41,9 +16,7 @@ entity uart_rx is
 	Generic (
 		Stop_b_g 		: natural := 1;
 		flow_ctrl_g		: boolean := false;
-		oversampling_g	: oversample_t := x16;
-		data_bits_g		: integer := 8;
-		parity_g		: parity_t := ODD
+		data_bits_g		: integer := 8
 	);
 	Port (
 		rx_serial_p : in STD_LOGIC;
@@ -54,12 +27,20 @@ entity uart_rx is
 		data_rx_p 	: out STD_LOGIC_VECTOR (data_bits_g -1 downto 0) := (others => '0');
 		-- frame_err_p and parity_err_p communicate errors in the received frame.  
 		-- data_rx_p is communicated independently of the error signals
-		frame_err_p	: out BOOLEAN := FALSE;		-- Active if the stop bit is not HIGH at sampling point
-		parity_err_p: out BOOLEAN := FALSE		-- Both flags get cleared once a new frame is detected
+		frame_err_p	: out STD_LOGIC := '0';		-- Active if the stop bit is not HIGH at sampling point
+		parity_err_p: out STD_LOGIC := '0'		-- Both flags get cleared once a new frame is detected
 	);
 end entity uart_rx;
 
 architecture RTL of uart_rx is
+	signal rx_meta_s	: STD_LOGIC := '0';
+	signal rx_sync_s	: STD_LOGIC := '0';
+	signal rx_prev_s	: STD_LOGIC := '0';
+	signal falling_edge_s : STD_LOGIC := '0';
+	signal valid_aux 	: STD_LOGIC := '0';
+	constant oversampling_g : oversample_t := x16;	-- x16 rx ticks per bit
+	constant parity_g		: parity_t := ODD;
+
 	signal rx_state_s    	: state := IDLE;
 	signal buffer_s			: STD_LOGIC_VECTOR (data_bits_g -1 downto 0) := (others => '0');
 	signal st_detected_s 	: BOOLEAN := FALSE;
@@ -104,29 +85,46 @@ architecture RTL of uart_rx is
 	end function verify_parity;
 	
 begin
+
+	process(valid_aux) begin
+		valid_p <= valid_aux;
+	end process;
+
+	SYNC: process(clk_rx_p)
+	begin
+		if rising_edge(clk_rx_p) then
+			rx_meta_s <= rx_serial_p;
+			rx_sync_s <= rx_meta_s;
+			rx_prev_s <= rx_sync_s;
+		end if;
+	end process;
+
+	falling_edge_s <= rx_prev_s and not rx_sync_s; 
+
+
 	FSM: process(clk_rx_p, rst_n_p)
 	begin
 		if (rst_n_p = '0') then
-			valid_p		<= '0';
+			valid_aux		<= '0';
 			rx_state_s	<= IDLE;
 			buffer_s	<= (others => '0');
 			data_rx_p 	<= (others => '0');
-			frame_err_p 	<= FALSE;
-			parity_err_p	<= FALSE;
+			frame_err_p 	<= '0';
+			parity_err_p	<= '0';
 			st_detected_s 	<= FALSE;
 								
 		elsif (rising_edge(clk_rx_p)) then
 			case rx_state_s is
 				when IDLE =>
-					if (valid_p = '1' AND ready_p = '1') then
-						valid_p <= '0';
+					if (valid_aux = '1' AND ready_p = '1') then
+						valid_aux <= '0';
 					end if;
-					if (falling_edge(rx_serial_p)) then
+					if (falling_edge_s = '1') then
 						-- When start is detected, previous frame signals are cleared		
 						buffer_s	<= (others => '0');
 						data_rx_p 	<= (others => '0');
-						frame_err_p <= FALSE;
-						parity_err_p <= FALSE;
+						frame_err_p <= '0';
+						parity_err_p <= '0';
 						st_detected_s <= TRUE;
 						rx_state_s <= START;
 					end if;
@@ -155,7 +153,7 @@ begin
 					if (half_bit_s = TRUE) then
 						  
 						if (not verify_parity(buffer_s, rx_serial_p))then
-							parity_err_p <= TRUE;
+							parity_err_p <= '1';
 						end if;
 					end if;
 					if (full_bit_s = TRUE) then
@@ -164,11 +162,11 @@ begin
 				when STOP =>
 					if (half_bit_s = TRUE) then
 						if (rx_serial_p = '0')then
-							frame_err_p <= TRUE;
+							frame_err_p <= '1';
 						end if;
 					end if;
 					if (full_bit_s = TRUE) then
-						valid_p <= '1';
+						valid_aux <= '1';
 						data_rx_p <= buffer_s;
 						rx_state_s <= IDLE;	
 						st_detected_s <= FALSE;		-- Set to false so halfbit process stops counting until next frame is detected
