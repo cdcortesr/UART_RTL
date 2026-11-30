@@ -1,13 +1,14 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x48CD506048CD5060",
+      "boundary_crc": "0x1588D40A83325F6C",
       "device": "xc7a12tcsg325-3",
       "gen_directory": "../../../../Uart1.gen/sources_1/bd/BlockDesign",
       "name": "BlockDesign",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2025.2"
+      "tool_version": "2025.2",
+      "validated": "true"
     },
     "design_tree": {
       "uart_rx_0": "",
@@ -16,8 +17,7 @@
       "uart_clk_gen_0": "",
       "microblaze_riscv_0": "",
       "clk_wiz": "",
-      "rst_clk_wiz_100M": "",
-      "clk_wiz_1": ""
+      "rst_clk_wiz_100M": ""
     },
     "ports": {
       "rx_serial_p_0": {
@@ -25,6 +25,46 @@
       },
       "tx_serial_p_0": {
         "direction": "O"
+      },
+      "clk_in1_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "BlockDesign_clk_in1_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "ext_reset_in_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
       }
     },
     "components": {
@@ -48,7 +88,13 @@
             "direction": "I"
           },
           "rst_n_p": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "const_prop"
+              }
+            }
           },
           "ready_p": {
             "direction": "I"
@@ -94,6 +140,10 @@
               "PROTOCOL": {
                 "value": "AXI4LITE",
                 "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
               },
               "ID_WIDTH": {
                 "value": "0",
@@ -178,6 +228,22 @@
               "MAX_BURST_LENGTH": {
                 "value": "1",
                 "value_src": "auto"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              },
+              "NUM_READ_THREADS": {
+                "value": "1",
+                "value_src": "const_prop"
+              },
+              "NUM_WRITE_THREADS": {
+                "value": "1",
+                "value_src": "const_prop"
               }
             },
             "memory_map_ref": "s_axi",
@@ -279,6 +345,18 @@
               "ASSOCIATED_RESET": {
                 "value": "s_axi_aresetn",
                 "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
               }
             }
           },
@@ -341,7 +419,13 @@
             "direction": "I"
           },
           "rst_n_p": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "const_prop"
+              }
+            }
           },
           "data_tx_p": {
             "direction": "I",
@@ -374,7 +458,21 @@
         "ports": {
           "in_clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -507,19 +605,6 @@
         "xci_path": "ip\\BlockDesign_rst_clk_wiz_100M_0\\BlockDesign_rst_clk_wiz_100M_0.xci",
         "inst_hier_path": "rst_clk_wiz_100M",
         "has_run_ip_tcl": "true"
-      },
-      "clk_wiz_1": {
-        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
-        "ip_revision": "17",
-        "xci_name": "BlockDesign_clk_wiz_1_0",
-        "xci_path": "ip\\BlockDesign_clk_wiz_1_0\\BlockDesign_clk_wiz_1_0.xci",
-        "inst_hier_path": "clk_wiz_1",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "CLKOUT1_REQUESTED_OUT_FREQ": {
-            "value": "100.0"
-          }
-        }
       }
     },
     "interface_nets": {
@@ -536,7 +621,8 @@
           "clk_wiz/clk_out1",
           "axi_fifo_0/s_axi_aclk",
           "microblaze_riscv_0/Clk",
-          "rst_clk_wiz_100M/slowest_sync_clk"
+          "rst_clk_wiz_100M/slowest_sync_clk",
+          "uart_clk_gen_0/in_clk"
         ]
       },
       "axi_fifo_0_rx_ready": {
@@ -557,16 +643,22 @@
           "uart_tx_0/valid_p"
         ]
       },
-      "clk_wiz_1_clk_out1": {
+      "clk_in1_0_1": {
         "ports": [
-          "clk_wiz_1/clk_out1",
-          "uart_clk_gen_0/in_clk"
+          "clk_in1_0",
+          "clk_wiz/clk_in1"
         ]
       },
       "clk_wiz_locked": {
         "ports": [
           "clk_wiz/locked",
           "rst_clk_wiz_100M/dcm_locked"
+        ]
+      },
+      "ext_reset_in_0_1": {
+        "ports": [
+          "ext_reset_in_0",
+          "rst_clk_wiz_100M/ext_reset_in"
         ]
       },
       "rst_clk_wiz_100M_mb_reset": {
