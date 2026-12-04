@@ -51,9 +51,9 @@ entity uart_clk_gen is
     );
     Port (
 		in_clk 	: in STD_LOGIC;
-		rst_n	: in STD_LOGIC := '1';
-		tx_tick : out STD_LOGIC:= '0';
-		rx_tick : out STD_LOGIC:= '0'			-- Two clocks are generated one for tx and one for rx SMs
+		rst_n	: in STD_LOGIC;
+		tx_tick : out STD_LOGIC;
+		rx_tick : out STD_LOGIC			-- Two clocks are generated one for tx and one for rx SMs
 		);			
 end uart_clk_gen; 
 
@@ -89,16 +89,15 @@ begin
 			if (rising_edge(in_clk)) then
 				if(phase_acc_tx > phase_acc_tx + phase_inc_tx)then
 					tx_tick <= '1';
+				else
+					tx_tick <= '0';
 				end if;
 				phase_acc_tx <= phase_acc_tx + phase_inc_tx;
-			end if;
-			if falling_edge(in_clk) then
-				tx_tick <= '0';
 			end if;
 		end if;
     end process; 
 	-- rx_tick
-	process (in_clk)
+	process (in_clk, rst_n)
     begin
 		if rst_n='0' then
 			rx_tick <= '0';
@@ -107,11 +106,10 @@ begin
 			if (rising_edge(in_clk)) then
 				if(phase_acc_rx > phase_acc_rx + phase_inc_rx)then
 					rx_tick <= '1';
+				else 
+					rx_tick <= '0';
 				end if;
 				phase_acc_rx <= phase_acc_rx + phase_inc_rx;
-			end if;
-			if falling_edge(in_clk) then
-				rx_tick <= '0';
 			end if;
 		end if;
     end process; 

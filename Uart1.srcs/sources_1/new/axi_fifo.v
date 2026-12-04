@@ -55,6 +55,8 @@ module axi_fifo #(
 
     // UART rx interface
     input wire [data_bits_g-1:0] rx_data,
+    input wire frame_err_p,
+    input wire parity_err_p,
     input wire rx_valid,
     output reg rx_ready
     
@@ -187,6 +189,9 @@ module axi_fifo #(
                         tx_state <= IDLE;
                     end
                 end
+                default: begin
+                    tx_state <= IDLE;
+                end
             endcase
         end
     end
@@ -251,6 +256,9 @@ module axi_fifo #(
                         s_axi_rvalid <= 1'b0;
                         s_axi_arready <= 1'b1;
                     end
+                end
+                default: begin 
+                    rx_state <= IDLE;
                 end
             endcase
         end

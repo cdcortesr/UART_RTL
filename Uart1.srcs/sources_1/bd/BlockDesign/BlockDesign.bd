@@ -6,7 +6,7 @@
       "gen_directory": "../../../../Uart1.gen/sources_1/bd/BlockDesign",
       "name": "BlockDesign",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
-      "synth_flow_mode": "Hierarchical",
+      "synth_flow_mode": "None",
       "tool_version": "2025.2",
       "validated": "true"
     },
@@ -16,8 +16,8 @@
       "uart_tx_0": "",
       "uart_clk_gen_0": "",
       "microblaze_riscv_0": "",
-      "clk_wiz": "",
-      "rst_clk_wiz_100M": ""
+      "rst_clk_wiz_100M": "",
+      "clk_wiz_0": ""
     },
     "ports": {
       "rx_serial_p_0": {
@@ -234,7 +234,7 @@
                 "value_src": "ip_prop"
               },
               "CLK_DOMAIN": {
-                "value": "/clk_wiz_clk_out1",
+                "value": "/clk_wiz_0_clk_out1",
                 "value_src": "ip_prop"
               },
               "NUM_READ_THREADS": {
@@ -355,7 +355,7 @@
                 "value_src": "ip_prop"
               },
               "CLK_DOMAIN": {
-                "value": "/clk_wiz_clk_out1",
+                "value": "/clk_wiz_0_clk_out1",
                 "value_src": "ip_prop"
               }
             }
@@ -393,6 +393,12 @@
             "direction": "I",
             "left": "7",
             "right": "0"
+          },
+          "frame_err_p": {
+            "direction": "I"
+          },
+          "parity_err_p": {
+            "direction": "I"
           },
           "rx_valid": {
             "direction": "I"
@@ -469,7 +475,7 @@
                 "value_src": "ip_prop"
               },
               "CLK_DOMAIN": {
-                "value": "/clk_wiz_clk_out1",
+                "value": "/clk_wiz_0_clk_out1",
                 "value_src": "ip_prop"
               }
             }
@@ -507,7 +513,10 @@
             "value": "0"
           },
           "C_OPTIMIZATION": {
-            "value": "1"
+            "value": "0"
+          },
+          "G_TEMPLATE_LIST": {
+            "value": "5"
           }
         },
         "interface_ports": {
@@ -585,19 +594,6 @@
           }
         }
       },
-      "clk_wiz": {
-        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
-        "ip_revision": "17",
-        "xci_name": "BlockDesign_clk_wiz_0",
-        "xci_path": "ip\\BlockDesign_clk_wiz_0\\BlockDesign_clk_wiz_0.xci",
-        "inst_hier_path": "clk_wiz",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "CLKOUT1_REQUESTED_OUT_FREQ": {
-            "value": "100.0"
-          }
-        }
-      },
       "rst_clk_wiz_100M": {
         "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
         "ip_revision": "17",
@@ -605,6 +601,22 @@
         "xci_path": "ip\\BlockDesign_rst_clk_wiz_100M_0\\BlockDesign_rst_clk_wiz_100M_0.xci",
         "inst_hier_path": "rst_clk_wiz_100M",
         "has_run_ip_tcl": "true"
+      },
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "17",
+        "xci_name": "BlockDesign_clk_wiz_0_0",
+        "xci_path": "ip\\BlockDesign_clk_wiz_0_0\\BlockDesign_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "PRIM_IN_FREQ": {
+            "value": "100.000"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
       }
     },
     "interface_nets": {
@@ -618,10 +630,10 @@
     "nets": {
       "Net1": {
         "ports": [
-          "clk_wiz/clk_out1",
-          "axi_fifo_0/s_axi_aclk",
+          "clk_wiz_0/clk_out1",
           "microblaze_riscv_0/Clk",
           "rst_clk_wiz_100M/slowest_sync_clk",
+          "axi_fifo_0/s_axi_aclk",
           "uart_clk_gen_0/in_clk"
         ]
       },
@@ -629,6 +641,54 @@
         "ports": [
           "axi_fifo_0/rx_ready",
           "uart_rx_0/ready_p"
+        ]
+      },
+      "axi_fifo_0_s_axi_arready": {
+        "ports": [
+          "axi_fifo_0/s_axi_arready",
+          "microblaze_riscv_0/M_AXI_DP_ARREADY"
+        ]
+      },
+      "axi_fifo_0_s_axi_awready": {
+        "ports": [
+          "axi_fifo_0/s_axi_awready",
+          "microblaze_riscv_0/M_AXI_DP_AWREADY"
+        ]
+      },
+      "axi_fifo_0_s_axi_bresp": {
+        "ports": [
+          "axi_fifo_0/s_axi_bresp",
+          "microblaze_riscv_0/M_AXI_DP_BRESP"
+        ]
+      },
+      "axi_fifo_0_s_axi_bvalid": {
+        "ports": [
+          "axi_fifo_0/s_axi_bvalid",
+          "microblaze_riscv_0/M_AXI_DP_BVALID"
+        ]
+      },
+      "axi_fifo_0_s_axi_rdata": {
+        "ports": [
+          "axi_fifo_0/s_axi_rdata",
+          "microblaze_riscv_0/M_AXI_DP_RDATA"
+        ]
+      },
+      "axi_fifo_0_s_axi_rresp": {
+        "ports": [
+          "axi_fifo_0/s_axi_rresp",
+          "microblaze_riscv_0/M_AXI_DP_RRESP"
+        ]
+      },
+      "axi_fifo_0_s_axi_rvalid": {
+        "ports": [
+          "axi_fifo_0/s_axi_rvalid",
+          "microblaze_riscv_0/M_AXI_DP_RVALID"
+        ]
+      },
+      "axi_fifo_0_s_axi_wready": {
+        "ports": [
+          "axi_fifo_0/s_axi_wready",
+          "microblaze_riscv_0/M_AXI_DP_WREADY"
         ]
       },
       "axi_fifo_0_tx_data": {
@@ -646,12 +706,12 @@
       "clk_in1_0_1": {
         "ports": [
           "clk_in1_0",
-          "clk_wiz/clk_in1"
+          "clk_wiz_0/clk_in1"
         ]
       },
-      "clk_wiz_locked": {
+      "clk_wiz_0_locked": {
         "ports": [
-          "clk_wiz/locked",
+          "clk_wiz_0/locked",
           "rst_clk_wiz_100M/dcm_locked"
         ]
       },
@@ -659,6 +719,60 @@
         "ports": [
           "ext_reset_in_0",
           "rst_clk_wiz_100M/ext_reset_in"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_ARADDR": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_ARADDR",
+          "axi_fifo_0/s_axi_araddr"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_ARVALID": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_ARVALID",
+          "axi_fifo_0/s_axi_arvalid"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_AWADDR": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_AWADDR",
+          "axi_fifo_0/s_axi_awaddr"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_AWVALID": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_AWVALID",
+          "axi_fifo_0/s_axi_awvalid"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_BREADY": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_BREADY",
+          "axi_fifo_0/s_axi_bready"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_RREADY": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_RREADY",
+          "axi_fifo_0/s_axi_rready"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_WDATA": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_WDATA",
+          "axi_fifo_0/s_axi_wdata"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_WSTRB": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_WSTRB",
+          "axi_fifo_0/s_axi_wstrb"
+        ]
+      },
+      "microblaze_riscv_0_M_AXI_DP_WVALID": {
+        "ports": [
+          "microblaze_riscv_0/M_AXI_DP_WVALID",
+          "axi_fifo_0/s_axi_wvalid"
         ]
       },
       "rst_clk_wiz_100M_mb_reset": {
@@ -670,10 +784,10 @@
       "rst_clk_wiz_100M_peripheral_aresetn": {
         "ports": [
           "rst_clk_wiz_100M/peripheral_aresetn",
-          "uart_clk_gen_0/rst_n",
           "uart_rx_0/rst_n_p",
           "uart_tx_0/rst_n_p",
-          "axi_fifo_0/s_axi_aresetn"
+          "axi_fifo_0/s_axi_aresetn",
+          "uart_clk_gen_0/rst_n"
         ]
       },
       "rx_serial_p_0_1": {
@@ -702,6 +816,18 @@
           "axi_fifo_0/rx_data"
         ]
       },
+      "uart_rx_0_frame_err_p": {
+        "ports": [
+          "uart_rx_0/frame_err_p",
+          "axi_fifo_0/frame_err_p"
+        ]
+      },
+      "uart_rx_0_parity_err_p": {
+        "ports": [
+          "uart_rx_0/parity_err_p",
+          "axi_fifo_0/parity_err_p"
+        ]
+      },
       "uart_rx_0_valid_p": {
         "ports": [
           "uart_rx_0/valid_p",
@@ -719,6 +845,21 @@
           "uart_tx_0/tx_serial_p",
           "tx_serial_p_0"
         ]
+      }
+    },
+    "addressing": {
+      "/microblaze_riscv_0": {
+        "address_spaces": {
+          "Data": {
+            "segments": {
+              "SEG_axi_fifo_0_reg0": {
+                "address_block": "/axi_fifo_0/s_axi/reg0",
+                "offset": "0x00000000",
+                "range": "4K"
+              }
+            }
+          }
+        }
       }
     }
   }
