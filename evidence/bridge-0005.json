@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 5,
+ "command": "set __ipcfg_request_seq 5\n\nset __ipcfg_reply [lite::catalog [encoding convertfrom utf-8 [binary decode base64 {ZGRyNCBjb250cm9sbGVyIHBoeSBheGk0IGFjY2VzcyBtdDQwYTFnNHJoIG1lbW9yeSBjdXJyZW50IHByb2plY3Q=}]] 6 0 0]\nset __ipcfg_reply_seq 5\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.107,
+ "result": "CATALOG:CANDIDATES matched 64 offset 0 shown {{vlnv xilinx.com:ip:ddr4_pl:1.0 matched_terms {controller ddr4 memory} display_name {versal soft ddr4 memory controller}} {vlnv xilinx.com:ip:lpddrmc:1.0 matched_terms {controller ddr4 memory} display_name {lpddr4/lpddr5  memory controller}} {vlnv xilinx.com:ip:axi_dma:7.1 matched_terms {access memory} display_name {axi direct memory access}} {vlnv xilinx.com:ip:axi_cdma:4.1 matched_terms {access memory} display_name {axi central direct memory access}} {vlnv xilinx.com:ip:axi_vdma:6.3 matched_terms {access memory} display_name {axi video direct memory access}} {vlnv xilinx.com:ip:axi_mcdma:1.2 matched_terms {access memory} display_name {axi multi channel direct memory access}}} more 1 choice_required 1 availability_scope deferred compatibility_checks 0 unavailable {}"
+}

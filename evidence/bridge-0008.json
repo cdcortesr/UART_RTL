@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 7,
+ "command": "set __ipcfg_request_seq 7\n\nset __ipcfg_reply [lite::candidate_availability [list [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0OjIuMg==}]]]]\nset __ipcfg_reply_seq 7\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.671,
+ "result": "AVAILABILITY:OK rows {{vlnv xilinx.com:ip:ddr4:2.2 status WRONG_PART supported_count 128 example_parts {xaau7p-fcva289-1-i xcau7p-fcva289-1-e xcsu25p-cmva361-1-e}}}"
+}

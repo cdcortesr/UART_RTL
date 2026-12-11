@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 3,
+ "command": "set __ipcfg_request_seq 3\n\nset __ipcfg_reply [apply {{name} {set rows [get_bd_cells -quiet $name]; if {[llength $rows] != 1} {return [dict create]}; return [dict create vlnv [get_property VLNV $rows]]}} [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]\nset __ipcfg_reply_seq 3\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.005,
+ "result": ""
+}

@@ -1,0 +1,43 @@
+{
+ "seq": 3,
+ "request": {
+  "op": "finish"
+ },
+ "reply": {
+  "stage": "finished",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "DDR4 memory controller and PHY"
+   },
+   {
+    "id": "r2",
+    "text": "AXI4 access interface"
+   },
+   {
+    "id": "r3",
+    "text": "MT40A1G4RH-083E:B DDR4 memory device"
+   }
+  ],
+  "next_op": "begin",
+  "full": false,
+  "session_closed": false,
+  "session_preserved": true,
+  "reason": "Unresolved requirements; no configuration applied",
+  "native_receipt": "SAVE:OK",
+  "coverage_scope": "unresolved_original_requirements",
+  "requires_original_task_check": true,
+  "session_note": "Saved. Vivado and the project stay open: begin the next cell in this session, or call vivado_stop only when the user says the design is done.",
+  "saved_result": {
+   "identified_ip": null,
+   "vlnv": null,
+   "as_configured": {},
+   "source": "saved_native_readback"
+  },
+  "coverage_gaps": [
+   "literal not realized: AXI4",
+   "literal not realized: MT40A1G4RH-083E:B"
+  ]
+ },
+ "failed": false
+}

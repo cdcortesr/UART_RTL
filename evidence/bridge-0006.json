@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 6,
+ "command": "set __ipcfg_request_seq 6\n\nset __ipcfg_reply [lite::candidate_availability [list [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0X3BoeToyLjE=}]] [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0X3BsOjEuMA==}]] [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0OjIuMg==}]] [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpscGRkcm1jOjEuMA==}]] [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpheGlfZG1hOjcuMQ==}]] [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpheGlfY2RtYTo0LjE=}]]]]\nset __ipcfg_reply_seq 6\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 3.512,
+ "result": "AVAILABILITY:OK rows {{vlnv xilinx.com:ip:ddr4_phy:2.1 status UNKNOWN} {vlnv xilinx.com:ip:ddr4_pl:1.0 status UNKNOWN} {vlnv xilinx.com:ip:ddr4:2.2 status WRONG_PART supported_count 128 example_parts {xaau7p-fcva289-1-i xcau7p-fcva289-1-e xcsu25p-cmva361-1-e}} {vlnv xilinx.com:ip:lpddrmc:1.0 status UNKNOWN} {vlnv xilinx.com:ip:axi_dma:7.1 status AVAILABLE} {vlnv xilinx.com:ip:axi_cdma:4.1 status AVAILABLE}}"
+}

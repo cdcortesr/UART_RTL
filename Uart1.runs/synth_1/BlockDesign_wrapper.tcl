@@ -56,14 +56,19 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param checkpoint.writeSynthRtdsInDcp 1
-set_param general.maxThreads 8
+set_param messaging.defaultLimit 10000000
+set_param power.BramSDPPropagationFix 1
 set_param general.usePosixSpawnForFork 1
-set_param synth.incrementalSynthesisCache C:/Users/christian.rivera/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-43680-L-IRQCRIVERA1/incrSyn
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
+set_param chipscope.maxJobs 1
+set_param physdb.placeDBImplUsesPlaceStorage 0
+set_param power.enableUnconnectedCarry8PinPower 1
+set_param power.enableCarry8RouteBelPower 1
+set_param power.enableLutRouteBelPower 1
+set_msg_config -id {33-285} -limit 100
+set_msg_config -id {33-288} -limit 100
+set_msg_config -id {HDL-1065} -limit 10000
 OPTRACE "Creating in-memory project" START { }
-create_project -in_memory -part xc7a12tcsg325-3
+create_project -in_memory -part xcsu10p-cmva361-1-e
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
@@ -113,12 +118,10 @@ set_property used_in_implementation false [get_files C:/Users/christian.rivera/D
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
-
-read_checkpoint -auto_incremental -incremental C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/utils_1/imports/synth_1/BlockDesign_wrapper.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
-synth_design -top BlockDesign_wrapper -part xc7a12tcsg325-3
+synth_design -top BlockDesign_wrapper -part xcsu10p-cmva361-1-e
 OPTRACE "synth_design" END { }
 if { [get_msg_config -count -severity {CRITICAL WARNING}] > 0 } {
  send_msg_id runtcl-6 info "Synthesis results are not added to the cache due to CRITICAL_WARNING"

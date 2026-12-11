@@ -20,6 +20,7 @@ entity uart_rx is
 	);
 	Port (
 		rx_serial_p : in STD_LOGIC;
+		clk         : in STD_LOGIC;
 		clk_rx_p  	: in STD_LOGIC;				-- x8 or x16 of baud rate
 		rst_n_p	  	: in STD_LOGIC := '1';
 		ready_p	  	: in STD_LOGIC;
@@ -90,9 +91,9 @@ begin
 		valid_p <= valid_aux;
 	end process;
 
-	SYNC: process(clk_rx_p)
+	SYNC: process(clk)
 	begin
-		if rising_edge(clk_rx_p) then
+		if rising_edge(clk) then
 			rx_meta_s <= rx_serial_p;
 			rx_sync_s <= rx_meta_s;
 			rx_prev_s <= rx_sync_s;
@@ -102,7 +103,7 @@ begin
 	falling_edge_s <= rx_prev_s and not rx_sync_s; 
 
 
-	FSM: process(clk_rx_p, rst_n_p)
+	FSM: process(clk, rst_n_p)
 	begin
 		if (rst_n_p = '0') then
 			valid_aux		<= '0';
@@ -111,9 +112,8 @@ begin
 			data_rx_p 	<= (others => '0');
 			frame_err_p 	<= '0';
 			parity_err_p	<= '0';
-			st_detected_s 	<= FALSE;
-								
-		elsif (rising_edge(clk_rx_p)) then
+			st_detected_s 	<= FALSE;				
+		elsif (clk_rx_p= '1') then
 			case rx_state_s is
 				when IDLE =>
 					if (valid_aux = '1' AND ready_p = '1') then
@@ -175,7 +175,7 @@ begin
 		end if;
 	end process FSM;
 	-- halfbit process counts the number of oversampling clock cycles and generates a half_bit and full_bit signal to be used by the FSM
-	halfbit: process (clk_rx_p, rst_n_p) 
+	halfbit: process (clk, rst_n_p) 
 	variable count_v : natural := 0;
 	begin
 		if (rst_n_p = '0') then
@@ -183,7 +183,7 @@ begin
 			bits_in_frame_s	<= 0;
 			half_bit_s	<= FALSE;
 			full_bit_s <= FALSE;
-		elsif(st_detected_s = TRUE AND rising_edge(clk_rx_p)) then
+		elsif(st_detected_s = TRUE AND clk_rx_p = '1') then
 			count_v := count_v + 1;
 			case oversampling_g is
 				when x8 =>

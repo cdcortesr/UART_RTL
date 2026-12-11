@@ -1,0 +1,12 @@
+{
+ "live_part_support": true,
+ "vlnvs": [
+  "xilinx.com:ip:ddr4:2.2"
+ ],
+ "rows": [
+  {
+   "vlnv": "xilinx.com:ip:ddr4:2.2",
+   "status": "WRONG_PART"
+  }
+ ]
+}

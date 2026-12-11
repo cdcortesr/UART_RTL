@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 8,
+ "command": "set __ipcfg_request_seq 8\nset __cell [lite::open_cell [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0X3BsOjEuMA==}]] [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]\nif {[lindex $__cell 0] ne \"CELL:OK\"} {error $__cell}\n\nset __ipcfg_reply [dict create vlnv [get_property VLNV [get_bd_cells [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]] properties [list_property [get_bd_cells [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]] version [version]]\nset __ipcfg_reply_seq 8\nset __ipcfg_reply",
+ "status": "ERR",
+ "elapsed_seconds": 1.421,
+ "result": "CELL:PARTIAL reason {CONFIGURE_FAIL:CREATE_ERROR:ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors. } evidence C:/Users/christian.rivera/Documents/Uart1/evidence/ddr4_0-create-0001.tcldict"
+}

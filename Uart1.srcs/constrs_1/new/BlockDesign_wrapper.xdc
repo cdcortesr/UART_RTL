@@ -1,14 +1,16 @@
-set_property PACKAGE_PIN P15 [get_ports clk_in1_0]
-set_property PACKAGE_PIN U10 [get_ports ext_reset_in_0]
-set_property PACKAGE_PIN V9 [get_ports rx_serial_p_0]
-set_property PACKAGE_PIN U9 [get_ports tx_serial_p_0]
+set_property PACKAGE_PIN W13 [get_ports ext_reset_in_0]
+set_property PACKAGE_PIN W8 [get_ports rx_serial_p_0]
 
 set_property IOSTANDARD LVCMOS33 [get_ports rx_serial_p_0]
 set_property IOSTANDARD LVCMOS33 [get_ports tx_serial_p_0]
-set_property IOSTANDARD LVCMOS33 [get_ports clk_in1_0]
+set_property IOSTANDARD LVCMOS18 [get_ports clk_in1_0]
 set_property IOSTANDARD LVCMOS33 [get_ports ext_reset_in_0]
 set_property CONFIG_MODE SPIx2 [current_design]
-set_property CONFIG_VOLTAGE 3.3 [current_design]
-set_property CFGBVS VCCO [current_design]
-set_property BITSTREAM.CONFIG.SPI_32BIT_ADDR YES [current_design]
-set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 2 [current_design]
+set_property CONFIG_VOLTAGE 1.8 [current_design]
+
+
+set_false_path -from [get_ports ext_reset_in_0]
+
+set_property PACKAGE_PIN W9 [get_ports tx_serial_p_0]
+set_property PACKAGE_PIN E19 [get_ports clk_in1_0]
+

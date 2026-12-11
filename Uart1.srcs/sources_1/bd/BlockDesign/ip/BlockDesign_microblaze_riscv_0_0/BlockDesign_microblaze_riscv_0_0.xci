@@ -60,10 +60,10 @@
         "C_M_AXI_DC_USER_SIGNALS": [ { "value": "0", "value_src": "propagated", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_M_AXI_IC_USER_SIGNALS": [ { "value": "0", "value_src": "propagated", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "G_TEMPLATE_LIST": [ { "value": "5", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_USE_MULDIV": [ { "value": "2", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_USE_ATOMIC": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_MULDIV": [ { "value": "2", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_ATOMIC": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_FPU": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_USE_COMPRESSION": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_USE_COMPRESSION": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_BITMAN_A": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_BITMAN_B": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_USE_BITMAN_C": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -71,7 +71,7 @@
         "C_M_AXI_I_BUS_EXCEPTION": [ { "value": "1", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C_M_AXI_D_BUS_EXCEPTION": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_MISALIGNED_EXCEPTIONS": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C_ILL_INSTR_EXCEPTION": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C_ILL_INSTR_EXCEPTION": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_PMP_ENTRIES": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_PMP_GRANULARITY": [ { "value": "2", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C_PMP_ENHANCEMENTS": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -306,8 +306,8 @@
         "C_LOCKSTEP_SLAVE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_LOCKSTEP_MASTER": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_TEMPORAL_DEPTH": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_FAMILY": [ { "value": "artix7", "resolve_type": "generated", "usage": "all" } ],
-        "C_PART": [ { "value": "xc7a12tcsg325-3", "resolve_type": "generated", "usage": "all" } ],
+        "C_FAMILY": [ { "value": "spartanuplus", "resolve_type": "generated", "usage": "all" } ],
+        "C_PART": [ { "value": "xcsu10p-cmva361-1-e", "resolve_type": "generated", "usage": "all" } ],
         "C_DATA_SIZE": [ { "value": "32", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_LMB_DATA_SIZE": [ { "value": "32", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_INSTR_SIZE": [ { "value": "32", "format": "long", "usage": "all" } ],
@@ -540,17 +540,17 @@
         "C_M_AXI_DC_BUSER_WIDTH": [ { "value": "1", "format": "long", "usage": "all" } ]
       },
       "project_parameters": {
-        "ARCHITECTURE": [ { "value": "artix7", "resolve_type": "generated", "usage": "all" } ],
+        "ARCHITECTURE": [ { "value": "spartanuplus", "resolve_type": "generated", "usage": "all" } ],
         "BASE_BOARD_PART": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "BOARD_CONNECTIONS": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
-        "DEVICE": [ { "value": "xc7a12t", "resolve_type": "generated", "usage": "all" } ],
-        "PACKAGE": [ { "value": "csg325", "resolve_type": "generated", "usage": "all" } ],
+        "DEVICE": [ { "value": "xcsu10p", "resolve_type": "generated", "usage": "all" } ],
+        "PACKAGE": [ { "value": "cmva361", "resolve_type": "generated", "usage": "all" } ],
         "PREFHDL": [ { "value": "VERILOG", "resolve_type": "generated", "usage": "all" } ],
         "SILICON_REVISION": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "SIMULATOR_LANGUAGE": [ { "value": "MIXED", "resolve_type": "generated", "usage": "all" } ],
-        "SPEEDGRADE": [ { "value": "-3", "resolve_type": "generated", "usage": "all" } ],
+        "SPEEDGRADE": [ { "value": "-1", "resolve_type": "generated", "usage": "all" } ],
         "STATIC_POWER": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
-        "TEMPERATURE_GRADE": [ { "value": "", "resolve_type": "generated", "usage": "all" } ]
+        "TEMPERATURE_GRADE": [ { "value": "E", "resolve_type": "generated", "usage": "all" } ]
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
@@ -852,5 +852,5 @@
       }
     }
   },
-  "checksum": "0fc03908"
+  "checksum": "0a4f2902"
 }

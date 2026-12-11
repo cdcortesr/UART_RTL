@@ -1,11 +1,11 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-| Date             : Fri Dec  4 14:47:10 2026
+| Date             : Fri Dec 11 13:28:59 2026
 | Host             : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
 | Command          : report_power -file BlockDesign_wrapper_power_routed.rpt -pb BlockDesign_wrapper_power_summary_routed.pb -rpx BlockDesign_wrapper_power_routed.rpx
 | Design           : BlockDesign_wrapper
-| Device           : xc7a12tcsg325-3
+| Device           : xcsu10p-cmva361-1-e
 | Design State     : routed
 | Grade            : extended
 | Process          : typical
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.188        |
+| Total On-Chip Power (W)  | 0.309        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.127        |
-| Device Static (W)        | 0.061        |
-| Effective TJA (C/W)      | 5.3          |
-| Max Ambient (C)          | 99.0         |
-| Junction Temperature (C) | 26.0         |
+| Dynamic (W)              | 0.181        |
+| Device Static (W)        | 0.128        |
+| Effective TJA (C/W)      | 2.7          |
+| Max Ambient (C)          | 99.2         |
+| Junction Temperature (C) | 25.8         |
 | Confidence Level         | Medium       |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -53,44 +53,45 @@ Table of Contents
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
 | Clocks                   |     0.006 |        5 |       --- |             --- |
-| Slice Logic              |     0.006 |     4398 |       --- |             --- |
-|   LUT as Logic           |     0.005 |     2063 |      8000 |           25.79 |
-|   LUT as Distributed RAM |    <0.001 |       64 |      5000 |            1.28 |
-|   CARRY4                 |    <0.001 |      101 |      3650 |            2.77 |
-|   Register               |    <0.001 |     1181 |     16000 |            7.38 |
-|   F7/F8 Muxes            |    <0.001 |      146 |     14600 |            1.00 |
-|   BUFG                   |    <0.001 |        1 |        32 |            3.13 |
-|   LUT as Shift Register  |    <0.001 |       23 |      5000 |            0.46 |
-|   Others                 |     0.000 |      335 |       --- |             --- |
-| Signals                  |     0.006 |     3082 |       --- |             --- |
-| MMCM                     |     0.106 |        1 |         3 |           33.33 |
-| DSPs                     |     0.001 |        4 |        40 |           10.00 |
-| I/O                      |     0.002 |        3 |       150 |            2.00 |
-| Static Power             |     0.061 |          |           |                 |
-| Total                    |     0.188 |          |           |                 |
+| CLB Logic                |     0.006 |     4240 |       --- |             --- |
+|   LUT as Logic           |     0.005 |     1979 |      5000 |           39.58 |
+|   LUT as Distributed RAM |    <0.001 |       64 |      3840 |            1.67 |
+|   Register               |    <0.001 |     1178 |     10000 |           11.78 |
+|   CARRY8                 |    <0.001 |       50 |      2040 |            2.45 |
+|   LUT as Shift Register  |    <0.001 |       23 |      3840 |            0.60 |
+|   Others                 |     0.000 |      320 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |      157 |     16320 |            0.96 |
+| Signals                  |     0.004 |     2997 |       --- |             --- |
+| MMCM                     |     0.097 |        0 |       --- |             --- |
+| DSPs                     |    <0.001 |        4 |        24 |           16.67 |
+| I/O                      |    <0.001 |        3 |       220 |            1.36 |
+| PMCL                     |     0.067 |        0 |       --- |             --- |
+| Static Power             |     0.128 |          |           |                 |
+| Total                    |     0.309 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
 1.2 Power Supply Summary
 ------------------------
 
-+-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
-+-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.024 |       0.019 |      0.005 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.068 |       0.059 |      0.009 |       NA    | Unspecified | NA         |
-| Vcco33    |       3.300 |     0.002 |       0.001 |      0.001 |       NA    | Unspecified | NA         |
-| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccbram   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
-+-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
++-------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source      | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint      |       0.850 |     0.109 |       0.098 |      0.011 |       NA    | Unspecified | NA         |
+| Vccbram     |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccaux      |       1.800 |     0.083 |       0.054 |      0.029 |       NA    | Unspecified | NA         |
+| Vccaux_hdio |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| Vccaux_hpio |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| Vcco33      |       3.300 |     0.005 |       0.000 |      0.004 |       NA    | Unspecified | NA         |
+| Vcco25      |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18      |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15      |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135     |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12      |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco10      |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc      |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| Vccint_io   |       0.850 |     0.009 |       0.000 |      0.009 |       NA    | Unspecified | NA         |
++-------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 
 
 1.3 Confidence Level
@@ -117,10 +118,10 @@ Table of Contents
 
 +-----------------------+--------------------------+
 | Ambient Temp (C)      | 25.0                     |
-| ThetaJA (C/W)         | 5.3                      |
+| ThetaJA (C/W)         | 2.7                      |
 | Airflow (LFM)         | 250                      |
 | Heat Sink             | medium (Medium Profile)  |
-| ThetaSA (C/W)         | 4.6                      |
+| ThetaSA (C/W)         | 8.8                      |
 | Board Selection       | medium (10"x10")         |
 | # of Board Layers     | 12to15 (12 to 15 Layers) |
 | Board Temperature (C) | 25.0                     |
@@ -148,16 +149,14 @@ Table of Contents
 +------------------------+-----------+
 | Name                   | Power (W) |
 +------------------------+-----------+
-| BlockDesign_wrapper    |     0.127 |
-|   BlockDesign_i        |     0.125 |
+| BlockDesign_wrapper    |     0.115 |
+|   BlockDesign_i        |     0.114 |
 |     axi_fifo_0         |     0.005 |
 |       inst             |     0.005 |
-|     clk_wiz_0          |     0.106 |
-|       inst             |     0.106 |
-|     microblaze_riscv_0 |     0.011 |
-|       U0               |     0.011 |
-|     uart_clk_gen_0     |     0.001 |
-|       inst             |     0.001 |
+|     clk_wiz_0          |     0.098 |
+|       inst             |     0.098 |
+|     microblaze_riscv_0 |     0.010 |
+|       U0               |     0.010 |
 +------------------------+-----------+
 
 

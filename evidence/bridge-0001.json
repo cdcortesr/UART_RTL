@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 1,
+ "command": "set __ipcfg_request_seq 1\n\nset __ipcfg_reply [apply {{} {set p [current_project -quiet]; if {$p eq \"\"} {return [dict create]}; return [dict create part [get_property PART $p]]}}]\nset __ipcfg_reply_seq 1\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.008,
+ "result": "part xcsu10p-cmva361-1-e"
+}

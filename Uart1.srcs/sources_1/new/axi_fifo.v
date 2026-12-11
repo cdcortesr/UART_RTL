@@ -199,10 +199,10 @@ module axi_fifo #(
 
     // TX Buffer read FSM
 
-    always @(posedge tx_clk) begin
+    always @(posedge s_axi_aclk) begin
         if  (!s_axi_aresetn) begin
             rd_ptr_tx <= 0;
-        end else begin
+        end else if (tx_clk) begin
             if (!empty_tx) begin
                 tx_valid <= 1'b1;
                 tx_data <= mem_w[rd_ptr_tx[ADDR_WIDTH-1:0]];   // Read data from FIFO into TX buffer
@@ -266,14 +266,16 @@ module axi_fifo #(
 
     // RX Buffer Write FSM
 
-    always @(posedge rx_clk)begin
-        if (!full_rx) begin
-            rx_ready <= 1'b1;
-        end
-        if (rx_valid && rx_ready) begin
-            rx_ready <= 1'b0;
-            mem_r[wr_ptr_rx[ADDR_WIDTH-1:0]] <= rx_data;   // Write data into FIFO from RX buffer
-            wr_ptr_rx <= wr_ptr_rx + 1'b1;   // Increment write pointer after writing
+    always @(posedge s_axi_aclk)begin
+        if (rx_clk)begin
+            if (!full_rx) begin
+                rx_ready <= 1'b1;
+            end
+            if (rx_valid && rx_ready) begin
+                rx_ready <= 1'b0;
+                mem_r[wr_ptr_rx[ADDR_WIDTH-1:0]] <= rx_data;   // Write data into FIFO from RX buffer
+                wr_ptr_rx <= wr_ptr_rx + 1'b1;   // Increment write pointer after writing
+            end        
         end
     end
 

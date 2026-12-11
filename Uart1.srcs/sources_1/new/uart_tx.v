@@ -12,6 +12,7 @@ module uart_tx #(
     parameter data_bits_g = 8,
     parameter parity_g = "ODD"  
     )( 
+    input  wire        clk,
     input  wire        clk_tx_p,
     input  wire        rst_n_p,
     input  wire [data_bits_g-1:0]  data_tx_p,
@@ -29,10 +30,10 @@ module uart_tx #(
     integer i = 0;
 
     // Next state logic
-    always @(posedge clk_tx_p) begin
+    always @(posedge clk) begin
         if (!rst_n_p) begin
             state_tx <= IDLE;
-        end else  begin
+        end else if (clk_tx_p) begin
             case (state_tx)
             IDLE: begin
                 i = 0;
