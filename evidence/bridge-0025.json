@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 12,
+ "command": "set __ipcfg_request_seq 12\nsource -notrace [encoding convertfrom utf-8 [binary decode base64 {QzpcVXNlcnNcY2hyaXNcQXBwRGF0YVxSb2FtaW5nXENvZGVcYWdlbnRQbHVnaW5zXGZpbGUtYy0zQS1Vc2Vycy1jaHJpcy12c2NvZGUtZXh0ZW5zaW9ucy1hbWQtdml2YWRvLWFpLWV4dGVuc2lvbi0yMDI2LTExLTEtcmVzb3VyY2VzLXBsdWdpbi1hY3RpdmVcMWEyNmMwMTE3NzRcc2tpbGxzXHZpdmFkby1pcC1jb25maWd1cmF0b3JcbGliXGxpdGUudGNs}]]\nset __init [lite::begin [encoding convertfrom utf-8 [binary decode base64 {eGNzdTI1cC1jbXZhMzYxLTItZQ==}]] [encoding convertfrom utf-8 [binary decode base64 {QzovVXNlcnMvY2hyaXMvT25lRHJpdmUvRG9jdW1lbnRvcy9VYXJ0MS8udml2YWRvLWFpL3ZpdmFkb19wcm94eV8zNzc0OC5sb2c=}]]]\n\nset __ipcfg_reply [dict create version [version] install [expr {[info exists ::env(XILINX_VIVADO)] ? $::env(XILINX_VIVADO) : {}}] init $__init]\nset __ipcfg_reply_seq 12\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.007,
+ "result": "version {Vivado v2026.2 (64-bit)\nSW Build 6713330 on Sat Nov 07 01:26:36 MST 2026\nIP Build 6713107 on Fri Nov 06 12:30:50 MST 2026\nTool Version Limit: 2026.11\nCopyright 1986-2022 Xilinx, Inc. All Rights Reserved.\nCopyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.\nSharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026\n} install C:/AMDDesignTools/2026.2/Vivado init {INIT:REUSED bd BlockDesign evidence C:/Users/chris/OneDrive/Documentos/Uart1/evidence session_mode borrowed}"
+}

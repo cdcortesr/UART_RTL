@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 28,
+ "command": "set __ipcfg_request_seq 28\n\nset __ipcfg_reply [lite::gates [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0OjIuMg==}]] [list [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF9tZW1vcnlwYXJ0}]] [encoding convertfrom utf-8 [binary decode base64 {YzA=}]] [encoding convertfrom utf-8 [binary decode base64 {bWljcm9u}]] [encoding convertfrom utf-8 [binary decode base64 {bXQ0MGExZzhhZw==}]] [encoding convertfrom utf-8 [binary decode base64 {bWVtb3J5}]] [encoding convertfrom utf-8 [binary decode base64 {cGFydA==}]]] 4]\nset __ipcfg_reply_seq 28\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.229,
+ "result": "GATES:OK matched 125 offset 0 shown 4 more 1 dependencies {C0_DDR4 {PE:C0_DDR4:C0.CONTROLLERTYPE PHY_ONLY} C0_DDR4_ACT_N {PE:C0_DDR4_ACT_N:C0.CONTROLLERTYPE PHY_ONLY} C0_DDR4_ADR {PE:C0_DDR4_ADR:C0.CONTROLLERTYPE PHY_ONLY} C0_DDR4_APP_ADDR {PE:C0_DDR4_APP_ADDR:C0.CONTROLLERTYPE C0.DDR4_AXISELECTION PHY_ONLY}} evidence C:/Users/chris/OneDrive/Documentos/Uart1/evidence/metadata-gates-0009.tcldict"
+}

@@ -1,12 +1,8 @@
 {
- "live_part_support": true,
- "vlnvs": [
-  "xilinx.com:ip:ddr4:2.2"
- ],
- "rows": [
-  {
-   "vlnv": "xilinx.com:ip:ddr4:2.2",
-   "status": "WRONG_PART"
-  }
- ]
+ "native": true,
+ "serial": 5,
+ "command": "set __ipcfg_request_seq 5\n\nset __ipcfg_reply [lite::catalog [encoding convertfrom utf-8 [binary decode base64 {RERSNCBjb250cm9sbGVyIGFuZCBQSFk=}]]]\nset __ipcfg_reply_seq 5\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.043,
+ "result": "CATALOG:CANDIDATES matched 32 offset 0 shown {} more 1 choice_required 1 availability_scope ranked_page_only compatibility_checks 6 unavailable {{vlnv xilinx.com:ip:v_vid_gt_bridge:4.0 matched_terms {and controller} display_name {versal gt controller for dp and sdi} supported_count 2338 example_parts {xa2ve3504-ssva1440-1LHJ-i-L xave1752-nsvg1369-1LHJ-i-L xc2ve3304-sfva1089-1LHP-e-S xcv80-lsva4737-2MHP-e-S}} {vlnv xilinx.com:ip:ddr4_pl:1.0 matched_terms {controller ddr4} display_name {versal soft ddr4 memory controller} supported_count 1499 example_parts {xave1752-nsvg1369-1LHJ-i-L xcv80-lsva4737-2MHP-e-S xcvc1502-nsvg1369-1LHP-i-L xcve1752-nsvg1369-1LHP-i-L}} {vlnv xilinx.com:ip:lpddrmc:1.0 matched_terms {controller ddr4} display_name {lpddr4/lpddr5  memory controller} supported_count 60 example_parts xcsu150p-nbva1089-1-e} {vlnv xilinx.com:ip:vcu_ddr4_controller:1.1 matched_terms {controller ddr4} display_name {zynq ultrascale+ vcu ddr4 controller} supported_count 71 example_parts {xczu4ev-fbvb900-1-e xqzu5ev-ffrb900-1-i}} {vlnv xilinx.com:ip:v_hdmi_phy1:1.0 matched_terms {controller phy} display_name {hdmi phy controller} supported_count 1853 example_parts {xaau10p-ffvb676-1-i xazu11eg-ffvf1517-1-i xcau10p-ffvb676-1-e xck26-sfvc784-2LV-c}} {vlnv xilinx.com:ip:vid_phy_controller:2.2 matched_terms {controller phy} display_name {video phy controller} supported_count 3012 example_parts {xa7a100tfgg484-1I xaau10p-ffvb676-1-i xazu11eg-ffvf1517-1-i xc7a100tfgg484-1}}}"
 }

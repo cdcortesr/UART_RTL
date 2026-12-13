@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 9,
+ "command": "set __ipcfg_request_seq 9\n\nset __ipcfg_reply [lite::live_parameters [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]] [list [encoding convertfrom utf-8 [binary decode base64 {Q09ORklHLkMwLkREUjRfUGh5Q2xvY2tSYXRpbw==}]] [encoding convertfrom utf-8 [binary decode base64 {Q09ORklHLlBoeV9Pbmx5}]] [encoding convertfrom utf-8 [binary decode base64 {Q09ORklHLkMwLkREUjRfT3V0cHV0RHJpdmVySW1wZWRlbmNlQ29udHJvbA==}]] [encoding convertfrom utf-8 [binary decode base64 {Q09ORklHLkMwLkREUjRfVXNlclJlZnJlc2hfWlFDUw==}]]]]\nset __ipcfg_reply_seq 9\nset __ipcfg_reply",
+ "status": "ERR",
+ "elapsed_seconds": 13.823,
+ "result": "LIVE_FAIL:unknown CONFIG key"
+}

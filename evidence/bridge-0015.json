@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 7,
+ "command": "set __ipcfg_request_seq 7\n\nset __ipcfg_reply [lite::nested_schema [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0OjIuMg==}]] [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]\nset __ipcfg_reply_seq 7\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.052,
+ "result": "NESTED:OK file {} containers 0"
+}

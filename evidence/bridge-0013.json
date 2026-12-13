@@ -1,8 +1,151 @@
 {
- "native": true,
- "serial": 9,
- "command": "set __ipcfg_request_seq 9\n\nset __ipcfg_reply [lite::partial_save]\nset __ipcfg_reply_seq 9\nset __ipcfg_reply",
- "status": "OK",
- "elapsed_seconds": 0.046,
- "result": "SAVE:OK"
+ "seq": 1,
+ "request": {
+  "op": "begin",
+  "ip": "xilinx.com:ip:ddr4:2.2",
+  "cell": "ddr4_0",
+  "part": "xcsu25p-cmva361-2-e",
+  "task": "Add a DDR4 controller and PHY named ddr4_0 for Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 at no more than 1866 Mb/s, use the confirmed 100 MHz clk_in1_0 source on E19 where supported, and select legal FPGA DDR4 package pins for the custom PCB.",
+  "requirements": [
+   "Complete DDR4 controller and PHY",
+   "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component",
+   "DDR4 data rate at most 1866 Mb/s",
+   "100 MHz input reference from clk_in1_0 at E19 where supported",
+   "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB"
+  ]
+ },
+ "reply": {
+  "stage": "choosing_ip",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "Complete DDR4 controller and PHY"
+   },
+   {
+    "id": "r2",
+    "text": "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component"
+   },
+   {
+    "id": "r3",
+    "text": "DDR4 data rate at most 1866 Mb/s"
+   },
+   {
+    "id": "r4",
+    "text": "100 MHz input reference from clk_in1_0 at E19 where supported"
+   },
+   {
+    "id": "r5",
+    "text": "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB"
+   }
+  ],
+  "next_op": "choose_ip",
+  "multi_cell_scope": {
+   "cell": "ddr4_0",
+   "named_cells": [
+    "ddr4_0",
+    "clk_in1_0"
+   ],
+   "note": "This ledger is scoped to the named cell; finish it before beginning the next cell."
+  },
+  "ip_candidates": [
+   {
+    "id": "i1",
+    "vlnv": "xilinx.com:ip:vcu_ddr4_controller:1.1",
+    "label": "ZYNQ UltraScale+ VCU DDR4 Controller",
+    "description": "ZYNQ UltraScale+ VCU DDR4 Controller IP",
+    "source": "database",
+    "requires_live_validation": true,
+    "matched_phrase": "ddr4 controller",
+    "basename_terms": [
+     "ddr4",
+     "controller"
+    ],
+    "display_terms": [
+     "ddr4",
+     "controller"
+    ],
+    "original_catalog_position": 1
+   },
+   {
+    "id": "i2",
+    "vlnv": "xilinx.com:ip:ddr4_pl:1.0",
+    "label": "Versal Soft DDR4 Memory Controller",
+    "description": "Versal Soft DDR4 Memory Controller",
+    "source": "database",
+    "requires_live_validation": true,
+    "matched_phrase": "ddr4",
+    "basename_terms": [
+     "ddr4"
+    ],
+    "display_terms": [
+     "ddr4",
+     "controller"
+    ],
+    "original_catalog_position": 2
+   },
+   {
+    "id": "i3",
+    "vlnv": "xilinx.com:ip:ddr4:2.2",
+    "label": "DDR4 SDRAM (MIG)",
+    "description": "DDR4 Interface Generator for Ultrascale Architecture",
+    "source": "database",
+    "requires_live_validation": true,
+    "matched_phrase": "ddr4",
+    "basename_terms": [
+     "ddr4"
+    ],
+    "display_terms": [
+     "ddr4"
+    ],
+    "original_catalog_position": 3
+   },
+   {
+    "id": "i4",
+    "vlnv": "xilinx.com:ip:v_smpte_uhdsdi:1.0",
+    "display_name": "SMPTE UHD-SDI",
+    "source": "release_database_alternative",
+    "alternative_to": "xilinx.com:ip:v_vid_gt_bridge:4.0",
+    "alternative_match": "catalog_text",
+    "supported_on_current_part": true,
+    "requires_live_validation": true
+   },
+   {
+    "id": "i5",
+    "vlnv": "xilinx.com:ip:lmb_bram_if_cntlr:4.0",
+    "display_name": "LMB BRAM Controller",
+    "source": "release_database_alternative",
+    "alternative_to": "xilinx.com:ip:lpddrmc:1.0",
+    "alternative_match": "catalog_text",
+    "supported_on_current_part": true,
+    "requires_live_validation": true
+   },
+   {
+    "id": "u1",
+    "vlnv": "xilinx.com:ip:v_vid_gt_bridge:4.0",
+    "display_name": "versal gt controller for dp and sdi",
+    "supported_on_current_part": false,
+    "supported_part_count": 2338,
+    "example_parts": [
+     "xa2ve3504-ssva1440-1LHJ-i-L",
+     "xave1752-nsvg1369-1LHJ-i-L",
+     "xc2ve3304-sfva1089-1LHP-e-S",
+     "xcv80-lsva4737-2MHP-e-S"
+    ],
+    "source": "catalog_other_parts"
+   },
+   {
+    "id": "u2",
+    "vlnv": "xilinx.com:ip:lpddrmc:1.0",
+    "display_name": "lpddr4/lpddr5  memory controller",
+    "supported_on_current_part": false,
+    "supported_part_count": 60,
+    "example_parts": [
+     "xcsu150p-nbva1089-1-e"
+    ],
+    "source": "catalog_other_parts"
+   }
+  ],
+  "part_note": "u* candidates match the catalog but do not support the current part xcsu25p-cmva361-2-e. Choose one only if the task names that IP or approves changing the part or device: {\"op\":\"choose_ip\",\"candidate_id\":\"u1\",\"part\":\"<one of its example_parts>\"} changes the project part before the cell is created. i4 is the same-function IP this part supports in place of u1 (xilinx.com:ip:v_vid_gt_bridge:4.0). i5 is the same-function IP this part supports in place of u2 (xilinx.com:ip:lpddrmc:1.0). Prefer it over changing the part: choose it with {\"op\":\"choose_ip\",\"candidate_id\":\"i4\"} unless the task explicitly requires the other IP or a different device."
+ },
+ "failed": false
 }

@@ -84,7 +84,6 @@ module axi_fifo #(
     reg [C_S_AXI_ADDR_WIDTH-1:0] write_addr;
     reg [C_S_AXI_DATA_WIDTH-1:0] data_buffer_tx;
     reg [C_S_AXI_DATA_WIDTH/8-1:0] strb;
-    reg [C_S_AXI_ADDR_WIDTH-1:0] read_addr;
     reg [1:0] tx_state, rx_state;
      
     localparam DATA_WIDTH = 8;
@@ -109,6 +108,11 @@ module axi_fifo #(
     assign empty_tx = (wr_ptr_tx == rd_ptr_tx);
     assign full_tx  = (wr_ptr_tx[ADDR_WIDTH-1:0] == rd_ptr_tx[ADDR_WIDTH-1:0]) &&
                    (wr_ptr_tx[ADDR_WIDTH]     != rd_ptr_tx[ADDR_WIDTH]);
+    wire [2:0] tx_byte_count = {2'b0, strb[0]} + {2'b0, strb[1]} +
+                               {2'b0, strb[2]} + {2'b0, strb[3]};
+    wire tx_store_bytes = s_axi_aresetn && tx_state == IDLE && aw_hndshk && w_hndshk &&
+                          write_addr == ADDR_TX_BUFF && !full_tx &&
+                          ((1 << ADDR_WIDTH) >= tx_byte_count);
 
 
         // flags
@@ -134,6 +138,9 @@ module axi_fifo #(
             s_axi_awready <= 1'b0;   
             s_axi_wready <= 1'b0;   
             wr_ptr_tx <= 0;
+            write_addr <= 0;
+            data_buffer_tx <= 0;
+            strb <= 0;
         end else begin
             case (tx_state)
                 IDLE: begin
@@ -155,16 +162,13 @@ module axi_fifo #(
                     if (aw_hndshk && w_hndshk) begin
                         if (write_addr == ADDR_TX_BUFF) begin
                             if (!full_tx) begin: count_blck
-                                integer count;
-                                count = strb[0] + strb[1] + strb[2] + strb[3]; 
                                 temp_ptr_tx = wr_ptr_tx;   // Use a temporary pointer to track the write location
                                 used_space = wr_ptr_tx - rd_ptr_tx+1;
                                 free_space = (1 << ADDR_WIDTH);
-                                if (free_space >= count) begin: name
+                                if (free_space >= tx_byte_count) begin: name
                                     integer i;
                                     for (i = 0; i < C_S_AXI_DATA_WIDTH/8; i = i + 1) begin
                                         if (strb[i]) begin
-                                            mem_w[temp_ptr_tx[ADDR_WIDTH-1:0]] <= data_buffer_tx[i*8 +: 8];
                                             temp_ptr_tx = temp_ptr_tx + 1'b1;  
                                         end
                                     end
@@ -196,6 +200,20 @@ module axi_fifo #(
         end
     end
 
+    always @(posedge s_axi_aclk) begin : tx_memory_write
+        reg [ADDR_WIDTH:0] write_ptr;
+        integer i;
+        if (tx_store_bytes) begin
+            write_ptr = wr_ptr_tx;
+            for (i = 0; i < C_S_AXI_DATA_WIDTH/8; i = i + 1) begin
+                if (strb[i]) begin
+                    mem_w[write_ptr[ADDR_WIDTH-1:0]] <= data_buffer_tx[i*8 +: 8];
+                    write_ptr = write_ptr + 1'b1;
+                end
+            end
+        end
+    end
+
 
     // TX Buffer read FSM
 
@@ -220,14 +238,17 @@ module axi_fifo #(
     always @(posedge s_axi_aclk or negedge s_axi_aresetn) begin :read_fsm
         if (!s_axi_aresetn) begin
             rx_state <= IDLE;
-            s_axi_rdata <= {C_S_AXI_ADDR_WIDTH{1'b0}};
+            s_axi_arready <= 1'b1;
+            s_axi_rvalid <= 1'b0;
+            s_axi_rdata <= {C_S_AXI_DATA_WIDTH{1'b0}};
+            s_axi_rresp <= RESP_OKAY;
+            rd_ptr_rx <= 0;
         end else begin
             case (rx_state)
                 IDLE: begin
                     if (s_axi_arvalid && s_axi_arready) begin
                         s_axi_arready <= 1'b0;
-                        read_addr <= s_axi_araddr;
-                        case (read_addr)
+                        case (s_axi_araddr)
                             ADDR_RX_BUFF: begin
                                 if (!empty_rx) begin
                                     s_axi_rdata <= mem_r[rd_ptr_rx[ADDR_WIDTH-1:0]];

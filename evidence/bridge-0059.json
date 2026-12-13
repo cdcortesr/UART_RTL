@@ -1,0 +1,38 @@
+{
+ "seq": 9,
+ "request": {
+  "op": "describe",
+  "queries": [
+   {
+    "requirement_id": "r1",
+    "query": "C0.DDR4_MemoryPart"
+   },
+   {
+    "requirement_id": "r2",
+    "query": "C0.DDR4_DataWidth"
+   },
+   {
+    "requirement_id": "r3",
+    "query": "C0.DDR4_TimePeriod"
+   },
+   {
+    "requirement_id": "r4",
+    "query": "Phy_Only"
+   },
+   {
+    "requirement_id": "r5",
+    "query": "C0.DDR4_AxiSelection"
+   },
+   {
+    "requirement_id": "r6",
+    "query": "C0.DDR4_InputClockPeriod"
+   },
+   {
+    "requirement_id": "r7",
+    "query": "C0.DDR4_DataWidth"
+   }
+  ]
+ },
+ "error": "NATIVE_ERROR: LIVE_FAIL:unknown CONFIG key; evidence=C:\\Users\\chris\\OneDrive\\Documentos\\Uart1\\evidence\\bridge-0058.json",
+ "failed": true
+}

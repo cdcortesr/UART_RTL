@@ -1,3 +1,5 @@
-{BlockDesign /ddr4_0} {count 1 operation create diagnostic {ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors.
+{BlockDesign /ddr4_0} {count 4 operation connection_automation diagnostic {ERROR: [Common 17-39] 'apply_bd_automation' failed due to earlier errors.
 } history {{count 1 operation create diagnostic {ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors.
-} code 1}} code 1}
+} code 1} {count 2 operation create diagnostic {ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors.
+} code 1} {count 3 operation create diagnostic /ddr4_0 code 0} {count 4 operation connection_automation diagnostic {ERROR: [Common 17-39] 'apply_bd_automation' failed due to earlier errors.
+} code 1}} code 1} {BlockDesign /ddr_ref_clk} {count 2 operation configure diagnostic {} history {{count 1 operation create_configure diagnostic /ddr_ref_clk code 0} {count 2 operation configure diagnostic {} code 0}} code 0} {BlockDesign /axi_ddr_fanout} {count 1 operation create_configure diagnostic /axi_ddr_fanout history {{count 1 operation create_configure diagnostic /axi_ddr_fanout code 0}} code 0} {BlockDesign /rst_ddr_ui} {count 1 operation create diagnostic /rst_ddr_ui history {{count 1 operation create diagnostic /rst_ddr_ui code 0}} code 0} {BlockDesign /clk_wiz_0} {count 1 operation configure diagnostic {} history {{count 1 operation configure diagnostic {} code 0}} code 0}

@@ -1,0 +1,12 @@
+schema_version 1 data {status OK code 0 raw {SUCCESS:created ddr4_0} options {-code 0 -level 0} warning_count 0 critical_count 0 error_count 0 messages {} evidence_path C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0002.tcldict before_log C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0002.tcldict.before.log log_path C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0002.tcldict.after.log native_counts_before {WARNING 0 {CRITICAL WARNING} 0 ERROR 0} native_counts_after {WARNING 28 {CRITICAL WARNING} 0 ERROR 0} output {create_bd_cell: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 960.391 ; gain = 51.270
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /ilmb_cntlr/SLMB/Mem'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /second_ilmb_cntlr/SLMB/Mem'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /dlmb_cntlr/SLMB/Mem'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /second_dlmb_cntlr/SLMB/Mem'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /iomodule_0/SLMB/Reg'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_object /iomodule_0/SLMB/IO'
+INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_I: Setting C_BASE_VECTORS to 0x00000000.
+ATTEMPT:/ddr4_0 count=1/10 operation=create
+INFO: [Device 21-403] Loading part xcsu25p-cmva361-2-e
+create_bd_cell: Time (s): cpu = 00:00:25 ; elapsed = 00:00:31 . Memory (MB): peak = 1027.703 ; gain = 444.070
+} native_log C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0002.tcldict.native.log native_log_source C:/Users/chris/OneDrive/Documentos/Uart1/.vivado-ai/vivado_proxy_41444.log native_log_offsets {4302 5092} unprinted_warning_count 28 expected SUCCESS:created elapsed_ms 31325}

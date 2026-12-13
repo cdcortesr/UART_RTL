@@ -1,8 +1,5 @@
 {
- "native": true,
- "serial": 4,
- "command": "set __ipcfg_request_seq 4\n\nset __ipcfg_reply [lite::catalog [encoding convertfrom utf-8 [binary decode base64 {RERSNCBTRFJBTQ==}]] 6 0 0]\nset __ipcfg_reply_seq 4\nset __ipcfg_reply",
- "status": "OK",
- "elapsed_seconds": 0.073,
- "result": "CATALOG:CANDIDATES matched 10 offset 0 shown {{vlnv xilinx.com:ip:ddr4:2.2 matched_terms {ddr4 sdram} display_name {ddr4 sdram (mig)}} {vlnv xilinx.com:ip:ddr4_phy:2.1 matched_terms {ddr4 sdram} display_name {ddr4 sdram phy ip}} {vlnv xilinx.com:ip:ddr3:1.4 matched_terms sdram display_name {ddr3 sdram (mig)}} {vlnv xilinx.com:ip:lpddr3:1.0 matched_terms sdram display_name {lpddr3 sdram (mig)}} {vlnv xilinx.com:ip:ddr3_phy:1.3 matched_terms sdram display_name {ddr3 sdram phy ip}} {vlnv xilinx.com:interface.param:lpddr4:1.0 matched_terms ddr4 display_name lpddr4}} more 1 choice_required 1 availability_scope deferred compatibility_checks 0 unavailable {}"
+ "database_query_timing": true,
+ "op": "support_table",
+ "elapsed_seconds": 2.4866555002518
 }

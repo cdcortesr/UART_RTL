@@ -1,0 +1,11 @@
+schema_version 1 data {status OK code 0 raw {SUCCESS:created ddr4_0} options {-code 0 -level 0} warning_count 0 critical_count 0 error_count 0 messages {} evidence_path C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0004.tcldict before_log C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0004.tcldict.before.log log_path C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0004.tcldict.after.log native_counts_before {WARNING 0 {CRITICAL WARNING} 0 ERROR 0} native_counts_after {WARNING 21 {CRITICAL WARNING} 0 ERROR 0} history_reordered 1 output {2026/12/12 21:59:52.806163 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 21:59:52.816666 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 21:59:52.817722 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:01.406114 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:02.793445 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:02.803310 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:02.804482 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:12.812175 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:12.825861 vivado-proxy: HELLO handshake complete, protocol v3
+2026/12/12 22:00:12.826919 vivado-proxy: HELLO handshake complete, protocol v3
+} native_log C:/Users/chris/OneDrive/Documentos/Uart1/evidence/ddr4_0-create-0004.tcldict.native.log native_log_source C:/Users/chris/OneDrive/Documentos/Uart1/.vivado-ai/vivado_proxy_37748.log native_log_offsets {5116 5906} unprinted_warning_count 21 expected SUCCESS:created elapsed_ms 36553}

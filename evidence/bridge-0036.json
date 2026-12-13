@@ -1,0 +1,56 @@
+{
+ "seq": 5,
+ "request": {
+  "op": "begin",
+  "ip": "xilinx.com:ip:ddr4:2.2",
+  "cell": "ddr4_0",
+  "part": "xcsu25p-cmva361-2-e",
+  "task": "Configure the DDR4 controller and PHY with an AXI4 slave accessible to the existing MicroBlaze for Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 at no more than 1866 Mb/s, use the confirmed 100 MHz clk_in1_0 source on E19 where supported, and select legal FPGA DDR4 package pins for the custom PCB.",
+  "requirements": [
+   "Complete DDR4 controller and PHY",
+   "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component",
+   "DDR4 data rate at most 1866 Mb/s",
+   "100 MHz input reference from clk_in1_0 at E19 where supported",
+   "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB",
+   "AXI4 slave interface for the existing MicroBlaze"
+  ]
+ },
+ "reply": {
+  "stage": "discovering",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "Complete DDR4 controller and PHY"
+   },
+   {
+    "id": "r2",
+    "text": "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component"
+   },
+   {
+    "id": "r3",
+    "text": "DDR4 data rate at most 1866 Mb/s"
+   },
+   {
+    "id": "r4",
+    "text": "100 MHz input reference from clk_in1_0 at E19 where supported"
+   },
+   {
+    "id": "r5",
+    "text": "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB"
+   },
+   {
+    "id": "r6",
+    "text": "AXI4 slave interface for the existing MicroBlaze"
+   }
+  ],
+  "next_op": "describe",
+  "vlnv": "xilinx.com:ip:ddr4:2.2",
+  "build": "6713330",
+  "catalog": [],
+  "discovery": "database",
+  "port_dependencies": null,
+  "nested_containers": [],
+  "metadata_scope": "source_candidates_require_live_validation"
+ },
+ "failed": false
+}

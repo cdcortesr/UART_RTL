@@ -1,0 +1,57 @@
+{
+ "seq": 2,
+ "request": {
+  "op": "choose_ip",
+  "candidate_id": "i3"
+ },
+ "reply": {
+  "stage": "discovering",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "Complete DDR4 controller and PHY"
+   },
+   {
+    "id": "r2",
+    "text": "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component"
+   },
+   {
+    "id": "r3",
+    "text": "DDR4 data rate at most 1866 Mb/s"
+   },
+   {
+    "id": "r4",
+    "text": "100 MHz input reference from clk_in1_0 at E19 where supported"
+   },
+   {
+    "id": "r5",
+    "text": "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB"
+   }
+  ],
+  "next_op": "describe",
+  "multi_cell_scope": {
+   "cell": "ddr4_0",
+   "named_cells": [
+    "ddr4_0",
+    "clk_in1_0"
+   ],
+   "note": "This ledger is scoped to the named cell; finish it before beginning the next cell."
+  },
+  "vlnv": "xilinx.com:ip:ddr4:2.2",
+  "build": "6713330",
+  "catalog": [],
+  "discovery": "database",
+  "port_dependencies": null,
+  "nested_containers": [],
+  "metadata_scope": "source_candidates_require_live_validation",
+  "candidate_validation": {
+   "status": "inconclusive",
+   "matched_requirements": [],
+   "writable_keys": [],
+   "trial_write": null
+  },
+  "rejected_candidates": [],
+  "reselection_used": false
+ },
+ "failed": false
+}

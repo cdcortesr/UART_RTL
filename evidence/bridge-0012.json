@@ -1,9 +1,5 @@
 {
- "seq": 2,
- "request": {
-  "op": "choose_ip",
-  "candidate_id": "i2"
- },
- "error": "NATIVE_ERROR: CELL:PARTIAL reason {CONFIGURE_FAIL:CREATE_ERROR:ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors. } evidence C:/Users/christian.rivera/Documents/Uart1/evidence/ddr4_0-create-0001.tcldict; evidence=C:\\Users\\christian.rivera\\Documents\\Uart1\\evidence\\bridge-0011.json",
- "failed": true
+ "database_query_timing": true,
+ "op": "part_support",
+ "elapsed_seconds": 0.01935849990695715
 }

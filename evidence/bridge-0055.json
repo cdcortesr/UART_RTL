@@ -1,0 +1,62 @@
+{
+ "seq": 8,
+ "request": {
+  "op": "begin",
+  "ip": "xilinx.com:ip:ddr4:2.2",
+  "cell": "ddr4_0",
+  "task": "Configure the DDR4 controller and PHY for Micron MT40A1G8AG-062E:R x8, maximum 1866 Mb/s, with AXI4 access, using the existing board's 100 MHz clock source.",
+  "requirements": [
+   "Micron MT40A1G8AG-062E:R memory part",
+   "8-bit DDR4 data width",
+   "maximum DDR4 transfer rate 1866 Mb/s",
+   "complete memory controller with PHY",
+   "AXI4 slave interface enabled",
+   "100 MHz board clock source"
+  ]
+ },
+ "reply": {
+  "stage": "discovering",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "Micron MT40A1G8AG-062E:R memory part"
+   },
+   {
+    "id": "r2",
+    "text": "8-bit DDR4 data width"
+   },
+   {
+    "id": "r3",
+    "text": "maximum DDR4 transfer rate 1866 Mb/s"
+   },
+   {
+    "id": "r4",
+    "text": "complete memory controller with PHY"
+   },
+   {
+    "id": "r5",
+    "text": "AXI4 slave interface enabled"
+   },
+   {
+    "id": "r6",
+    "text": "100 MHz board clock source"
+   },
+   {
+    "id": "r7",
+    "text": "R x8"
+   }
+  ],
+  "next_op": "describe",
+  "added_task_requirements": [
+   "R x8"
+  ],
+  "vlnv": "xilinx.com:ip:ddr4:2.2",
+  "build": "6713330",
+  "catalog": [],
+  "discovery": "database",
+  "port_dependencies": null,
+  "nested_containers": [],
+  "metadata_scope": "source_candidates_require_live_validation"
+ },
+ "failed": false
+}

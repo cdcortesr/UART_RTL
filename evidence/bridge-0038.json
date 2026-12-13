@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 18,
+ "command": "set __ipcfg_request_seq 18\n\nset __ipcfg_reply [lite::gates [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0OjIuMg==}]] [list [encoding convertfrom utf-8 [binary decode base64 {YXhpNA==}]] [encoding convertfrom utf-8 [binary decode base64 {c2xhdmU=}]] [encoding convertfrom utf-8 [binary decode base64 {aW50ZXJmYWNl}]] [encoding convertfrom utf-8 [binary decode base64 {ZXhpc3Rpbmc=}]] [encoding convertfrom utf-8 [binary decode base64 {bWljcm9ibGF6ZQ==}]]] 4]\nset __ipcfg_reply_seq 18\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.053,
+ "result": "GATES:OK matched 0 offset 0 shown 0 more 0 dependencies {} evidence C:/Users/chris/OneDrive/Documentos/Uart1/evidence/metadata-gates-0008.tcldict"
+}

@@ -1,0 +1,11 @@
+{
+ "seq": 6,
+ "request": {
+  "op": "describe",
+  "queries": [
+   "r6"
+  ]
+ },
+ "error": "NATIVE_ERROR: LIVE_FAIL:unknown CONFIG key; evidence=C:\\Users\\chris\\OneDrive\\Documentos\\Uart1\\evidence\\bridge-0039.json",
+ "failed": true
+}

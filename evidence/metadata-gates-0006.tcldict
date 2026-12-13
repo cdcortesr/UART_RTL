@@ -1,0 +1,8 @@
+schema_version 1 data {metadata {identity {{Vivado v2026.2 (64-bit)
+SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+Tool Version Limit: 2026.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+} xcsu25p-cmva361-2-e xilinx.com:ip:ddr4:2.2} vlnv xilinx.com:ip:ddr4:2.2 file C:/Users/chris/OneDrive/Documentos/Uart1/evidence/lite_meta_5.txt} published_count 168 dependencies {C0_DDR4_APP_RESTORE_COMPLETE PE:C0_DDR4_APP_RESTORE_COMPLETE:C0.DDR4_SAVE_RESTORE C0_DDR4 {PE:C0_DDR4:C0.CONTROLLERTYPE PHY_ONLY} C0_DDR4_ACT_N {PE:C0_DDR4_ACT_N:C0.CONTROLLERTYPE PHY_ONLY} C0_DDR4_ADR {PE:C0_DDR4_ADR:C0.CONTROLLERTYPE PHY_ONLY}}}

@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 30,
+ "command": "set __ipcfg_request_seq 30\n\nset __ipcfg_reply [lite::partial_save]\nset __ipcfg_reply_seq 30\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.017,
+ "result": "SAVE:OK"
+}

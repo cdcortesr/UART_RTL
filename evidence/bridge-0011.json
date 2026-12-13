@@ -1,8 +1,76 @@
 {
- "native": true,
- "serial": 8,
- "command": "set __ipcfg_request_seq 8\nset __cell [lite::open_cell [encoding convertfrom utf-8 [binary decode base64 {eGlsaW54LmNvbTppcDpkZHI0X3BsOjEuMA==}]] [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]\nif {[lindex $__cell 0] ne \"CELL:OK\"} {error $__cell}\n\nset __ipcfg_reply [dict create vlnv [get_property VLNV [get_bd_cells [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]] properties [list_property [get_bd_cells [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]] version [version]]\nset __ipcfg_reply_seq 8\nset __ipcfg_reply",
- "status": "ERR",
- "elapsed_seconds": 1.421,
- "result": "CELL:PARTIAL reason {CONFIGURE_FAIL:CREATE_ERROR:ERROR: [Common 17-39] 'create_bd_cell' failed due to earlier errors. } evidence C:/Users/christian.rivera/Documents/Uart1/evidence/ddr4_0-create-0001.tcldict"
+ "structured_ip_discovery": true,
+ "backend": "database",
+ "query": "DDR4 controller and PHY",
+ "candidates": [
+  {
+   "vlnv": "xilinx.com:ip:vcu_ddr4_controller:1.1",
+   "label": "ZYNQ UltraScale+ VCU DDR4 Controller",
+   "description": "ZYNQ UltraScale+ VCU DDR4 Controller IP",
+   "description_truncated": false,
+   "compatibility": "release_support_list_not_live_validated",
+   "requested_part": "xcsu25p-cmva361-2-e",
+   "catalog_families": [
+    "qzynquplus",
+    "zynquplus"
+   ],
+   "interface_names": [
+    "AXI4"
+   ],
+   "hidden_subcore": false,
+   "requires_live_validation": true,
+   "catalog_part_supported": false,
+   "catalog_part_status": "not_supported_on_requested_part"
+  },
+  {
+   "vlnv": "xilinx.com:ip:ddr4_pl:1.0",
+   "label": "Versal Soft DDR4 Memory Controller",
+   "description": "Versal Soft DDR4 Memory Controller",
+   "description_truncated": false,
+   "compatibility": "release_support_list_not_live_validated",
+   "requested_part": "xcsu25p-cmva361-2-e",
+   "catalog_families": [
+    "aversalaiedge",
+    "qrversalaicore",
+    "qrversalaiedge",
+    "qversalaicore",
+    "qversalaiedge",
+    "qversalpremium",
+    "qversalprime",
+    "versalaicore"
+   ],
+   "interface_names": [
+    "AXI4"
+   ],
+   "hidden_subcore": false,
+   "requires_live_validation": true,
+   "catalog_part_supported": false,
+   "catalog_part_status": "not_supported_on_requested_part"
+  },
+  {
+   "vlnv": "xilinx.com:ip:ddr4:2.2",
+   "label": "DDR4 SDRAM (MIG)",
+   "description": "DDR4 Interface Generator for Ultrascale Architecture",
+   "description_truncated": false,
+   "compatibility": "release_support_list_not_live_validated",
+   "requested_part": "xcsu25p-cmva361-2-e",
+   "catalog_families": [
+    "aartixuplus",
+    "artixuplus",
+    "aspartanuplus",
+    "azynquplus",
+    "kintexu",
+    "kintexuplus",
+    "qkintexu",
+    "qkintexuplus"
+   ],
+   "interface_names": [
+    "AXI4"
+   ],
+   "hidden_subcore": false,
+   "requires_live_validation": true,
+   "catalog_part_supported": true,
+   "catalog_part_status": "Production"
+  }
+ ]
 }

@@ -1,0 +1,8 @@
+{
+ "native": true,
+ "serial": 23,
+ "command": "set __ipcfg_request_seq 23\n\nset __ipcfg_reply [lite::reset_cell [encoding convertfrom utf-8 [binary decode base64 {ZGRyNF8w}]]]\nset __ipcfg_reply_seq 23\nset __ipcfg_reply",
+ "status": "OK",
+ "elapsed_seconds": 0.0,
+ "result": "RESET:NONE cell ddr4_0"
+}

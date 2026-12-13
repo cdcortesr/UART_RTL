@@ -113,7 +113,9 @@ begin
 			frame_err_p 	<= '0';
 			parity_err_p	<= '0';
 			st_detected_s 	<= FALSE;				
-		elsif (clk_rx_p= '1') then
+		elsif rising_edge(clk) then
+		  -- Detect the start edge even when it falls between oversampling ticks.
+		  if clk_rx_p = '1' or rx_state_s = IDLE then
 			case rx_state_s is
 				when IDLE =>
 					if (valid_aux = '1' AND ready_p = '1') then
@@ -172,6 +174,7 @@ begin
 						st_detected_s <= FALSE;		-- Set to false so halfbit process stops counting until next frame is detected
 					end if;
 			end case;
+		  end if;
 		end if;
 	end process FSM;
 	-- halfbit process counts the number of oversampling clock cycles and generates a half_bit and full_bit signal to be used by the FSM
@@ -183,7 +186,8 @@ begin
 			bits_in_frame_s	<= 0;
 			half_bit_s	<= FALSE;
 			full_bit_s <= FALSE;
-		elsif(st_detected_s = TRUE AND clk_rx_p = '1') then
+		elsif rising_edge(clk) then
+		  if st_detected_s = TRUE AND clk_rx_p = '1' then
 			count_v := count_v + 1;
 			case oversampling_g is
 				when x8 =>
@@ -212,6 +216,7 @@ begin
 			if (rx_state_s = STOP AND full_bit_s = TRUE) then
 				bits_in_frame_s <= 0;
 			end if;
+		  end if;
 		end if;
 	end process halfbit;
 	

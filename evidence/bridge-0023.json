@@ -1,0 +1,65 @@
+{
+ "seq": 4,
+ "request": {
+  "op": "finish"
+ },
+ "reply": {
+  "stage": "finished",
+  "unresolved": [
+   {
+    "id": "r1",
+    "text": "Complete DDR4 controller and PHY"
+   },
+   {
+    "id": "r2",
+    "text": "Micron MT40A1G8AG-062E:R 8Gb x8 DDR4 component"
+   },
+   {
+    "id": "r3",
+    "text": "DDR4 data rate at most 1866 Mb/s"
+   },
+   {
+    "id": "r4",
+    "text": "100 MHz input reference from clk_in1_0 at E19 where supported"
+   },
+   {
+    "id": "r5",
+    "text": "Legal DDR4 package pins on xcsu25p-cmva361-2-e for custom PCB"
+   }
+  ],
+  "next_op": "begin",
+  "multi_cell_scope": {
+   "cell": "ddr4_0",
+   "named_cells": [
+    "ddr4_0",
+    "clk_in1_0"
+   ],
+   "note": "This ledger is scoped to the named cell; finish it before beginning the next cell."
+  },
+  "full": false,
+  "session_closed": false,
+  "session_preserved": true,
+  "reason": "Unresolved requirements; no configuration applied",
+  "native_receipt": "SAVE:OK",
+  "coverage_scope": "unresolved_original_requirements",
+  "requires_original_task_check": true,
+  "session_note": "Saved. Vivado and the project stay open: begin the next cell in this session, or call vivado_stop only when the user says the design is done.",
+  "saved_result": {
+   "identified_ip": "ddr4",
+   "vlnv": "xilinx.com:ip:ddr4:2.2",
+   "as_configured": {},
+   "source": "saved_native_readback"
+  },
+  "coverage_gaps": [
+   "literal not realized: ddr4_0",
+   "literal not realized: MT40A1G8AG-062E:R",
+   "literal not realized: x8",
+   "literal not realized: clk_in1_0",
+   "literal not realized: E19",
+   "literal not realized: 8Gb",
+   "literal not realized: 1866 Mb",
+   "literal not realized: 100 MHz"
+  ]
+ },
+ "failed": false
+}
