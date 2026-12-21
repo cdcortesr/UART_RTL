@@ -30,11 +30,11 @@
         "SET_DW_TO_40": [ { "value": "false", "resolve_type": "user", "usage": "all" } ],
         "DIFF_TERM_SYSCLK": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "C0_DDR4_BOARD_INTERFACE": [ { "value": "Custom", "resolve_type": "user", "usage": "all" } ],
-        "C0.DDR4_TimePeriod": [ { "value": "1073", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C0.DDR4_InputClockPeriod": [ { "value": "2503", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C0.DDR4_TimePeriod": [ { "value": "1071", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C0.DDR4_InputClockPeriod": [ { "value": "9997", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_Specify_MandD": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
-        "C0.DDR4_CLKFBOUT_MULT": [ { "value": "7", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
-        "C0.DDR4_DIVCLK_DIVIDE": [ { "value": "2", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
+        "C0.DDR4_CLKFBOUT_MULT": [ { "value": "14", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
+        "C0.DDR4_DIVCLK_DIVIDE": [ { "value": "1", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C0.DDR4_CLKOUT0_DIVIDE": [ { "value": "6", "resolve_type": "user", "format": "long", "enabled": false, "usage": "all" } ],
         "C0.DDR4_PhyClockRatio": [ { "value": "4:1", "resolve_type": "user", "usage": "all" } ],
         "C0.DDR4_MemoryType": [ { "value": "Components", "resolve_type": "user", "usage": "all" } ],
@@ -71,16 +71,16 @@
         "C0.DDR4_SELF_REFRESH": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "C0.DDR4_SAVE_RESTORE": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "C0.DDR4_RESTORE_CRC": [ { "value": "false", "resolve_type": "user", "format": "bool", "enabled": false, "usage": "all" } ],
-        "ADDN_UI_CLKOUT1_FREQ_HZ": [ { "value": "None", "resolve_type": "user", "usage": "all" } ],
+        "ADDN_UI_CLKOUT1_FREQ_HZ": [ { "value": "100", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "ADDN_UI_CLKOUT2_FREQ_HZ": [ { "value": "None", "resolve_type": "user", "usage": "all" } ],
         "ADDN_UI_CLKOUT3_FREQ_HZ": [ { "value": "None", "resolve_type": "user", "usage": "all" } ],
         "ADDN_UI_CLKOUT4_FREQ_HZ": [ { "value": "None", "resolve_type": "user", "usage": "all" } ],
         "CLKOUT6": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "Component_Name": [ { "value": "BlockDesign_ddr4_0_0", "resolve_type": "user", "usage": "all" } ],
         "No_Controller": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "System_Clock": [ { "value": "No_Buffer", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
+        "System_Clock": [ { "value": "Differential", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "Reference_Clock": [ { "value": "Differential", "resolve_type": "user", "usage": "all" } ],
-        "Debug_Signal": [ { "value": "Disable", "resolve_type": "user", "usage": "all" } ],
+        "Debug_Signal": [ { "value": "Disable", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "IO_Power_Reduction": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "DCI_Cascade": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "Default_Bank_Selections": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
@@ -154,7 +154,7 @@
       },
       "model_parameters": {
         "C0.DDR4_Mem_Add_Map": [ { "value": "ROW_COLUMN_BANK", "resolve_type": "generated", "usage": "simulation.tlm" } ],
-        "System_Clock": [ { "value": "No_Buffer", "resolve_type": "generated", "usage": "simulation.tlm" } ],
+        "System_Clock": [ { "value": "Differential", "resolve_type": "generated", "usage": "simulation.tlm" } ],
         "C0.ControllerType": [ { "value": "DDR4_SDRAM", "resolve_type": "generated", "usage": "all" } ],
         "C0.APP_ADDR_WIDTH": [ { "value": "30", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.MEM_TYPE": [ { "value": "DDR4", "resolve_type": "generated", "usage": "all" } ],
@@ -221,7 +221,7 @@
         "C0.DDR4_RTT_WR": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_MEM": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_DBAW": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tCK": [ { "value": "1073", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C0.DDR4_tCK": [ { "value": "1071", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_Configuration": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tCKE": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tFAW": [ { "value": "20", "resolve_type": "generated", "usage": "all" } ],
@@ -229,20 +229,20 @@
         "C0.DDR4_tMRD": [ { "value": "2", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRAS": [ { "value": "30", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRCD": [ { "value": "14", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tREFI": [ { "value": "7269", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tREFI": [ { "value": "7282", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRFC": [ { "value": "327", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tRFC_dlr": [ { "value": "112", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tRFC_dlr": [ { "value": "113", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRP": [ { "value": "14", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tWR": [ { "value": "14", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tWR": [ { "value": "15", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRRD": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tRTP": [ { "value": "7", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tRTP": [ { "value": "8", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRRD_S": [ { "value": "3", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRRD_L": [ { "value": "5", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tRRD_dlr": [ { "value": "4", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tWTR": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tWTR_S": [ { "value": "3", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tWTR_L": [ { "value": "7", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_tXPR": [ { "value": "84", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tWTR_L": [ { "value": "8", "resolve_type": "generated", "usage": "all" } ],
+        "C0.DDR4_tXPR": [ { "value": "85", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tZQI": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tZQCS": [ { "value": "128", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_tZQINIT": [ { "value": "256", "resolve_type": "generated", "usage": "all" } ],
@@ -250,10 +250,10 @@
         "C0.DDR4_CLKOUTPHY_MODE": [ { "value": "VCO_2X", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_CLKOUT0_DIVIDE": [ { "value": "6", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_CLKOUT1_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C0.DDR4_CLKFBOUT_MULT": [ { "value": "7", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C0.DDR4_DIVCLK_DIVIDE": [ { "value": "2", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "CAL_INPUT_CLK_PERIOD": [ { "value": "2503", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C0.DDR4_CLKIN_PERIOD": [ { "value": "2503", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C0.DDR4_CLKFBOUT_MULT": [ { "value": "14", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C0.DDR4_DIVCLK_DIVIDE": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "CAL_INPUT_CLK_PERIOD": [ { "value": "9997", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C0.DDR4_CLKIN_PERIOD": [ { "value": "9997", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_HR_MIN_FREQ": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_DCI_CASCADE_CUTOFF": [ { "value": "1071", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_IS_FASTER_SPEED_RAM": [ { "value": "No", "resolve_type": "generated", "usage": "all" } ],
@@ -261,7 +261,7 @@
         "C0.DDR4_AXI_ADDR_WIDTH": [ { "value": "30", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_AXI_DATA_WIDTH": [ { "value": "64", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_MEM_SIZE": [ { "value": "1073741824", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C0.DDR4_UI_CLOCK": [ { "value": "232750000", "resolve_type": "generated", "format": "float", "usage": "all" } ],
+        "C0.DDR4_UI_CLOCK": [ { "value": "233250000", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "C0.DDR4_CA_MIRROR": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_IS_CUSTOM": [ { "value": "false", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_AUTO_AP_COL_A3": [ { "value": "false", "resolve_type": "generated", "format": "bool", "usage": "all" } ],
@@ -271,7 +271,7 @@
         "C0.APP_MASK_WIDTH": [ { "value": "8", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_StackHeight": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "CUSTOM_PART_ATTRIBUTES": [ { "value": "NONE", "resolve_type": "generated", "usage": "all" } ],
-        "M_ADDN_UI_CLKOUT1_FREQ_HZ": [ { "value": "0.0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
+        "M_ADDN_UI_CLKOUT1_FREQ_HZ": [ { "value": "100", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "M_ADDN_UI_CLKOUT2_FREQ_HZ": [ { "value": "0.0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "M_ADDN_UI_CLKOUT3_FREQ_HZ": [ { "value": "0.0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "M_ADDN_UI_CLKOUT4_FREQ_HZ": [ { "value": "0.0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
@@ -280,7 +280,7 @@
         "M_ADDN_UI_CLKOUT3_PHASE": [ { "value": "0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "M_ADDN_UI_CLKOUT4_PHASE": [ { "value": "0", "resolve_type": "generated", "format": "float", "usage": "all" } ],
         "CLKOUT0_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "CLKOUT1_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "CLKOUT1_DIVIDE": [ { "value": "14", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "CLKOUT2_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "CLKOUT3_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "CLKOUT4_DIVIDE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -311,14 +311,15 @@
         "SHAREDDIR": [ { "value": "../../ipshared" } ],
         "SWPRODUCT": [ { "value": "Vivado" } ],
         "SWVERSION": [ { "value": "2026.2" } ],
-        "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
+        "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
       }
     },
     "boundary": {
       "ports": {
         "c0_init_calib_complete": [ { "direction": "out" } ],
         "dbg_clk": [ { "direction": "out" } ],
-        "c0_sys_clk_i": [ { "direction": "in", "driver_value": "0" } ],
+        "c0_sys_clk_p": [ { "direction": "in", "driver_value": "0" } ],
+        "c0_sys_clk_n": [ { "direction": "in", "driver_value": "0" } ],
         "dbg_bus": [ { "direction": "out", "size_left": "511", "size_right": "0", "driver_value": "0" } ],
         "c0_ddr4_adr": [ { "direction": "out", "size_left": "16", "size_right": "0" } ],
         "c0_ddr4_ba": [ { "direction": "out", "size_left": "1", "size_right": "0" } ],
@@ -374,25 +375,22 @@
         "c0_ddr4_s_axi_rresp": [ { "direction": "out", "size_left": "1", "size_right": "0", "driver_value": "0" } ],
         "c0_ddr4_s_axi_rid": [ { "direction": "out", "size_left": "0", "size_right": "0", "driver_value": "0" } ],
         "c0_ddr4_s_axi_rdata": [ { "direction": "out", "size_left": "63", "size_right": "0", "driver_value": "0" } ],
+        "addn_ui_clkout1": [ { "direction": "out" } ],
         "sys_rst": [ { "direction": "in" } ]
       },
       "interfaces": {
-        "C0_SYS_CLK_I": {
-          "vlnv": "xilinx.com:signal:clock:1.0",
-          "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
+        "C0_SYS_CLK": {
+          "vlnv": "xilinx.com:interface:diff_clock:1.0",
+          "abstraction_type": "xilinx.com:interface:diff_clock_rtl:1.0",
           "mode": "slave",
           "parameters": {
-            "FREQ_HZ": [ { "value": "399404761", "value_src": "ip_propagated", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "FREQ_TOLERANCE_HZ": [ { "value": "0", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "PHASE": [ { "value": "0.0", "value_src": "ip_propagated", "value_permission": "bd", "resolve_type": "generated", "format": "float", "is_ips_inferred": true, "is_static_object": false } ],
-            "CLK_DOMAIN": [ { "value": "BlockDesign_ddr_ref_clk_0_clk_out1", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_BUSIF": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_PORT": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_RESET": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+            "BOARD.ASSOCIATED_PARAM": [ { "value": "C0_CLOCK_BOARD_INTERFACE", "value_src": "constant", "value_permission": "bd", "usage": "all" } ],
+            "CAN_DEBUG": [ { "value": "false", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
+            "FREQ_HZ": [ { "value": "100000000", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ]
           },
           "port_maps": {
-            "CLK": [ { "physical_name": "c0_sys_clk_i" } ]
+            "CLK_N": [ { "physical_name": "c0_sys_clk_n" } ],
+            "CLK_P": [ { "physical_name": "c0_sys_clk_p" } ]
           }
         },
         "C0_DDR4": {
@@ -402,19 +400,19 @@
           "parameters": {
             "BOARD.ASSOCIATED_PARAM": [ { "value": "C0_DDR4_BOARD_INTERFACE", "value_src": "constant", "value_permission": "bd", "usage": "all" } ],
             "CAN_DEBUG": [ { "value": "false", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
-            "TIMEPERIOD_PS": [ { "value": "1073", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "MEMORY_TYPE": [ { "value": "Components", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "TIMEPERIOD_PS": [ { "value": "1071", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "MEMORY_TYPE": [ { "value": "Components", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
             "MEMORY_PART": [ { "value": "MT40A1G8SA-075", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "DATA_WIDTH": [ { "value": "8", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "CS_ENABLED": [ { "value": "true", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
-            "DATA_MASK_ENABLED": [ { "value": "DM_NO_DBI", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
-            "SLOT": [ { "value": "Single", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "DATA_WIDTH": [ { "value": "8", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "CS_ENABLED": [ { "value": "true", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
+            "DATA_MASK_ENABLED": [ { "value": "DM_NO_DBI", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "bool", "is_ips_inferred": true, "is_static_object": false } ],
+            "SLOT": [ { "value": "Single", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
             "CUSTOM_PARTS": [ { "value": "no_file_loaded", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "MEM_ADDR_MAP": [ { "value": "ROW_COLUMN_BANK", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "BURST_LENGTH": [ { "value": "8", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "AXI_ARBITRATION_SCHEME": [ { "value": "RD_PRI_REG", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "CAS_LATENCY": [ { "value": "13", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "CAS_WRITE_LATENCY": [ { "value": "10", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ]
+            "MEM_ADDR_MAP": [ { "value": "ROW_COLUMN_BANK", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "BURST_LENGTH": [ { "value": "8", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "AXI_ARBITRATION_SCHEME": [ { "value": "RD_PRI_REG", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "CAS_LATENCY": [ { "value": "13", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "CAS_WRITE_LATENCY": [ { "value": "10", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ]
           },
           "port_maps": {
             "ACT_N": [ { "physical_name": "c0_ddr4_act_n" } ],
@@ -439,7 +437,7 @@
           "mode": "slave",
           "memory_map_ref": "C0_DDR4_MEMORY_MAP",
           "parameters": {
-            "FREQ_HZ": [ { "value": "232750000", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "all" } ],
+            "FREQ_HZ": [ { "value": "233250000", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "all" } ],
             "DATA_WIDTH": [ { "value": "64", "value_src": "auto", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "PROTOCOL": [ { "value": "AXI4", "value_src": "auto", "value_permission": "bd", "resolve_type": "generated", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "ID_WIDTH": [ { "value": "1", "value_src": "propagated", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
@@ -540,7 +538,7 @@
           "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
           "mode": "master",
           "parameters": {
-            "FREQ_HZ": [ { "value": "232750000", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "all" } ],
+            "FREQ_HZ": [ { "value": "233250000", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "all" } ],
             "PHASE": [ { "value": "0.00", "value_src": "constant", "value_permission": "bd", "format": "float", "usage": "all" } ],
             "ASSOCIATED_BUSIF": [ { "value": "C0_DDR4_S_AXI:C0_DDR4_S_AXI_CTRL", "value_src": "constant", "value_permission": "bd", "usage": "all" } ],
             "ASSOCIATED_RESET": [ { "value": "c0_ddr4_aresetn:c0_ddr4_ui_clk_sync_rst", "value_src": "constant", "value_permission": "bd", "usage": "all" } ],
@@ -551,6 +549,25 @@
           },
           "port_maps": {
             "CLK": [ { "physical_name": "c0_ddr4_ui_clk" } ]
+          }
+        },
+        "ADDN_UI_CLKOUT1": {
+          "vlnv": "xilinx.com:signal:clock:1.0",
+          "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
+          "mode": "master",
+          "parameters": {
+            "FREQ_HZ": [ { "value": "100000000", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "all" } ],
+            "PHASE": [ { "value": "0", "value_permission": "bd", "resolve_type": "dependent", "format": "float", "usage": "all" } ],
+            "ASSOCIATED_ASYNC_RESET": [ { "value": "c0_aresetn", "value_src": "constant", "value_permission": "bd", "usage": "all" } ],
+            "FREQ_TOLERANCE_HZ": [ { "value": "0", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "CLK_DOMAIN": [ { "value": "BlockDesign_ddr4_0_0_c0_ddr4_ui_clk", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_BUSIF": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_PORT": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_RESET": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "CLK": [ { "physical_name": "addn_ui_clkout1" } ]
           }
         },
         "SYSTEM_RESET": {
@@ -598,5 +615,5 @@
       }
     }
   },
-  "checksum": "40aa8e72"
+  "checksum": "246e6cf3"
 }

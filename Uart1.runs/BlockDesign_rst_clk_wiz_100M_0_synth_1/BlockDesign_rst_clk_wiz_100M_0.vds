@@ -1,0 +1,366 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Mon Dec 21 15:22:00 2026
+# Process ID         : 7516
+# Current directory  : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1
+# Command line       : vivado.exe -log BlockDesign_rst_clk_wiz_100M_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source BlockDesign_rst_clk_wiz_100M_0.tcl
+# Log file           : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1/BlockDesign_rst_clk_wiz_100M_0.vds
+# Journal file       : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1\vivado.jou
+# Running On         : L-IRQCRIVERA1
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3379 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33777 MB
+# Swap memory        : 11959 MB
+# Total Virtual      : 45736 MB
+# Available Virtual  : 4031 MB
+#-----------------------------------------------------------
+Sourcing tcl script 'C:/Users/christian.rivera/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+source BlockDesign_rst_clk_wiz_100M_0.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 589.121 ; gain = 303.809
+Command: synth_design -top BlockDesign_rst_clk_wiz_100M_0 -part xcsu45p-sbvd529-1-e -incremental_mode off -mode out_of_context
+Starting synth_design
+INFO: [IP_Flow 19-2162] IP 'BlockDesign_rst_clk_wiz_100M_0' is locked:
+* Current project part 'xcsu45p-sbvd529-1-e' and the part 'xcsu25p-cmva361-2-e' used to customize the IP 'BlockDesign_rst_clk_wiz_100M_0' do not match.
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
+INFO: [Device 21-403] Loading part xcsu45p-sbvd529-1-e
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1038.516 ; gain = 363.070 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13832
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1626.918 ; gain = 588.402
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'BlockDesign_rst_clk_wiz_100M_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/synth/BlockDesign_rst_clk_wiz_100M_0.vhd:74]
+	Parameter C_FAMILY bound to: spartanuplus - type: string 
+	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_AUX_RST_WIDTH bound to: 1 - type: integer 
+	Parameter C_EXT_RESET_HIGH bound to: 1'b0 
+	Parameter C_AUX_RESET_HIGH bound to: 1'b0 
+	Parameter C_NUM_BUS_RST bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_RST bound to: 1 - type: integer 
+	Parameter C_NUM_INTERCONNECT_ARESETN bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_ARESETN bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'proc_sys_reset' declared at 'c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/synth/BlockDesign_rst_clk_wiz_100M_0.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1371]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1387]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1413]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1436]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1460]
+INFO: [Synth 8-638] synthesizing module 'lpf' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-3491] module 'SRL16' declared at 'C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:174270' bound to instance 'POR_SRL_I' of component 'SRL16' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:873]
+INFO: [Synth 8-6157] synthesizing module 'SRL16' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:174270]
+INFO: [Synth 8-6155] done synthesizing module 'SRL16' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:174270]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_EXT' of component 'xpm_cdc_single' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:968]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1015]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-638] synthesizing module 'sequence_psr' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-638] synthesizing module 'upcnt_n' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/21cf/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+INFO: [Synth 8-256] done synthesizing module 'BlockDesign_rst_clk_wiz_100M_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/synth/BlockDesign_rst_clk_wiz_100M_0.vhd:74]
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1756.094 ; gain = 717.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1756.094 ; gain = 717.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1756.094 ; gain = 717.578
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1756.094 ; gain = 717.578 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1756.094 ; gain = 717.578 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1756.094 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.108 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.138 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:17 ; elapsed = 00:00:22 . Memory (MB): peak = 1756.094 ; gain = 1080.648 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.519 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1756.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_ooc.xdc] for cell 'U0'
+create_clock: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1825.852 ; gain = 18.113
+Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_ooc.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_ooc.xdc complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1825.852 ; gain = 18.113 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1825.852 ; gain = 18.113 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_rst_clk_wiz_100M_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_rst_clk_wiz_100M_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 2 XPM XDC files have been applied to the design.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1825.852 ; gain = 69.758 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1825.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1825.852 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1825.887 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 1825.887 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1825.887 ; gain = 787.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcsu45p-sbvd529-1-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1825.887 ; gain = 787.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1825.887 ; gain = 787.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:36 . Memory (MB): peak = 1825.887 ; gain = 787.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    6 Bit       Adders := 1     
++---Registers : 
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 96 (col length:48)
+BRAMs: 144 (col length: RAMB18 48 RAMB36 24)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:38 . Memory (MB): peak = 1825.887 ; gain = 787.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:44 ; elapsed = 00:00:54 . Memory (MB): peak = 2132.531 ; gain = 1094.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:44 ; elapsed = 00:00:55 . Memory (MB): peak = 2132.996 ; gain = 1094.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:44 ; elapsed = 00:00:55 . Memory (MB): peak = 2161.609 ; gain = 1123.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     5|
+|2     |LUT2  |     9|
+|3     |LUT3  |     1|
+|4     |LUT4  |     6|
+|5     |LUT5  |     2|
+|6     |LUT6  |     1|
+|7     |SRL16 |     1|
+|8     |FDRE  |    33|
+|9     |FDSE  |     4|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:52 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:58 . Memory (MB): peak = 2428.348 ; gain = 1320.039
+Synthesis Optimization Complete : Time (s): cpu = 00:00:53 ; elapsed = 00:01:06 . Memory (MB): peak = 2428.348 ; gain = 1389.832
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.087 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.089 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2428.348 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.063 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.174 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.516 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2428.348 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.305 . Memory (MB): peak = 2435.953 ; gain = 7.605 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2435.953 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 2435.965 ; gain = 0.012 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.421 . Memory (MB): peak = 2435.965 ; gain = 7.617 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2435.965 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2435.965 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Synth Design complete | Checksum: c16e2750
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+102 Infos, 15 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:59 ; elapsed = 00:01:16 . Memory (MB): peak = 2436.008 ; gain = 1760.609
+INFO: [Coretcl 2-1174] Renamed 6 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2436.008 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1/BlockDesign_rst_clk_wiz_100M_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file BlockDesign_rst_clk_wiz_100M_0_utilization_synth.rpt -pb BlockDesign_rst_clk_wiz_100M_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 15:23:43 2026...

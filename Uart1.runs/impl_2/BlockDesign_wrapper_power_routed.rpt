@@ -1,0 +1,185 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date             : Mon Dec 21 15:40:06 2026
+| Host             : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
+| Command          : report_power -file BlockDesign_wrapper_power_routed.rpt -pb BlockDesign_wrapper_power_summary_routed.pb -rpx BlockDesign_wrapper_power_routed.rpx
+| Design           : BlockDesign_wrapper
+| Device           : xcsu45p-sbvd529-1-e
+| Design State     : routed
+| Grade            : extended
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 0.655        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 0.478        |
+| Device Static (W)        | 0.177        |
+| Effective TJA (C/W)      | 2.3          |
+| Max Ambient (C)          | 98.5         |
+| Junction Temperature (C) | 26.5         |
+| Confidence Level         | Low          |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.078 |       17 |       --- |             --- |
+| CLB Logic                |     0.044 |    29572 |       --- |             --- |
+|   LUT as Distributed RAM |     0.022 |      664 |     11520 |            5.76 |
+|   LUT as Logic           |     0.019 |    10911 |     24000 |           45.46 |
+|   Register               |     0.001 |    12594 |     48000 |           26.24 |
+|   LUT as Shift Register  |    <0.001 |      163 |     11520 |            1.41 |
+|   CARRY8                 |    <0.001 |      140 |      3960 |            3.54 |
+|   Others                 |    <0.001 |     1311 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |      323 |     31680 |            1.02 |
+| Signals                  |     0.022 |    27791 |       --- |             --- |
+| Block RAM                |     0.008 |     17.5 |        72 |           24.31 |
+| MMCM                     |     0.111 |        0 |       --- |             --- |
+| PLL                      |     0.054 |        1 |       --- |             --- |
+| DSPs                     |     0.001 |        7 |        96 |            7.29 |
+| I/O                      |     0.092 |       44 |       262 |           16.79 |
+| PMCL                     |     0.067 |        0 |       --- |             --- |
+| Static Power             |     0.177 |          |           |                 |
+| Total                    |     0.654 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++------------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source           | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++------------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint           |       0.850 |     0.302 |       0.262 |      0.040 |       NA    | Unspecified | NA         |
+| Vccbram          |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccaux           |       1.800 |     0.141 |       0.090 |      0.051 |       NA    | Unspecified | NA         |
+| Vccaux_hdio      |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| Vccaux_hpio      |       1.800 |     0.036 |       0.027 |      0.008 |       NA    | Unspecified | NA         |
+| Vcco33           |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25           |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18           |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15           |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135          |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12           |       1.200 |     0.031 |       0.031 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco10           |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc           |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| Vccint_io        |       0.850 |     0.014 |       0.006 |      0.008 |       NA    | Unspecified | NA         |
+| VMGTAVCC (GTH)   |       0.900 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VMGTAVTT (GTH)   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VMGTVCCAUX (GTH) |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
++------------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 2.3                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 5.8                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++----------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+| Clock                                                                                                    | Domain                                                                                                                                                                                                         | Constraint (ns) |
++----------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+| BlockDesign_i/mdm_riscv_0/U0/MDM_Core_I1/JTAG_CONTROL_I/Test_Access_Port.BUFG_UPDATE/Using_FPGA.Native/O | BlockDesign_i/mdm_riscv_0/U0/MDM_Core_I1/JTAG_CONTROL_I/Test_Access_Port.BUFG_UPDATE/Using_FPGA.Native_0                                                                                                       |            66.7 |
+| BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/TCK                                         | BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/tck                                                                                                                                                                |            33.3 |
+| BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE                                      | BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I_n_9                                                                                                                                               |            66.7 |
+| clk_in1_p                                                                                                | clk_in1_p                                                                                                                                                                                                      |            10.0 |
+| dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/INTERNAL_TCK      | dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/DRCK                                                                                                                                             |            50.0 |
+| mmcm_clkout0                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout0                                                                                                                                                   |             4.3 |
+| mmcm_clkout1                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout1                                                                                                                                                   |            10.0 |
+| mmcm_clkout2                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout2                                                                                                                                                   |             4.3 |
+| mmcm_clkout3                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout3                                                                                                                                                   |             4.3 |
+| mmcm_clkout4                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout4                                                                                                                                                   |             4.3 |
+| mmcm_clkout5                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout5                                                                                                                                                   |            17.1 |
+| mmcm_clkout6                                                                                             | BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/mmcm_clkout6                                                                                                                                                   |             8.6 |
+| pll_clk[0]                                                                                               | BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_mig_ddr4_phy/inst/u_ddr4_phy_pll/pll_clk0                                                                                                                         |             0.5 |
+| pll_clk[0]_DIV                                                                                           | BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_mig_ddr4_phy/inst/generate_block1.u_ddr_xiphy/byte_num[0].xiphy_byte_wrapper.u_xiphy_byte_wrapper/I_CONTROL[0].GEN_I_CONTROL.u_xiphy_control/TX_BIT_CTRL_OUT0[26] |             4.3 |
++----------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++--------------------------+-----------+
+| Name                     | Power (W) |
++--------------------------+-----------+
+| BlockDesign_wrapper      |     0.411 |
+|   BlockDesign_i          |     0.408 |
+|     axi_ddr_fanout       |     0.046 |
+|       inst               |     0.046 |
+|     axi_fifo_0           |     0.004 |
+|       inst               |     0.004 |
+|     ddr4_0               |     0.347 |
+|       inst               |     0.347 |
+|     microblaze_riscv_0   |     0.008 |
+|       U0                 |     0.008 |
+|     uart_clk_gen_0       |     0.001 |
+|       inst               |     0.001 |
+|   dbg_hub                |     0.002 |
+|     inst                 |     0.002 |
+|       BSCANID.u_xsdbm_id |     0.002 |
++--------------------------+-----------+
+
+

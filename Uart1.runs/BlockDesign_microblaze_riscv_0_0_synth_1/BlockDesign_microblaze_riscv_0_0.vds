@@ -1,0 +1,619 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Mon Dec 21 15:22:00 2026
+# Process ID         : 23252
+# Current directory  : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1
+# Command line       : vivado.exe -log BlockDesign_microblaze_riscv_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source BlockDesign_microblaze_riscv_0_0.tcl
+# Log file           : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1/BlockDesign_microblaze_riscv_0_0.vds
+# Journal file       : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1\vivado.jou
+# Running On         : L-IRQCRIVERA1
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3379 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33777 MB
+# Swap memory        : 11959 MB
+# Total Virtual      : 45736 MB
+# Available Virtual  : 4399 MB
+#-----------------------------------------------------------
+Sourcing tcl script 'C:/Users/christian.rivera/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+source BlockDesign_microblaze_riscv_0_0.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 588.324 ; gain = 303.660
+Command: synth_design -top BlockDesign_microblaze_riscv_0_0 -part xcsu45p-sbvd529-1-e -incremental_mode off -mode out_of_context
+Starting synth_design
+INFO: [IP_Flow 19-2162] IP 'BlockDesign_microblaze_riscv_0_0' is locked:
+* Current project part 'xcsu45p-sbvd529-1-e' and the part 'xcsu25p-cmva361-2-e' used to customize the IP 'BlockDesign_microblaze_riscv_0_0' do not match.
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
+INFO: [Device 21-403] Loading part xcsu45p-sbvd529-1-e
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1042.062 ; gain = 359.715 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 39088
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1631.930 ; gain = 589.867
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'BlockDesign_microblaze_riscv_0_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/synth/BlockDesign_microblaze_riscv_0_0.vhd:120]
+	Parameter C_FREQ bound to: 100000000 - type: integer 
+	Parameter C_USE_CONFIG_RESET bound to: 0 - type: integer 
+	Parameter C_NUM_SYNC_FF_CLK bound to: 2 - type: integer 
+	Parameter C_NUM_SYNC_FF_CLK_IRQ bound to: 1 - type: integer 
+	Parameter C_NUM_SYNC_FF_CLK_DEBUG bound to: 2 - type: integer 
+	Parameter C_NUM_SYNC_FF_DBG_CLK bound to: 1 - type: integer 
+	Parameter C_NUM_SYNC_FF_DBG_TRACE_CLK bound to: 2 - type: integer 
+	Parameter C_FAULT_TOLERANT bound to: 0 - type: integer 
+	Parameter C_ECC_USE_CE_EXCEPTION bound to: 0 - type: integer 
+	Parameter C_LOCKSTEP_SLAVE bound to: 0 - type: integer 
+	Parameter C_LOCKSTEP_MASTER bound to: 0 - type: integer 
+	Parameter C_TEMPORAL_DEPTH bound to: 0 - type: integer 
+	Parameter C_FAMILY bound to: spartanuplus - type: string 
+	Parameter C_PART bound to: xcsu25p-cmva361-2-e - type: string 
+	Parameter C_DATA_SIZE bound to: 32 - type: integer 
+	Parameter C_LMB_DATA_SIZE bound to: 32 - type: integer 
+	Parameter C_INSTR_SIZE bound to: 32 - type: integer 
+	Parameter C_IADDR_SIZE bound to: 32 - type: integer 
+	Parameter C_PIADDR_SIZE bound to: 32 - type: integer 
+	Parameter C_DADDR_SIZE bound to: 32 - type: integer 
+	Parameter C_PDADDR_SIZE bound to: 32 - type: integer 
+	Parameter C_INSTANCE bound to: BlockDesign_microblaze_riscv_0_0 - type: string 
+	Parameter C_AVOID_PRIMITIVES bound to: 0 - type: integer 
+	Parameter C_OPTIMIZATION bound to: 0 - type: integer 
+	Parameter C_INTERCONNECT bound to: 2 - type: integer 
+	Parameter C_BASE_VECTORS bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_ARCHID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000001 
+	Parameter C_IMPID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000001 
+	Parameter C_HARTID bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_M_AXI_DP_THREAD_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_DP_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DP_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DP_EXCLUSIVE_ACCESS bound to: 0 - type: integer 
+	Parameter C_USE_AXI_DP_EXT_ADDR bound to: 0 - type: integer 
+	Parameter C_M_AXI_D_BUS_EXCEPTION bound to: 1 - type: integer 
+	Parameter C_M_AXI_IP_THREAD_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_IP_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_IP_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_I_BUS_EXCEPTION bound to: 1 - type: integer 
+	Parameter C_D_LMB bound to: 1 - type: integer 
+	Parameter C_D_LMB_PROTOCOL bound to: 0 - type: integer 
+	Parameter C_D_LMB_HAS_PROT bound to: 0 - type: integer 
+	Parameter C_D_AXI bound to: 1 - type: integer 
+	Parameter C_I_LMB bound to: 1 - type: integer 
+	Parameter C_I_LMB_PROTOCOL bound to: 0 - type: integer 
+	Parameter C_I_LMB_HAS_PROT bound to: 0 - type: integer 
+	Parameter C_I_AXI bound to: 0 - type: integer 
+	Parameter C_S_AXI bound to: 0 - type: integer 
+	Parameter C_USE_MULDIV bound to: 2 - type: integer 
+	Parameter C_USE_ATOMIC bound to: 1 - type: integer 
+	Parameter C_USE_FPU bound to: 0 - type: integer 
+	Parameter C_USE_COMPRESSION bound to: 1 - type: integer 
+	Parameter C_USE_EMBEDDED bound to: 0 - type: integer 
+	Parameter C_USE_BITMAN bound to: 0 - type: integer 
+	Parameter C_USE_CRYPTO bound to: 0 - type: integer 
+	Parameter C_FSL_LINKS bound to: 0 - type: integer 
+	Parameter C_USE_EXTENDED_FSL_INSTR bound to: 0 - type: integer 
+	Parameter C_MMU_PRIVILEGED_INSTR bound to: 0 - type: integer 
+	Parameter C_FSL_EXCEPTION bound to: 0 - type: integer 
+	Parameter C_IMPRECISE_EXCEPTIONS bound to: 0 - type: integer 
+	Parameter C_MISALIGNED_EXCEPTIONS bound to: 1 - type: integer 
+	Parameter C_ILL_INSTR_EXCEPTION bound to: 1 - type: integer 
+	Parameter C_PMP_ENTRIES bound to: 0 - type: integer 
+	Parameter C_PMP_GRANULARITY bound to: 2 - type: integer 
+	Parameter C_PMP_ENHANCEMENTS bound to: 0 - type: integer 
+	Parameter C_PMP_CFG0 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG1 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG2 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG3 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG4 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG5 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG6 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG7 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG8 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG9 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG10 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG11 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG12 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG13 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG14 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_CFG15 bound to: 32'b00000000000000000000000000000000 
+	Parameter C_PMP_ADDR0 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR1 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR2 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR3 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR4 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR5 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR6 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR7 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR8 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR9 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR10 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR11 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR12 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR13 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR14 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR15 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR16 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR17 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR18 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR19 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR20 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR21 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR22 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR23 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR24 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR25 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR26 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR27 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR28 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR29 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR30 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR31 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR32 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR33 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR34 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR35 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR36 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR37 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR38 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR39 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR40 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR41 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR42 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR43 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR44 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR45 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR46 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR47 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR48 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR49 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR50 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR51 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR52 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR53 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR54 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR55 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR56 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR57 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR58 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR59 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR60 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR61 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR62 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_ADDR63 bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_READ_ONLY bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_PMP_DEBUG_INHIBIT bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_USE_INTERRUPT bound to: 0 - type: integer 
+	Parameter C_INTERRUPT_WAKEUP bound to: 0 - type: integer 
+	Parameter C_USE_NON_SECURE bound to: 0 - type: integer 
+	Parameter C_USE_EXT_BRK bound to: 0 - type: integer 
+	Parameter C_USE_EXT_NM_BRK bound to: 0 - type: integer 
+	Parameter C_TRAP_ENHANCEMENT bound to: 0 - type: integer 
+	Parameter C_USE_SLEEP bound to: 0 - type: integer 
+	Parameter C_USE_MMU bound to: 0 - type: integer 
+	Parameter C_USE_BARREL bound to: 1 - type: integer 
+	Parameter C_USE_COUNTERS bound to: 1 - type: integer 
+	Parameter C_USE_SSTC bound to: 1 - type: integer 
+	Parameter C_USE_SVPBMT bound to: 1 - type: integer 
+	Parameter C_USE_BRANCH_TARGET_CACHE bound to: 0 - type: integer 
+	Parameter C_BRANCH_TARGET_CACHE_SIZE bound to: 0 - type: integer 
+	Parameter C_PC_WIDTH bound to: 32 - type: integer 
+	Parameter C_DEBUG_ABSTRACTAUTO bound to: 0 - type: integer 
+	Parameter C_DEBUG_ENABLED bound to: 1 - type: integer 
+	Parameter C_DEBUG_INTERFACE bound to: 0 - type: integer 
+	Parameter C_DEBUG_NUM_PROGBUF bound to: 2 - type: integer 
+	Parameter C_NUMBER_OF_PC_BRK bound to: 1 - type: integer 
+	Parameter C_NUMBER_OF_RD_ADDR_BRK bound to: 0 - type: integer 
+	Parameter C_NUMBER_OF_WR_ADDR_BRK bound to: 0 - type: integer 
+	Parameter C_DEBUG_EVENT_COUNTERS bound to: 0 - type: integer 
+	Parameter C_DEBUG_LATENCY_COUNTERS bound to: 0 - type: integer 
+	Parameter C_DEBUG_COUNTER_WIDTH bound to: 64 - type: integer 
+	Parameter C_DEBUG_TRACE_SIZE bound to: 0 - type: integer 
+	Parameter C_DEBUG_EXTERNAL_TRACE bound to: 0 - type: integer 
+	Parameter C_DEBUG_TRACE_ASYNC_RESET bound to: 0 - type: integer 
+	Parameter C_DEBUG_PROFILE_SIZE bound to: 0 - type: integer 
+	Parameter C_INTERRUPT_IS_EDGE bound to: 0 - type: integer 
+	Parameter C_EDGE_IS_POSITIVE bound to: 1 - type: integer 
+	Parameter C_ASYNC_INTERRUPT bound to: 1 - type: integer 
+	Parameter C_ASYNC_WAKEUP bound to: 3 - type: integer 
+	Parameter C_M0_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S0_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M1_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S1_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M2_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S2_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M3_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S3_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M4_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S4_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M5_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S5_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M6_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S6_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M7_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S7_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M8_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S8_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M9_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S9_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M10_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S10_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M11_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S11_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M12_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S12_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M13_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S13_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M14_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S14_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M15_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S15_AXIS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_ICACHE_BASEADDR bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_ICACHE_HIGHADDR bound to: 64'b0000000000000000000000000000000000111111111111111111111111111111 
+	Parameter C_USE_ICACHE bound to: 0 - type: integer 
+	Parameter C_ICACHE_BYTE_SIZE bound to: 8192 - type: integer 
+	Parameter C_ICACHE_LINE_LEN bound to: 4 - type: integer 
+	Parameter C_ICACHE_STREAMS bound to: 0 - type: integer 
+	Parameter C_ICACHE_VICTIMS bound to: 0 - type: integer 
+	Parameter C_ICACHE_FORCE_TAG_LUTRAM bound to: 0 - type: integer 
+	Parameter C_ICACHE_DATA_WIDTH bound to: 0 - type: integer 
+	Parameter C_M_AXI_IC_THREAD_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_IC_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_IC_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_IC_USER_VALUE bound to: 31 - type: integer 
+	Parameter C_M_AXI_IC_AWUSER_WIDTH bound to: 5 - type: integer 
+	Parameter C_M_AXI_IC_ARUSER_WIDTH bound to: 5 - type: integer 
+	Parameter C_M_AXI_IC_WUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_IC_RUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_IC_BUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_DCACHE_BASEADDR bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter C_DCACHE_HIGHADDR bound to: 64'b0000000000000000000000000000000000111111111111111111111111111111 
+	Parameter C_USE_DCACHE bound to: 0 - type: integer 
+	Parameter C_DCACHE_BYTE_SIZE bound to: 8192 - type: integer 
+	Parameter C_DCACHE_LINE_LEN bound to: 4 - type: integer 
+	Parameter C_DCACHE_USE_WRITEBACK bound to: 0 - type: integer 
+	Parameter C_DCACHE_VICTIMS bound to: 0 - type: integer 
+	Parameter C_DCACHE_FORCE_TAG_LUTRAM bound to: 0 - type: integer 
+	Parameter C_DCACHE_DATA_WIDTH bound to: 0 - type: integer 
+	Parameter C_M_AXI_DC_THREAD_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_DC_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DC_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DC_EXCLUSIVE_ACCESS bound to: 0 - type: integer 
+	Parameter C_M_AXI_DC_USER_VALUE bound to: 31 - type: integer 
+	Parameter C_M_AXI_DC_AWUSER_WIDTH bound to: 5 - type: integer 
+	Parameter C_M_AXI_DC_ARUSER_WIDTH bound to: 5 - type: integer 
+	Parameter C_M_AXI_DC_WUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_DC_RUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_DC_BUSER_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'riscv' declared at 'c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ipshared/122a/hdl/microblaze_riscv_v1_0_rfs.vhd:137792' bound to instance 'U0' of component 'riscv' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/synth/BlockDesign_microblaze_riscv_0_0.vhd:939]
+INFO: [Synth 8-256] done synthesizing module 'BlockDesign_microblaze_riscv_0_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/synth/BlockDesign_microblaze_riscv_0_0.vhd:120]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 2154.559 ; gain = 1112.496 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 2154.559 ; gain = 1112.496 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.212 . Memory (MB): peak = 2154.559 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 669 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.598 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.234 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:34 ; elapsed = 00:00:42 . Memory (MB): peak = 2154.559 ; gain = 1472.211 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.825 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.133 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.404 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc_debug.xdc] for cell 'U0'
+create_clock: Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 2154.559 ; gain = 0.000
+Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc_debug.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc_debug.xdc complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.081 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_microblaze_riscv_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_microblaze_riscv_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.050 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.062 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.362 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2154.559 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 414 instances were transformed.
+  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
+  FDR => FDRE: 37 instances
+  FDS => FDSE: 1 instance 
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 80 instances
+  MUXCY_L => MUXCY: 276 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 16 instances
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2154.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.489 . Memory (MB): peak = 2154.559 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:58 ; elapsed = 00:01:11 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcsu45p-sbvd529-1-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:58 ; elapsed = 00:01:11 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:58 ; elapsed = 00:01:11 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'Using_Atomic_instr.of_amo_state_reg' in module 'microblaze_riscv_v1_0_11_Decode_gti'
+INFO: [Synth 8-802] inferred FSM for state register 'Several_ProgBuf.state_reg' in module 'riscv_debug'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  amo_lr |                              000 |                              000
+              amo_cmp_op |                              101 |                              010
+             amo_cmp_op1 |                              100 |                              011
+             amo_cmp_op2 |                              011 |                              100
+                  amo_op |                              110 |                              001
+                  amo_sc |                              001 |                              101
+                  iSTATE |                              010 |                              110
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'Using_Atomic_instr.of_amo_state_reg' using encoding 'sequential' in module 'microblaze_riscv_v1_0_11_Decode_gti'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                             0001 |                               00
+                execwait |                             0010 |                               01
+                    done |                             0100 |                               11
+                execnext |                             1000 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'Several_ProgBuf.state_reg' using encoding 'one-hot' in module 'riscv_debug'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:03 ; elapsed = 00:01:17 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 96 (col length:48)
+BRAMs: 144 (col length: RAMB18 48 RAMB36 24)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3332] Sequential element (riscv_core_I/Base.Core/Decode_I/Using_FPGA_2.ex_is_ea_instr_Inst/Using_FPGA.Native) is unused and will be removed from module riscv.
+INFO: [Synth 8-3332] Sequential element (riscv_core_I/Base.Core/Decode_I/No_Short_Pipe_5.Using_FPGA.Gen_Bits[5].MEM_EX_Result_Inst/Using_FPGA.Native) is unused and will be removed from module riscv.
+INFO: [Synth 8-3332] Sequential element (riscv_core_I/Base.Core/Decode_I/No_Short_Pipe_5.Using_FPGA.Gen_Bits[4].MEM_EX_Result_Inst/Using_FPGA.Native) is unused and will be removed from module riscv.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:26 ; elapsed = 00:01:41 . Memory (MB): peak = 2154.559 ; gain = 1112.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:33 ; elapsed = 00:01:48 . Memory (MB): peak = 2215.469 ; gain = 1173.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:39 ; elapsed = 00:01:55 . Memory (MB): peak = 2329.184 ; gain = 1287.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:42 ; elapsed = 00:01:57 . Memory (MB): peak = 2347.273 ; gain = 1305.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:47 ; elapsed = 00:02:02 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:47 ; elapsed = 00:02:02 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:48 ; elapsed = 00:02:03 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:48 ; elapsed = 00:02:03 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:48 ; elapsed = 00:02:03 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:48 ; elapsed = 00:02:03 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                    | DSP Mapping        | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|MB_DSP48E1                     | (A*B)'             | 17     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|MB_DSP48E1__parameterized1_665 | PCIN>>17+(A*B)'    | 30     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|MB_DSP48E1__parameterized1     | PCIN+(A*B)'        | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|MB_DSP48E1__parameterized3     | (PCIN>>17+(A*B)')' | 30     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 1    | 1    | 
++-------------------------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY8  |    21|
+|2     |DSP48E1 |     4|
+|3     |LUT1    |    53|
+|4     |LUT2    |   269|
+|5     |LUT3    |   477|
+|6     |LUT4    |   564|
+|7     |LUT5    |   357|
+|8     |LUT6    |   969|
+|9     |LUT6_2  |    80|
+|10    |MUXCY_L |   268|
+|11    |MUXF7   |    33|
+|12    |RAM32M  |    16|
+|13    |SRL16E  |    63|
+|14    |XORCY   |   223|
+|15    |FDCE    |    10|
+|16    |FDPE    |     1|
+|17    |FDR     |    37|
+|18    |FDRE    |  1583|
+|19    |FDS     |     1|
+|20    |FDSE    |    52|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:48 ; elapsed = 00:02:03 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:03 ; elapsed = 00:01:41 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+Synthesis Optimization Complete : Time (s): cpu = 00:01:48 ; elapsed = 00:02:04 . Memory (MB): peak = 2545.113 ; gain = 1503.051
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.831 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.833 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.052 . Memory (MB): peak = 2545.113 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 683 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.196 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.305 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.359 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2545.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.221 . Memory (MB): peak = 2555.520 ; gain = 10.406 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2555.520 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2566.996 ; gain = 11.477 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.387 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.421 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2566.996 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.246 . Memory (MB): peak = 2567.016 ; gain = 0.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2567.016 ; gain = 21.902 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2567.016 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2567.016 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 175 instances were transformed.
+  (CARRY4) => CARRY8: 37 instances
+  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
+  FDR => FDRE: 37 instances
+  FDS => FDSE: 1 instance 
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 80 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 16 instances
+
+Synth Design complete | Checksum: 82d6987f
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+87 Infos, 13 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:58 ; elapsed = 00:02:17 . Memory (MB): peak = 2567.051 ; gain = 1884.703
+INFO: [Coretcl 2-1174] Renamed 877 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2567.051 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1/BlockDesign_microblaze_riscv_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file BlockDesign_microblaze_riscv_0_0_utilization_synth.rpt -pb BlockDesign_microblaze_riscv_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 15:24:48 2026...

@@ -1,0 +1,344 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 14-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Mon Dec 21 14:54:09 2026
+# Process ID         : 46996
+# Current directory  : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1
+# Command line       : vivado.exe -log BlockDesign_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source BlockDesign_wrapper.tcl -notrace
+# Log file           : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1/BlockDesign_wrapper.vdi
+# Journal file       : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1\vivado.jou
+# Running On         : L-IRQCRIVERA1
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265U
+# CPU Frequency      : 3379 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 33777 MB
+# Swap memory        : 11959 MB
+# Total Virtual      : 45736 MB
+# Available Virtual  : 6169 MB
+#-----------------------------------------------------------
+Sourcing tcl script 'C:/Users/christian.rivera/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+source BlockDesign_wrapper.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
+Command: open_checkpoint C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1/BlockDesign_wrapper.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 295.699 ; gain = 1.219
+INFO: [Vivado 12-29893] Reading design checkpoint from DCP file 'C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1/BlockDesign_wrapper.dcp'
+INFO: [Device 21-403] Loading part xcsu25p-cmva361-2-e
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.225 . Memory (MB): peak = 981.656 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 746 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 1117.156 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1391.918 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1391.918 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1391.918 ; gain = 0.000
+Read placeStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1402.742 ; gain = 10.824
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1402.742 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1402.742 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 1402.742 ; gain = 10.824
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.119 . Memory (MB): peak = 1402.742 ; gain = 13.535
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1440.668 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 265 instances were transformed.
+  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 7 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 2 instances
+  IBUFDS => IBUFDS (DIFFINBUF, IBUFCTRL): 1 instance 
+  IOBUFDS => IOBUFDS (DIFFINBUF, IBUFCTRL, INV, OBUFT(x2)): 1 instance 
+  IOBUFE3 => IOBUFE3 (IBUFCTRL, INBUF, OBUFT_DCIEN): 9 instances
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 111 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUF(x2)): 1 instance 
+  OBUFTDS => OBUFTDS_DUAL_BUF (INV, OBUFT(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 69 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 59 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.2 (64-bit) build 6713330
+open_checkpoint: Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1457.660 ; gain = 1171.676
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xcsu25p'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xcsu25p'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.931 . Memory (MB): peak = 1468.953 ; gain = 11.289
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Device 21-10194] Starting initialization of Dedicated connectivity table.
+Dedicated connectivity table was initialized: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.107 . Memory (MB): peak = 1566.902 ; gain = 0.000
+Ending Cache Timing Information Task | Checksum: 1a7c87946
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 1566.902 ; gain = 97.949
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+
+Phase 1.1.1 Generate And Synthesize MIG Cores
+INFO: [IP_Flow 19-5647] Added synthesis output to IP cache for IP BlockDesign_ddr4_0_0_phy, cache-ID = 78668fd9ae87ced5
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 2113.469 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.080 . Memory (MB): peak = 2113.469 ; gain = 0.000
+read_xdc: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2113.469 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2113.469 ; gain = 0.000
+Phase 1.1.1 Generate And Synthesize MIG Cores | Checksum: 181542752
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:01:14 . Memory (MB): peak = 2113.469 ; gain = 44.598
+
+Phase 1.1.2 Generate And Synthesize Debug Cores
+INFO: [Chipscope 16-329] Generating Script for core instance : dbg_hub 
+INFO: [IP_Flow 19-3806] Processing IP xilinx.com:ip:xsdbm:3.0 for cell dbg_hub_CV.
+Done building netlist checker database: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.045 . Memory (MB): peak = 2140.848 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 489 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Phase 1.1.2 Generate And Synthesize Debug Cores | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:02:53 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Phase 1.1 Core Generation And Design Setup | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:02:53 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:02:53 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Phase 1 Initialization | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:02:53 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:02:53 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:27 ; elapsed = 00:02:54 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:27 ; elapsed = 00:02:54 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Phase 2 Timer Update And Timing Data Collection | Checksum: 2210e64a9
+
+Time (s): cpu = 00:00:27 ; elapsed = 00:02:54 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 12 inverters resulting in an inversion of 78 pins
+INFO: [Opt 31-138] Pushed 70 inverter(s) to 635 load pin(s).
+INFO: [Opt 31-2388] Pulled 0 LUTs into 0 LUT6CYs.
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 115e18b2c
+
+Time (s): cpu = 00:00:28 ; elapsed = 00:02:55 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Retarget | Checksum: 115e18b2c
+INFO: [Opt 31-389] Phase Retarget created 247 cells and removed 407 cells
+INFO: [Opt 31-1021] In phase Retarget, 116 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 12 inverter(s) to 110 load pin(s).
+Phase 4 Constant propagation | Checksum: 173fd20fa
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:02:57 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Constant propagation | Checksum: 173fd20fa
+INFO: [Opt 31-389] Phase Constant propagation created 1194 cells and removed 4385 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 115 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 2140.848 ; gain = 0.000
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Phase 5 Sweep | Checksum: 1fc004cb7
+
+Time (s): cpu = 00:00:33 ; elapsed = 00:03:00 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Sweep | Checksum: 1fc004cb7
+INFO: [Opt 31-389] Phase Sweep created 1 cells and removed 2659 cells
+INFO: [Opt 31-1021] In phase Sweep, 2065 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+INFO: [Opt 31-194] Inserted BUFG BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/tck_BUFG_inst to drive 51 load(s) on clock net BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/tck_BUFGCE
+INFO: [Opt 31-193] Inserted 1 BUFG(s) on clock nets
+INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
+Phase 6 BUFG optimization | Checksum: 11ee80800
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:03:00 . Memory (MB): peak = 2140.848 ; gain = 71.977
+BUFG optimization | Checksum: 11ee80800
+INFO: [Opt 31-662] Phase BUFG optimization created 1 cells of which 1 are BUFGs and removed 0 cells.
+INFO: [Opt 31-1021] In phase BUFG optimization, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 11ee80800
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:03:00 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Shift Register Optimization | Checksum: 11ee80800
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+INFO: [Opt 31-1566] Pulled 3 inverters resulting in an inversion of 4 pins
+Phase 8 Post Processing Netlist | Checksum: 180c22f77
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:03:00 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Post Processing Netlist | Checksum: 180c22f77
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 3 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 210 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 151d9b583
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:03:01 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.080 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 151d9b583
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:03:01 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Phase 9 Finalization | Checksum: 151d9b583
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:03:01 . Memory (MB): peak = 2140.848 ; gain = 71.977
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |             247  |             407  |                                            116  |
+|  Constant propagation         |            1194  |            4385  |                                            115  |
+|  Sweep                        |               1  |            2659  |                                           2065  |
+|  BUFG optimization            |               1  |               0  |                                              1  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               3  |                                            210  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 151d9b583
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:03:01 . Memory (MB): peak = 2140.848 ; gain = 71.977
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Power 33-23] Power model is not available for xiphy_riu_or
+INFO: [Power 33-23] Power model is not available for genVref.u_hpio_vref
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 18 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 2 Total Ports: 36
+Ending PowerOpt Patch Enables Task | Checksum: 1a31984b6
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.232 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 1a31984b6
+
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:13 . Memory (MB): peak = 2140.848 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1a31984b6
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 2140.848 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Vivado_Tcl 4-2630] Total FeatureStore Runtime for Opt Design | CPU = 0.000 sec, Elapsed = 0.000 sec
+73 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:01:00 ; elapsed = 00:03:23 . Memory (MB): peak = 2140.848 ; gain = 683.188
+INFO: [Vivado 12-24828] Executing command : report_drc -file BlockDesign_wrapper_drc_opted.rpt -pb BlockDesign_wrapper_drc_opted.pb -rpx BlockDesign_wrapper_drc_opted.rpx
+Command: report_drc -file BlockDesign_wrapper_drc_opted.rpt -pb BlockDesign_wrapper_drc_opted.pb -rpx BlockDesign_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Drc_Interp 2-168] The results of DRC are in file C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1/BlockDesign_wrapper_drc_opted.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 2140.848 ; gain = 0.000
+generate_parallel_reports: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 2140.848 ; gain = 0.000
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.082 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.073 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2140.848 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.133 . Memory (MB): peak = 2140.848 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_1/BlockDesign_wrapper_opt.dcp' has been generated.
+INFO: [Chipscope 16-240] Debug cores have already been implemented
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xcsu25p'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xcsu25p'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+ERROR: [DRC UTLZ-1] Resource utilization: Slice LUTs over-utilized in Top Level Design (This design requires more Slice LUTs cells than are available in the target device. This design requires 12452 of such cell types but only 10000 compatible sites are available in the target device. Please analyze your synthesis results and constraints to ensure the design is mapped to Xilinx primitives as expected. If so, please consider targeting a larger device. Please set tcl parameter "drc.disableLUTOverUtilError" to 1 to change this error to warning.)
+INFO: [Vivado_Tcl 4-198] DRC finished with 1 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+ERROR: [Vivado_Tcl 4-23] Error(s) found during DRC. Placer not run.
+INFO: [Vivado_Tcl 4-2633] Total FeatureStore Runtime for Place Design | CPU = 0.000 sec, Elapsed = 0.214 sec
+89 Infos, 100 Warnings, 0 Critical Warnings and 2 Errors encountered.
+place_design failed
+place_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 2140.848 ; gain = 0.000
+ERROR: [Common 17-39] 'place_design' failed due to earlier errors.
+
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 14:58:25 2026...

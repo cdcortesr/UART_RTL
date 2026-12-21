@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xcsu25p-cmva361-2-e" LaunchTime="1797169222">
+<GenRun Id="synth_1" LaunchPart="xcsu25p-cmva361-2-e" LaunchTime="1797882820">
   <File Type="PA-TCL" Name="BlockDesign_wrapper.tcl"/>
   <File Type="REPORTS-TCL" Name="BlockDesign_wrapper_reports.tcl"/>
   <File Type="RDS-RDS" Name="BlockDesign_wrapper.vds"/>
@@ -77,6 +77,12 @@
         <Attr Name="UsedIn" Val="implementation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/constrs_1/imports/BlockDesign_wrapper_debug.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="ProcessingOrder" Val="EARLY"/>
+      </FileInfo>
+    </File>
     <Config>
       <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/BlockDesign_wrapper.xdc"/>
       <Option Name="ConstrsType" Val="XDC"/>
@@ -92,4 +98,13 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
     <Step Id="synth_design"/>
   </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_rx_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_axi_fifo_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_tx_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_ddr4_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_clk_gen_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_microblaze_riscv_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_rst_clk_wiz_100M_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_axi_ddr_fanout_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_mdm_riscv_0_0"/>
 </GenRun>

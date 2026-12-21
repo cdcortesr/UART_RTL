@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.runs/synth_1/BlockDesign_wrapper.tcl"
+  variable script "C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/synth_1/BlockDesign_wrapper.tcl"
   variable category "vivado_synth"
 }
 
@@ -56,24 +56,20 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param messaging.defaultLimit 10000000
 set_param power.BramSDPPropagationFix 1
 set_param general.usePosixSpawnForFork 1
 set_param power.enableUnconnectedCarry8PinPower 1
-set_param bd.open.in_stealth_mode 2
 set_param power.enableCarry8RouteBelPower 1
 set_param power.enableLutRouteBelPower 1
-set_msg_config -id {33-285} -limit 100
-set_msg_config -id {33-288} -limit 100
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
-set_msg_config  -id {[BD 41-1306]}  -suppress 
-set_msg_config  -id {[BD 41-1271]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
+set_msg_config  -id {[BD 41-1306]}  -suppress 
+set_msg_config  -id {[BD 41-1271]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
@@ -88,80 +84,68 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property parent.project_path C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.xpr [current_project]
+set_property parent.project_path C:/Users/christian.rivera/Documents/Uart1/Uart1.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.cache/ip [current_project]
+set_property ip_output_repo c:/Users/christian.rivera/Documents/Uart1/Uart1.cache/ip [current_project]
 set_property ip_cache_permissions disable [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib {
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/new/axi_fifo.v
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/new/uart_tx.v
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/hdl/BlockDesign_wrapper.v
-}
-read_vhdl -library xil_defaultlib {
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/new/my_definitions.vhd
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/new/uart_rx.vhd
-  C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/new/uart_clk_gen.vhd
-}
-add_files C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/sources_1/bd/BlockDesign/BlockDesign.bd
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc_debug.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_clk_wiz_0_0/BlockDesign_clk_wiz_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_clk_wiz_0_0/BlockDesign_clk_wiz_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_clk_wiz_0_0/BlockDesign_clk_wiz_0_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0_ooc_debug.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_1/bd_42f1_rst_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_3/bd_42f1_dlmb_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_6/bd_42f1_lmb_bram_I_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_7/bd_42f1_iomodule_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/bd_42f1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/par/BlockDesign_ddr4_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr_ref_clk_0/BlockDesign_ddr_ref_clk_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr_ref_clk_0/BlockDesign_ddr_ref_clk_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr_ref_clk_0/BlockDesign_ddr_ref_clk_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_4/bd_1f1c_arsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_5/bd_1f1c_rsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_6/bd_1f1c_awsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_7/bd_1f1c_wsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_8/bd_1f1c_bsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_12/bd_1f1c_s00a2s_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_13/bd_1f1c_sarn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_14/bd_1f1c_srn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_15/bd_1f1c_sawn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_16/bd_1f1c_swn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_17/bd_1f1c_sbn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_18/bd_1f1c_m00s2a_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_19/bd_1f1c_m00arn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_20/bd_1f1c_m00rn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_21/bd_1f1c_m00awn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_22/bd_1f1c_m00wn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_23/bd_1f1c_m00bn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_25/bd_1f1c_m01s2a_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_26/bd_1f1c_m01arn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_27/bd_1f1c_m01rn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_28/bd_1f1c_m01awn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_29/bd_1f1c_m01wn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_30/bd_1f1c_m01bn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_ddr_ui_0/BlockDesign_rst_ddr_ui_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/BlockDesign_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/data/riscv_bootloop.elf]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/data/mb_bootloop_le.elf]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/mb_bootloop_le.elf]
-set_property used_in_implementation false [get_files -all c:/Users/chris/OneDrive/Documentos/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/sw/calibration_0/Debug/calibration_ddr.elf]
+read_verilog -library xil_defaultlib C:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/hdl/BlockDesign_wrapper.v
+add_files C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/sources_1/bd/BlockDesign/BlockDesign.bd
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc_debug.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0_ooc_debug.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_1/bd_42f1_rst_0_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_3/bd_42f1_dlmb_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_6/bd_42f1_lmb_bram_I_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_7/bd_42f1_iomodule_0_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/bd_42f1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/par/BlockDesign_ddr4_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_4/bd_1f1c_arsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_5/bd_1f1c_rsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_6/bd_1f1c_awsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_7/bd_1f1c_wsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_8/bd_1f1c_bsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_12/bd_1f1c_s00a2s_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_13/bd_1f1c_sarn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_14/bd_1f1c_srn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_15/bd_1f1c_sawn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_16/bd_1f1c_swn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_17/bd_1f1c_sbn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_18/bd_1f1c_m00s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_19/bd_1f1c_m00arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_20/bd_1f1c_m00rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_21/bd_1f1c_m00awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_22/bd_1f1c_m00wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_23/bd_1f1c_m00bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_25/bd_1f1c_m01s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_26/bd_1f1c_m01arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_27/bd_1f1c_m01rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_28/bd_1f1c_m01awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_29/bd_1f1c_m01wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_30/bd_1f1c_m01bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_mdm_riscv_0_0/BlockDesign_mdm_riscv_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_mdm_riscv_0_0/BlockDesign_mdm_riscv_0_0_ooc_trace.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/BlockDesign_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/data/riscv_bootloop.elf]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/data/mb_bootloop_le.elf]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/mb_bootloop_le.elf]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/sw/calibration_0/Debug/calibration_ddr.elf]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -172,8 +156,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/constrs_1/new/BlockDesign_wrapper.xdc
-set_property used_in_implementation false [get_files C:/Users/chris/OneDrive/Documentos/Uart1/Uart1.srcs/constrs_1/new/BlockDesign_wrapper.xdc]
+read_xdc C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/constrs_1/new/BlockDesign_wrapper.xdc
+set_property used_in_implementation false [get_files C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/constrs_1/new/BlockDesign_wrapper.xdc]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]

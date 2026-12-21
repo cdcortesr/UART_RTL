@@ -9,9 +9,9 @@ var WshShell = new ActiveXObject( "WScript.Shell" );
 var ProcEnv = WshShell.Environment( "Process" );
 var PathVal = ProcEnv("PATH");
 if ( PathVal.length == 0 ) {
-  PathVal = "c:/AMDDesignTools/2026.2/Vitis/bin;c:/AMDDesignTools/2026.2/Vivado/bin;";
+  PathVal = "C:/AMDDesignTools/2026.2/Vitis/bin;C:/AMDDesignTools/2026.2/Vivado/bin;";
 } else {
-  PathVal = "c:/AMDDesignTools/2026.2/Vitis/bin;c:/AMDDesignTools/2026.2/Vivado/bin;" + PathVal;
+  PathVal = "C:/AMDDesignTools/2026.2/Vitis/bin;C:/AMDDesignTools/2026.2/Vivado/bin;" + PathVal;
 }
 
 ProcEnv("PATH") = PathVal;
