@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date         : Mon Dec 21 15:27:00 2026
+| Date         : Tue Dec 22 15:22:39 2026
 | Host         : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file BlockDesign_ddr4_0_0_utilization_synth.rpt -pb BlockDesign_ddr4_0_0_utilization_synth.pb
 | Design       : BlockDesign_ddr4_0_0

@@ -4,9 +4,6 @@
 # IP: C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0.xci
 # IP: The module: 'BlockDesign_ddr4_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
 
-# IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/BlockDesign_ddr4_0_0_phy.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_phy || ORIG_REF_NAME==BlockDesign_ddr4_0_0_phy} -quiet] -quiet
-
 # IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs || ORIG_REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs} -quiet] -quiet
 
@@ -37,7 +34,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==bd_42f1_lmb
 # IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_7/bd_42f1_iomodule_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==bd_42f1_iomodule_0_0 || ORIG_REF_NAME==bd_42f1_iomodule_0_0} -quiet] -quiet
 
-# XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc
+# IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/BlockDesign_ddr4_0_0_phy.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_phy || ORIG_REF_NAME==BlockDesign_ddr4_0_0_phy} -quiet] -quiet
 
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==bd_42f1_microblaze_I_0 || ORIG_REF_NAME==bd_42f1_microblaze_I_0} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
@@ -62,6 +60,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filte
 
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_ooc.xdc
 
+# XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc
+
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0_board.xdc
 # XDC: The top module name and the constraint reference have the same name: 'BlockDesign_ddr4_0_0'. Do not add the DONT_TOUCH constraint.
 set_property KEEP_HIERARCHY SOFT [get_cells inst -quiet] -quiet
@@ -72,9 +72,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells inst -quiet] -quiet
 
 # IP: C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0.xci
 # IP: The module: 'BlockDesign_ddr4_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
-
-# IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/BlockDesign_ddr4_0_0_phy.xci
-#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_phy || ORIG_REF_NAME==BlockDesign_ddr4_0_0_phy} -quiet] -quiet
 
 # IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs.xci
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs || ORIG_REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs} -quiet] -quiet
@@ -106,7 +103,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells inst -quiet] -quiet
 # IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_7/bd_42f1_iomodule_0_0.xci
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==bd_42f1_iomodule_0_0 || ORIG_REF_NAME==bd_42f1_iomodule_0_0} -quiet] -quiet
 
-# XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc
+# IP: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/BlockDesign_ddr4_0_0_phy.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_phy || ORIG_REF_NAME==BlockDesign_ddr4_0_0_phy} -quiet] -quiet
 
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0.xdc
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==bd_42f1_microblaze_I_0 || ORIG_REF_NAME==bd_42f1_microblaze_I_0} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
@@ -130,6 +128,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells inst -quiet] -quiet
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs || ORIG_REF_NAME==BlockDesign_ddr4_0_0_microblaze_mcs} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_ooc.xdc
+
+# XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc
 
 # XDC: c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0_board.xdc
 # XDC: The top module name and the constraint reference have the same name: 'BlockDesign_ddr4_0_0'. Do not add the DONT_TOUCH constraint.

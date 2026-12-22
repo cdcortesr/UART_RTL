@@ -56,15 +56,11 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1_copy_1" START { ROLLUP_AUTO }
-set_param power.BramSDPPropagationFix 1
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
-set_param power.enableUnconnectedCarry8PinPower 1
-set_param power.enableCarry8RouteBelPower 1
-set_param power.enableLutRouteBelPower 1
-set_msg_config  -id {[BD 41-1306]}  -suppress 
+set_msg_config -id {HDL-1065} -limit 10000
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
+set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
@@ -100,7 +96,6 @@ set_property used_in_implementation false [get_files -all c:/Users/christian.riv
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_microblaze_riscv_0_0/BlockDesign_microblaze_riscv_0_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_rst_clk_wiz_100M_0/BlockDesign_rst_clk_wiz_100M_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_0/bd_42f1_microblaze_I_0_ooc_debug.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/ip/ip_1/bd_42f1_rst_0_0_board.xdc]
@@ -110,6 +105,7 @@ set_property used_in_implementation false [get_files -all c:/Users/christian.riv
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/bd_0/bd_42f1_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_0/BlockDesign_ddr4_0_0_microblaze_mcs_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/ip_1/par/BlockDesign_ddr4_0_0_phy_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/BlockDesign_ddr4_0_0_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_ddr4_0_0/par/BlockDesign_ddr4_0_0.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc]

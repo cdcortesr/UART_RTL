@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date             : Mon Dec 21 15:40:06 2026
+| Date             : Tue Dec 22 15:32:39 2026
 | Host             : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
 | Command          : report_power -file BlockDesign_wrapper_power_routed.rpt -pb BlockDesign_wrapper_power_summary_routed.pb -rpx BlockDesign_wrapper_power_routed.rpx
 | Design           : BlockDesign_wrapper
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.655        |
+| Total On-Chip Power (W)  | 0.628        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.478        |
+| Dynamic (W)              | 0.451        |
 | Device Static (W)        | 0.177        |
 | Effective TJA (C/W)      | 2.3          |
 | Max Ambient (C)          | 98.5         |
@@ -52,16 +52,16 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.078 |       17 |       --- |             --- |
-| CLB Logic                |     0.044 |    29572 |       --- |             --- |
-|   LUT as Distributed RAM |     0.022 |      664 |     11520 |            5.76 |
-|   LUT as Logic           |     0.019 |    10911 |     24000 |           45.46 |
-|   Register               |     0.001 |    12594 |     48000 |           26.24 |
-|   LUT as Shift Register  |    <0.001 |      163 |     11520 |            1.41 |
+| Clocks                   |     0.070 |       17 |       --- |             --- |
+| CLB Logic                |     0.031 |    26863 |       --- |             --- |
+|   LUT as Logic           |     0.016 |    10363 |     24000 |           43.18 |
+|   LUT as Distributed RAM |     0.012 |      478 |     11520 |            4.15 |
+|   Register               |     0.001 |    11191 |     48000 |           23.31 |
 |   CARRY8                 |    <0.001 |      140 |      3960 |            3.54 |
-|   Others                 |    <0.001 |     1311 |       --- |             --- |
+|   LUT as Shift Register  |    <0.001 |      157 |     11520 |            1.36 |
+|   Others                 |    <0.001 |     1201 |       --- |             --- |
 |   F7/F8 Muxes            |     0.000 |      323 |     31680 |            1.02 |
-| Signals                  |     0.022 |    27791 |       --- |             --- |
+| Signals                  |     0.017 |    25842 |       --- |             --- |
 | Block RAM                |     0.008 |     17.5 |        72 |           24.31 |
 | MMCM                     |     0.111 |        0 |       --- |             --- |
 | PLL                      |     0.054 |        1 |       --- |             --- |
@@ -69,7 +69,7 @@ Table of Contents
 | I/O                      |     0.092 |       44 |       262 |           16.79 |
 | PMCL                     |     0.067 |        0 |       --- |             --- |
 | Static Power             |     0.177 |          |           |                 |
-| Total                    |     0.654 |          |           |                 |
+| Total                    |     0.628 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -79,7 +79,7 @@ Table of Contents
 +------------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source           | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +------------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint           |       0.850 |     0.302 |       0.262 |      0.040 |       NA    | Unspecified | NA         |
+| Vccint           |       0.850 |     0.272 |       0.232 |      0.040 |       NA    | Unspecified | NA         |
 | Vccbram          |       0.850 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccaux           |       1.800 |     0.141 |       0.090 |      0.051 |       NA    | Unspecified | NA         |
 | Vccaux_hdio      |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
@@ -165,14 +165,16 @@ Table of Contents
 +--------------------------+-----------+
 | Name                     | Power (W) |
 +--------------------------+-----------+
-| BlockDesign_wrapper      |     0.411 |
-|   BlockDesign_i          |     0.408 |
-|     axi_ddr_fanout       |     0.046 |
-|       inst               |     0.046 |
+| BlockDesign_wrapper      |     0.385 |
+|   BlockDesign_i          |     0.382 |
+|     axi_ddr_fanout       |     0.019 |
+|       inst               |     0.019 |
 |     axi_fifo_0           |     0.004 |
 |       inst               |     0.004 |
-|     ddr4_0               |     0.347 |
-|       inst               |     0.347 |
+|     ddr4_0               |     0.348 |
+|       inst               |     0.348 |
+|     mdm_riscv_0          |     0.001 |
+|       U0                 |     0.001 |
 |     microblaze_riscv_0   |     0.008 |
 |       U0                 |     0.008 |
 |     uart_clk_gen_0       |     0.001 |

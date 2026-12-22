@@ -1,26 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_2" LaunchPart="xcsu45p-sbvd529-1-e" LaunchTime="1797885069">
-  <File Type="ROUTE-TIMING-RPX" Name="BlockDesign_wrapper_timing_summary_routed.rpx"/>
-  <File Type="PA-DCP" Name="BlockDesign_wrapper.dcp"/>
-  <File Type="OPT-DRC" Name="BlockDesign_wrapper_drc_opted.rpt"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="BlockDesign_wrapper_incremental_reuse_pre_placed.rpt"/>
+<GenRun Id="impl_2" LaunchPart="xcsu45p-sbvd529-1-e" LaunchTime="1797971003">
   <File Type="PA-TCL" Name="BlockDesign_wrapper.tcl"/>
-  <File Type="ROUTE-DRC" Name="BlockDesign_wrapper_drc_routed.rpt"/>
   <File Type="REPORTS-TCL" Name="BlockDesign_wrapper_reports.tcl"/>
   <File Type="INIT-TIMING" Name="BlockDesign_wrapper_timing_summary_init.rpt"/>
-  <File Type="ROUTE-TIMING-PB" Name="BlockDesign_wrapper_timing_summary_routed.pb"/>
-  <File Type="OPT-UTIL-PB" Name="BlockDesign_wrapper_utilization_opted.pb"/>
   <File Type="OPT-DCP" Name="BlockDesign_wrapper_opt.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="BlockDesign_wrapper_routed_bb.dcp"/>
+  <File Type="OPT-DRC" Name="BlockDesign_wrapper_drc_opted.rpt"/>
   <File Type="OPT-UTIL" Name="BlockDesign_wrapper_utilization_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="BlockDesign_wrapper_utilization_opted.pb"/>
   <File Type="OPT-METHODOLOGY-DRC" Name="BlockDesign_wrapper_methodology_drc_opted.rpt"/>
   <File Type="OPT-HWDEF" Name="BlockDesign_wrapper.hwdef"/>
   <File Type="OPT-TIMING" Name="BlockDesign_wrapper_timing_summary_opted.rpt"/>
-  <File Type="ROUTE-PWR-SUM" Name="BlockDesign_wrapper_power_summary_routed.pb"/>
   <File Type="OPT-RQA-PB" Name="BlockDesign_wrapper_rqa_opted.pb"/>
   <File Type="PWROPT-DCP" Name="BlockDesign_wrapper_pwropt.dcp"/>
   <File Type="PWROPT-DRC" Name="BlockDesign_wrapper_drc_pwropted.rpt"/>
-  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="BlockDesign_wrapper.nts"/>
   <File Type="PWROPT-TIMING" Name="BlockDesign_wrapper_timing_summary_pwropted.rpt"/>
   <File Type="PLACE-DCP" Name="BlockDesign_wrapper_placed.dcp"/>
   <File Type="PLACE-IO" Name="BlockDesign_wrapper_io_placed.rpt"/>
@@ -29,33 +21,39 @@
   <File Type="PLACE-UTIL-PB" Name="BlockDesign_wrapper_utilization_placed.pb"/>
   <File Type="PLACE-CTRL" Name="BlockDesign_wrapper_control_sets_placed.rpt"/>
   <File Type="PLACE-SIMILARITY" Name="BlockDesign_wrapper_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="BlockDesign_wrapper_incremental_reuse_pre_placed.rpt"/>
   <File Type="PLACE-TIMING" Name="BlockDesign_wrapper_timing_summary_placed.rpt"/>
-  <File Type="ROUTE-PWR-RPX" Name="BlockDesign_wrapper_power_routed.rpx"/>
   <File Type="PLACE-RQA-PB" Name="BlockDesign_wrapper_rqa_placed.pb"/>
   <File Type="POSTPLACE-PWROPT-DCP" Name="BlockDesign_wrapper_postplace_pwropt.dcp"/>
   <File Type="POSTPLACE-PWROPT-TIMING" Name="BlockDesign_wrapper_timing_summary_postplace_pwropted.rpt"/>
   <File Type="PHYSOPT-DCP" Name="BlockDesign_wrapper_physopt.dcp"/>
   <File Type="PHYSOPT-DRC" Name="BlockDesign_wrapper_drc_physopted.rpt"/>
   <File Type="PHYSOPT-TIMING" Name="BlockDesign_wrapper_timing_summary_physopted.rpt"/>
-  <File Type="ROUTE-UTIL" Name="BlockDesign_wrapper_utilization_routed.rpt"/>
   <File Type="ROUTE-ERROR-DCP" Name="BlockDesign_wrapper_routed_error.dcp"/>
   <File Type="ROUTE-DCP" Name="BlockDesign_wrapper_routed.dcp"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="BlockDesign_wrapper_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="BlockDesign_wrapper_routed_bb.dcp"/>
+  <File Type="ROUTE-UTIL" Name="BlockDesign_wrapper_utilization_routed.rpt"/>
   <File Type="ROUTE-UTIL-PB" Name="BlockDesign_wrapper_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="BlockDesign_wrapper_drc_routed.rpt"/>
   <File Type="ROUTE-DRC-PB" Name="BlockDesign_wrapper_drc_routed.pb"/>
   <File Type="ROUTE-DRC-RPX" Name="BlockDesign_wrapper_drc_routed.rpx"/>
   <File Type="ROUTE-METHODOLOGY-DRC" Name="BlockDesign_wrapper_methodology_drc_routed.rpt"/>
   <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="BlockDesign_wrapper_methodology_drc_routed.rpx"/>
   <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="BlockDesign_wrapper_methodology_drc_routed.pb"/>
   <File Type="ROUTE-PWR" Name="BlockDesign_wrapper_power_routed.rpt"/>
-  <File Type="ROUTE-RQS-PB" Name="BlockDesign_wrapper_rqs_routed.pb"/>
+  <File Type="ROUTE-PWR-SUM" Name="BlockDesign_wrapper_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="BlockDesign_wrapper_power_routed.rpx"/>
   <File Type="ROUTE-STATUS" Name="BlockDesign_wrapper_route_status.rpt"/>
   <File Type="ROUTE-STATUS-PB" Name="BlockDesign_wrapper_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="BlockDesign_wrapper_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="BlockDesign_wrapper_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="BlockDesign_wrapper_timing_summary_routed.rpx"/>
   <File Type="ROUTE-SIMILARITY" Name="BlockDesign_wrapper_incremental_reuse_routed.rpt"/>
   <File Type="ROUTE-CLK" Name="BlockDesign_wrapper_clock_utilization_routed.rpt"/>
   <File Type="ROUTE-BUS-SKEW" Name="BlockDesign_wrapper_bus_skew_routed.rpt"/>
   <File Type="ROUTE-BUS-SKEW-PB" Name="BlockDesign_wrapper_bus_skew_routed.pb"/>
   <File Type="ROUTE-BUS-SKEW-RPX" Name="BlockDesign_wrapper_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="BlockDesign_wrapper_rqs_routed.pb"/>
   <File Type="POSTROUTE-PHYSOPT-DCP" Name="BlockDesign_wrapper_postroute_physopt.dcp"/>
   <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="BlockDesign_wrapper_postroute_physopt_bb.dcp"/>
   <File Type="POSTROUTE-PHYSOPT-TIMING" Name="BlockDesign_wrapper_timing_summary_postroute_physopted.rpt"/>
@@ -64,6 +62,7 @@
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="BlockDesign_wrapper_bus_skew_postroute_physopted.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="BlockDesign_wrapper_bus_skew_postroute_physopted.pb"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="BlockDesign_wrapper_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="BlockDesign_wrapper.nts"/>
   <File Type="NOC_SOLUTION_FILE" Name="BlockDesign_wrapper.ncr"/>
   <File Type="BG-BIT" Name="BlockDesign_wrapper.bit"/>
   <File Type="BG-XML" Name="BlockDesign_wrapper.xml"/>
@@ -201,9 +200,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
-      <Desc>Default settings for Implementation.</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
     <Step Id="init_design"/>
     <Step Id="opt_design"/>
     <Step Id="power_opt_design"/>
@@ -217,8 +214,8 @@
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_rx_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_axi_fifo_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_tx_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_clk_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_ddr4_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="BlockDesign_uart_clk_gen_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_microblaze_riscv_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_rst_clk_wiz_100M_0"/>
   <BlockFileSet Type="BlockSrcs" Name="BlockDesign_axi_ddr_fanout_0"/>

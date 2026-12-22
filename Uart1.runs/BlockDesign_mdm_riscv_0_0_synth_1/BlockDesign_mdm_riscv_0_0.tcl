@@ -56,15 +56,11 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "BlockDesign_mdm_riscv_0_0_synth_1" START { ROLLUP_AUTO }
-set_param power.BramSDPPropagationFix 1
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
-set_param power.enableUnconnectedCarry8PinPower 1
-set_param power.enableCarry8RouteBelPower 1
-set_param power.enableLutRouteBelPower 1
-set_msg_config  -id {[BD 41-1306]}  -suppress 
+set_msg_config -id {HDL-1065} -limit 10000
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
+set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 

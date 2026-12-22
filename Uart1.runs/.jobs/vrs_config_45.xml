@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="BlockDesign_axi_ddr_fanout_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_axi_fifo_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_fifo_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_ddr4_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_ddr4_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_mdm_riscv_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_mdm_riscv_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_microblaze_riscv_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_microblaze_riscv_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_rst_clk_wiz_100M_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_rst_clk_wiz_100M_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_uart_clk_gen_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_uart_clk_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_uart_rx_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_uart_rx_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="BlockDesign_uart_tx_0_0_synth_1" LaunchDir="C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_uart_tx_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+		<Parameter Name="general.usePosixSpawnForFork" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

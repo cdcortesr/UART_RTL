@@ -97,9 +97,10 @@ proc step_failed { step } {
 OPTRACE "impl_2" END { }
 }
 
-set_msg_config  -id {[BD 41-1306]}  -suppress 
+set_msg_config -id {HDL-1065} -limit 10000
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
+set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 5-699]}  -suppress 
 set_msg_config  -id {[BD 41-1306]}  -suppress 
 set_msg_config  -id {[BD 41-1271]}  -suppress 
@@ -120,19 +121,41 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param power.BramSDPPropagationFix 1
   set_param general.usePosixSpawnForFork 1
   set_param chipscope.maxJobs 3
-  set_param power.enableUnconnectedCarry8PinPower 1
-  set_param power.enableCarry8RouteBelPower 1
-  set_param power.enableLutRouteBelPower 1
   set_param runs.launchOptions { -jobs 7  }
-  reset_param project.defaultXPMLibraries 
-  open_checkpoint C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/impl_2/BlockDesign_wrapper.dcp
+OPTRACE "create in-memory project" START { }
+  create_project -in_memory -part xcsu45p-sbvd529-1-e
+  set_property design_mode GateLvl [current_fileset]
+  set_param project.singleFileAddWarning.threshold 0
+OPTRACE "create in-memory project" END { }
+OPTRACE "set parameters" START { }
   set_property parent.project_path C:/Users/christian.rivera/Documents/Uart1/Uart1.xpr [current_project]
   set_property ip_output_repo C:/Users/christian.rivera/Documents/Uart1/Uart1.cache/ip [current_project]
   set_property ip_cache_permissions disable [current_project]
   set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
+OPTRACE "set parameters" END { }
+OPTRACE "add files" START { }
+  add_files -quiet C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/synth_1_copy_1/BlockDesign_wrapper.dcp
+  set_msg_config -source 4 -id {BD 41-1661} -limit 0
+  set_param project.isImplRun true
+  add_files C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/sources_1/bd/BlockDesign/BlockDesign.bd
+  set_param project.isImplRun false
+OPTRACE "read constraints: implementation" START { }
+  read_xdc C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/constrs_1/imports/BlockDesign_wrapper_debug.xdc
+  set_property processing_order EARLY [get_files C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/constrs_1/imports/BlockDesign_wrapper_debug.xdc]
+  read_xdc C:/Users/christian.rivera/Documents/Uart1/Uart1.srcs/constrs_1/new/BlockDesign_wrapper.xdc
+OPTRACE "read constraints: implementation" END { }
+OPTRACE "read constraints: implementation_pre" START { }
+OPTRACE "read constraints: implementation_pre" END { }
+OPTRACE "add files" END { }
+OPTRACE "link_design" START { }
+  set_param project.isImplRun true
+  link_design -top BlockDesign_wrapper -part xcsu45p-sbvd529-1-e 
+OPTRACE "link_design" END { }
+  set_param project.isImplRun false
+OPTRACE "gray box cells" START { }
+OPTRACE "gray box cells" END { }
 OPTRACE "init_design_reports" START { REPORT }
 OPTRACE "init_design_reports" END { }
 OPTRACE "init_design_write_hwdef" START { }

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date         : Mon Dec 21 15:39:25 2026
+| Date         : Tue Dec 22 15:32:13 2026
 | Host         : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
 | Command      : report_drc -file BlockDesign_wrapper_drc_routed.rpt -pb BlockDesign_wrapper_drc_routed.pb -rpx BlockDesign_wrapper_drc_routed.rpx
 | Design       : BlockDesign_wrapper
@@ -20,40 +20,34 @@ Table of Contents
 1. REPORT SUMMARY
 -----------------
             Netlist: netlist
-          Floorplan: checkpoint_BlockDesign_wrapper
+          Floorplan: design_1
       Design limits: <entire design considered>
            Ruledeck: default
              Max checks: <unlimited>
-             Checks found: 8
-+-----------+------------------+----------------------------+--------+
-| Rule      | Severity         | Description                | Checks |
-+-----------+------------------+----------------------------+--------+
-| UCIO-1    | Critical Warning | Unconstrained Logical Port | 1      |
-| PDCN-1569 | Warning          | LUT equation term check    | 3      |
-| REQP-1877 | Warning          | BUFGCE_has_no_loads        | 3      |
-| RTSTAT-10 | Warning          | No routable loads          | 1      |
-+-----------+------------------+----------------------------+--------+
+             Checks found: 7
++-----------+----------+-------------------------+--------+
+| Rule      | Severity | Description             | Checks |
++-----------+----------+-------------------------+--------+
+| PDCN-1569 | Warning  | LUT equation term check | 3      |
+| REQP-1877 | Warning  | BUFGCE_has_no_loads     | 3      |
+| RTSTAT-10 | Warning  | No routable loads       | 1      |
++-----------+----------+-------------------------+--------+
 
 2. REPORT DETAILS
 -----------------
-UCIO-1#1 Critical Warning
-Unconstrained Logical Port  
-3 out of 44 logical ports have no user assigned specific location constraint (LOC). This may cause I/O contention or incompatibility with the board power or connectivity affecting performance, signal integrity or in extreme cases cause damage to the device or the components to which it is connected. To correct this violation, specify all pin locations. This design will fail to generate a bitstream unless all logical ports have a user specified site LOC constraint defined.  To allow bitstream creation with unspecified pin locations (not recommended), use this command: set_property SEVERITY {Warning} [get_drc_checks UCIO-1].  NOTE: When using the Vivado Runs infrastructure (e.g. launch_runs Tcl command), add this command to a .tcl file and add that file as a pre-hook for write_bitstream step for the implementation run.  Problem ports: ext_reset_in_0, rx_serial_p_0, tx_serial_p_0.
-Related violations: <none>
-
 PDCN-1569#1 Warning
 LUT equation term check  
-Used physical LUT pin 'A1' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I0) in site SLICE_X25Y25 is not included in the LUT equation: 'O5=(A2*A4)+(A2*(~A4)*(~A3))+((~A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Used physical LUT pin 'A3' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I0) in site SLICE_X29Y37 is not included in the LUT equation: 'O5=(A4*A1)+(A4*(~A1)*(~A2))+((~A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
 Related violations: <none>
 
 PDCN-1569#2 Warning
 LUT equation term check  
-Used physical LUT pin 'A4' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1/I0) in site SLICE_X25Y34 is not included in the LUT equation: 'O6=(A6+~A6)*((A5))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Used physical LUT pin 'A5' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I1) in site SLICE_X29Y37 is not included in the LUT equation: 'O5=(A4*A1)+(A4*(~A1)*(~A2))+((~A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
 Related violations: <none>
 
 PDCN-1569#3 Warning
 LUT equation term check  
-Used physical LUT pin 'A5' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I1) in site SLICE_X25Y25 is not included in the LUT equation: 'O5=(A2*A4)+(A2*(~A4)*(~A3))+((~A2))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Used physical LUT pin 'A5' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1/I0) in site SLICE_X29Y44 is not included in the LUT equation: 'O6=(A6+~A6)*((A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
 Related violations: <none>
 
 REQP-1877#1 Warning
@@ -73,22 +67,22 @@ Related violations: <none>
 
 RTSTAT-10#1 Warning
 No routable loads  
-247 net(s) have no routable loads. The problem bus(es) and/or net(s) are BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[0],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[1],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[2],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[3],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[40],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[41],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[42],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[47],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[48],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[49],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/ar_reg/m_vector_i_reg[1144]_0[50],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/aw_reg/m_vector_i_reg[1144]_0[0],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/aw_reg/m_vector_i_reg[1144]_0[1],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/aw_reg/m_vector_i_reg[1144]_0[2],
-BlockDesign_i/axi_ddr_fanout/inst/m00_exit_pipeline/m00_exit/inst/aw_reg/m_vector_i_reg[1144]_0[3]
- (the first 15 of 218 listed).
+234 net(s) have no routable loads. The problem bus(es) and/or net(s) are BlockDesign_i/ddr4_0/inst/div_clk_rst_r1,
+BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/addn_ui_clkout2,
+BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/addn_ui_clkout3,
+BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/addn_ui_clkout4,
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_riu/LMB_CE_riu,
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_riu/LMB_UE_riu,
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[1],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[2],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[3],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[4],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[5],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[6],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/cal_RESET_n_reg[7]_0[7],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/ch1_mcal_clb2phy_fifo_rden_reg[12]_0[12:0],
+BlockDesign_i/ddr4_0/inst/u_ddr4_mem_intfc/u_ddr_cal_top/mcal_PAR_dly_reg[0][7]_0[7:0]
+ (the first 15 of 141 listed).
 Related violations: <none>
 
 

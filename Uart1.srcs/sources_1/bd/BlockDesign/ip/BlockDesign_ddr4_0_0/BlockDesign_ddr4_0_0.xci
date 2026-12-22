@@ -52,14 +52,14 @@
         "C0.DDR4_BurstType": [ { "value": "Sequential", "resolve_type": "user", "usage": "all" } ],
         "C0.DDR4_OutputDriverImpedenceControl": [ { "value": "RZQ/7", "resolve_type": "user", "usage": "all" } ],
         "C0.DDR4_OnDieTermination": [ { "value": "RZQ/6", "resolve_type": "user", "usage": "all" } ],
-        "C0.DDR4_CasLatency": [ { "value": "13", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "C0.DDR4_CasWriteLatency": [ { "value": "10", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C0.DDR4_CasLatency": [ { "value": "13", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C0.DDR4_CasWriteLatency": [ { "value": "10", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_ChipSelect": [ { "value": "true", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "C0.DDR4_isCKEShared": [ { "value": "false", "resolve_type": "user", "format": "bool", "usage": "all" } ],
         "C0.DDR4_AxiDataWidth": [ { "value": "64", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_AxiArbitrationScheme": [ { "value": "RD_PRI_REG", "resolve_type": "user", "usage": "all" } ],
         "C0.DDR4_AxiNarrowBurst": [ { "value": "false", "value_src": "propagated", "value_permission": "bd_and_user", "resolve_type": "user", "format": "bool", "usage": "all" } ],
-        "C0.DDR4_AxiAddressWidth": [ { "value": "30", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "C0.DDR4_AxiAddressWidth": [ { "value": "30", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_AxiIDWidth": [ { "value": "1", "value_src": "propagated", "value_permission": "bd_and_user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_Capacity": [ { "value": "512", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "C0.DDR4_Mem_Add_Map": [ { "value": "ROW_COLUMN_BANK", "resolve_type": "user", "usage": "all" } ],
@@ -255,7 +255,7 @@
         "CAL_INPUT_CLK_PERIOD": [ { "value": "9997", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_CLKIN_PERIOD": [ { "value": "9997", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_HR_MIN_FREQ": [ { "value": "0", "resolve_type": "generated", "usage": "all" } ],
-        "C0.DDR4_DCI_CASCADE_CUTOFF": [ { "value": "1071", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C0.DDR4_DCI_CASCADE_CUTOFF": [ { "value": "938", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_IS_FASTER_SPEED_RAM": [ { "value": "No", "resolve_type": "generated", "usage": "all" } ],
         "C0.DDR4_AXI_ID_WIDTH": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C0.DDR4_AXI_ADDR_WIDTH": [ { "value": "30", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -293,12 +293,12 @@
         "ARCHITECTURE": [ { "value": "spartanuplus", "resolve_type": "generated", "usage": "all" } ],
         "BASE_BOARD_PART": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "BOARD_CONNECTIONS": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
-        "DEVICE": [ { "value": "xcsu25p", "resolve_type": "generated", "usage": "all" } ],
-        "PACKAGE": [ { "value": "cmva361", "resolve_type": "generated", "usage": "all" } ],
+        "DEVICE": [ { "value": "xcsu45p", "resolve_type": "generated", "usage": "all" } ],
+        "PACKAGE": [ { "value": "sbvd529", "resolve_type": "generated", "usage": "all" } ],
         "PREFHDL": [ { "value": "VERILOG", "resolve_type": "generated", "usage": "all" } ],
         "SILICON_REVISION": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "SIMULATOR_LANGUAGE": [ { "value": "MIXED", "resolve_type": "generated", "usage": "all" } ],
-        "SPEEDGRADE": [ { "value": "-2", "resolve_type": "generated", "usage": "all" } ],
+        "SPEEDGRADE": [ { "value": "-1", "resolve_type": "generated", "usage": "all" } ],
         "STATIC_POWER": [ { "value": "", "resolve_type": "generated", "usage": "all" } ],
         "TEMPERATURE_GRADE": [ { "value": "E", "resolve_type": "generated", "usage": "all" } ]
       },
@@ -461,7 +461,7 @@
             "NUM_READ_OUTSTANDING": [ { "value": "1", "value_src": "user_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "NUM_WRITE_OUTSTANDING": [ { "value": "1", "value_src": "user_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "MAX_BURST_LENGTH": [ { "value": "1", "value_src": "user_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
-            "PHASE": [ { "value": "0.00", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
+            "PHASE": [ { "value": "0.00", "value_src": "constant", "value_permission": "bd", "resolve_type": "generated", "format": "float", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "CLK_DOMAIN": [ { "value": "BlockDesign_ddr4_0_0_c0_ddr4_ui_clk", "value_permission": "bd", "resolve_type": "generated", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "NUM_READ_THREADS": [ { "value": "1", "value_src": "user_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
             "NUM_WRITE_THREADS": [ { "value": "1", "value_src": "user_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "simulation.tlm", "is_ips_inferred": true, "is_static_object": false } ],
@@ -615,5 +615,5 @@
       }
     }
   },
-  "checksum": "246e6cf3"
+  "checksum": "844d1999"
 }

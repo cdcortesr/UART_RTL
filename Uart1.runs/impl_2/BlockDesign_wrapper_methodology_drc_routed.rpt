@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
-| Date         : Mon Dec 21 15:39:39 2026
+| Date         : Tue Dec 22 15:32:19 2026
 | Host         : L-IRQCRIVERA1 running 64-bit major release  (build 9200)
 | Command      : report_methodology -file BlockDesign_wrapper_methodology_drc_routed.rpt -pb BlockDesign_wrapper_methodology_drc_routed.pb -rpx BlockDesign_wrapper_methodology_drc_routed.rpx
 | Design       : BlockDesign_wrapper
@@ -20,7 +20,7 @@ Table of Contents
 1. REPORT SUMMARY
 -----------------
             Netlist: netlist
-          Floorplan: checkpoint_BlockDesign_wrapper
+          Floorplan: design_1
       Design limits: <entire design considered>
              Max checks: <unlimited>
              Checks found: 17
@@ -137,7 +137,7 @@ Related violations: <none>
 
 ULMTCS-1#1 Warning
 Control Sets use limits recommend reduction  
-This design uses 756 control sets (vs. available limit of 7920, determined by 1 control set per CLB). This exceeds the control set use guideline of 7.5 percent. This is at a level where reduction is RECOMMENDED (see UG949). Use report_control_sets to get more details.
+This design uses 675 control sets (vs. available limit of 7920, determined by 1 control set per CLB). This exceeds the control set use guideline of 7.5 percent. This is at a level where reduction is RECOMMENDED (see UG949). Use report_control_sets to get more details.
 Related violations: <none>
 
 

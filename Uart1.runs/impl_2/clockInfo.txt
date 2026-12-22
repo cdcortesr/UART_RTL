@@ -1,8 +1,8 @@
 -------------------------------------
 | Tool Version : Vivado v.2026.2
-| Date         : Mon Dec 21 15:35:19 2026
+| Date         : Tue Dec 22 15:28:20 2026
 | Host         : L-IRQCRIVERA1
-| Design       : checkpoint_BlockDesign_wrapper
+| Design       : design_1
 | Device       : xcsu45p-sbvd529-1-E-
 -------------------------------------
 
@@ -49,13 +49,13 @@ Clock 4: BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/dbg_clk
 
 Clock 5: dbg_hub/inst/BSCANID.u_xsdbm_id/itck_i
 	Clock source type: BUFGCE
-	Clock source region: X0Y1
-	initial rect X0Y0:X1Y1
+	Clock source region: X1Y1
+	initial rect X1Y0:X1Y1
 
 Clock 6: BlockDesign_i/mdm_riscv_0/U0/MDM_Core_I1/JTAG_CONTROL_I/Test_Access_Port.BUFG_DRCK/Using_FPGA.Native_0
 	Clock source type: BUFG_CTRL
-	Clock source region: X1Y1
-	initial rect X1Y0:X1Y1
+	Clock source region: X0Y1
+	initial rect X0Y0:X1Y1
 
 Clock 7: BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/tck_BUFGCE
 	Clock source type: BUFGCE
@@ -64,8 +64,8 @@ Clock 7: BlockDesign_i/mdm_riscv_0/U0/Use_E2.BSCAN_I/tck_BUFGCE
 
 Clock 8: BlockDesign_i/mdm_riscv_0/U0/Use_JTAG_BSCAN.BUFG_JTAG_TCK/Use_JTAG_BSCAN.tck_int
 	Clock source type: BUFG_CTRL
-	Clock source region: X1Y1
-	initial rect X1Y0:X1Y1
+	Clock source region: X0Y1
+	initial rect X0Y0:X1Y1
 
 Clock 9: BlockDesign_i/ddr4_0/inst/u_ddr4_infrastructure/sys_clk_in_bufg
 	Clock source type: BUFGCE
@@ -90,9 +90,9 @@ Clock Routing Resource Usage After Distribution
 ***********************************************
 
    Used VDs:
-     6  3
-     6  4
+     7  2
+     7  3
    Used HDs:
-     6  6
-     6  7
+     7  7
+     7  8
 

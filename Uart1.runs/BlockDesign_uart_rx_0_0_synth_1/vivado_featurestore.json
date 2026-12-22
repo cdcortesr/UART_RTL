@@ -34,8 +34,8 @@
     "hierTop.l1_instr_cache": "",
     "hierTop.bogo_mips": 0.0,
     "hierTop.total_physical_memory": 18446744073127280640,
-    "hierTop.total_swap_memory": 1280532480,
-    "hierTop.total_virtual_memory": 698261504,
+    "hierTop.total_swap_memory": 1073741824,
+    "hierTop.total_virtual_memory": 491470848,
     "hierTop.l2_cache": "",
     "hierTop.num_pblocks": 0,
     "hierTop.write_featurestore": 0

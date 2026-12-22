@@ -4,8 +4,8 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
 # IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
 # SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
-# Start of session at: Mon Dec 21 15:23:33 2026
-# Process ID         : 6592
+# Start of session at: Tue Dec 22 15:18:13 2026
+# Process ID         : 20152
 # Current directory  : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1
 # Command line       : vivado.exe -log BlockDesign_axi_ddr_fanout_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source BlockDesign_axi_ddr_fanout_0.tcl
 # Log file           : C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/BlockDesign_axi_ddr_fanout_0.vds
@@ -18,9 +18,9 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # CPU Physical cores : 12
 # CPU Logical cores  : 14
 # Host memory        : 33777 MB
-# Swap memory        : 22755 MB
-# Total Virtual      : 56532 MB
-# Available Virtual  : 9131 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 52031 MB
+# Available Virtual  : 18998 MB
 #-----------------------------------------------------------
 Sourcing tcl script 'C:/Users/christian.rivera/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
 source BlockDesign_axi_ddr_fanout_0.tcl -notrace
@@ -37,21 +37,19 @@ WARNING: [Common 17-1361] You have specified a new message control rule that is 
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 5-699]}  -suppress '. The existing rule will be replaced.
-create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:12 . Memory (MB): peak = 588.906 ; gain = 302.531
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 589.969 ; gain = 303.652
 Command: synth_design -top BlockDesign_axi_ddr_fanout_0 -part xcsu45p-sbvd529-1-e -incremental_mode off -mode out_of_context
 Starting synth_design
-INFO: [IP_Flow 19-2162] IP 'BlockDesign_axi_ddr_fanout_0' is locked:
-* Current project part 'xcsu45p-sbvd529-1-e' and the part 'xcsu25p-cmva361-2-e' used to customize the IP 'BlockDesign_axi_ddr_fanout_0' do not match. * IP 'BlockDesign_axi_ddr_fanout_0' contains one or more locked subcores.
 Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
 INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xcsu45p'
 INFO: [Device 21-403] Loading part xcsu45p-sbvd529-1-e
-INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1064.516 ; gain = 370.105 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1041.047 ; gain = 368.145 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 38292
+INFO: [Synth 8-7075] Helper process launched with PID 668
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1651.629 ; gain = 587.113
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1629.445 ; gain = 588.398
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'BlockDesign_axi_ddr_fanout_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/synth/BlockDesign_axi_ddr_fanout_0.v:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:10]
@@ -149,36 +147,14 @@ INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00e_0' (0#1) [c:/Users/c
 INFO: [Synth 8-6155] done synthesizing module 'm00_exit_pipeline_imp_1IPXG9Z' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:1220]
 INFO: [Synth 8-6157] synthesizing module 'm00_nodes_imp_15CEOP7' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:1518]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00arn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_19/synth/bd_1f1c_m00arn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00arn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_19/synth/bd_1f1c_m00arn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00awn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_21/synth/bd_1f1c_m00awn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00awn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_21/synth/bd_1f1c_m00awn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00bn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_23/synth/bd_1f1c_m00bn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized0' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized0' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized0' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized0' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized1' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized1' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized1' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized1' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00bn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_23/synth/bd_1f1c_m00bn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00rn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_20/synth/bd_1f1c_m00rn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized2' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized2' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized2' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized2' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00rn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_20/synth/bd_1f1c_m00rn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00wn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_22/synth/bd_1f1c_m00wn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized3' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized3' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized3' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized3' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m00wn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_22/synth/bd_1f1c_m00wn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 'm00_nodes_imp_15CEOP7' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:1518]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m00s2a_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_18/synth/bd_1f1c_m00s2a_0.sv:53]
@@ -189,38 +165,38 @@ INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01e_0' (0#1) [c:/Users/c
 INFO: [Synth 8-6155] done synthesizing module 'm01_exit_pipeline_imp_1MAUNON' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:1760]
 INFO: [Synth 8-6157] synthesizing module 'm01_nodes_imp_28FX8D' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2002]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01arn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_26/synth/bd_1f1c_m01arn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized4' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized4' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized4' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized4' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized5' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized5' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized5' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized5' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized0' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized0' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized0' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized0' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01arn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_26/synth/bd_1f1c_m01arn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01awn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_28/synth/bd_1f1c_m01awn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01awn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_28/synth/bd_1f1c_m01awn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01bn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_30/synth/bd_1f1c_m01bn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized6' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized6' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized6' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized6' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized7' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized7' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized1' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized1' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized1' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized1' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized2' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized2' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized2' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized2' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01bn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_30/synth/bd_1f1c_m01bn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01rn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_27/synth/bd_1f1c_m01rn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized8' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized8' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized8' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized8' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized3' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized3' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized3' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized3' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01rn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_27/synth/bd_1f1c_m01rn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01wn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_29/synth/bd_1f1c_m01wn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized9' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized9' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized9' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized9' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized4' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized4' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized4' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized4' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_m01wn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_29/synth/bd_1f1c_m01wn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 'm01_nodes_imp_28FX8D' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2002]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_m01s2a_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_25/synth/bd_1f1c_m01s2a_0.sv:53]
@@ -240,34 +216,34 @@ WARNING: [Synth 8-7023] instance 's00_transaction_regulator' of module 'bd_1f1c_
 INFO: [Synth 8-6155] done synthesizing module 's00_entry_pipeline_imp_JGES2S' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2244]
 INFO: [Synth 8-6157] synthesizing module 's00_nodes_imp_N7LNEM' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2726]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_sarn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_13/synth/bd_1f1c_sarn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized10' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized10' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized10' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized10' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized11' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized11' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized11' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized11' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized5' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized5' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized5' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized5' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized6' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized6' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized6' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized6' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_sarn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_13/synth/bd_1f1c_sarn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_sawn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_15/synth/bd_1f1c_sawn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_sawn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_15/synth/bd_1f1c_sawn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_sbn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_17/synth/bd_1f1c_sbn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized12' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized12' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized12' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized12' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized7' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized7' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_sbn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_17/synth/bd_1f1c_sbn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_srn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_14/synth/bd_1f1c_srn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized13' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized13' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized13' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized13' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized8' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized8' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized8' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized8' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_srn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_14/synth/bd_1f1c_srn_0.sv:53]
 INFO: [Synth 8-6157] synthesizing module 'bd_1f1c_swn_0' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_16/synth/bd_1f1c_swn_0.sv:53]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized14' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
-INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized14' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized14' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized14' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized9' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized9' [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized9' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized9' (0#1) [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9023]
 INFO: [Synth 8-6155] done synthesizing module 'bd_1f1c_swn_0' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_16/synth/bd_1f1c_swn_0.sv:53]
 INFO: [Synth 8-6155] done synthesizing module 's00_nodes_imp_N7LNEM' (0#1) [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2726]
 INFO: [Synth 8-6157] synthesizing module 'switchboards_imp_FMHN6Y' [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2968]
@@ -287,265 +263,255 @@ INFO: [Synth 8-6155] done synthesizing module 'BlockDesign_axi_ddr_fanout_0' (0#
 WARNING: [Synth 8-3848] Net aresetn_out in module/entity clk_map_imp_H38SQK does not have driver. [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:1178]
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
-WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
 WARNING: [Synth 8-7129] Port aresetn in module switchboards_imp_FMHN6Y is either unconnected or has no load [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/synth/bd_1f1c.v:2968]
-WARNING: [Synth 8-7129] Port sleep in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port rsta in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port regcea in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port injectsbiterra in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port injectdbiterra in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port clkb in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port regceb in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port web[0] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[88] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[87] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[86] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[85] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[84] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[83] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[82] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[81] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[80] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[79] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[78] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[77] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[76] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[75] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[74] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[73] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[72] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[71] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[70] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[69] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[68] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[67] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[66] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[65] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[64] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[63] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[62] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[61] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[60] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[59] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[58] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[57] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[56] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[55] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[54] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[53] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[52] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[51] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[50] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[49] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[48] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[47] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[46] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[45] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[44] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[43] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[42] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[41] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[40] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[39] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[38] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[37] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[36] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[35] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[34] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[33] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[32] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[31] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[30] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[29] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[28] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[27] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[26] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[25] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[24] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[23] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[22] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[21] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[20] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[19] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[18] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[17] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[16] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[15] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[14] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[13] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[12] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[11] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[10] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[9] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[8] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[7] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[6] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[5] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[4] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[3] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[2] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[1] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port dinb[0] in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port injectsbiterrb in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
-WARNING: [Synth 8-7129] Port injectdbiterrb in module xpm_memory_base__parameterized14 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port sleep in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port rsta in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port regcea in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port injectsbiterra in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port injectdbiterra in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port clkb in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port regceb in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port web[0] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[88] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[87] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[86] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[85] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[84] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[83] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[82] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[81] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[80] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[79] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[78] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[77] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[76] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[75] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[74] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[73] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[72] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[71] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[70] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[69] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[68] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[67] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[66] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[65] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[64] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[63] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[62] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[61] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[60] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[59] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[58] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[57] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[56] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[55] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[54] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[53] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[52] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[51] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[50] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[49] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[48] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[47] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[46] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[45] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[44] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[43] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[42] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[41] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[40] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[39] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[38] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[37] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[36] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[35] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[34] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[33] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[32] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[31] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[30] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[29] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[28] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[27] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[26] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[25] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[24] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[23] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[22] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[21] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[20] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[19] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[18] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[17] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[16] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[15] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[14] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[13] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[12] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[11] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[10] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[9] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[8] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[7] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[6] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[5] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[4] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[3] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[2] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[1] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port dinb[0] in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port injectsbiterrb in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+WARNING: [Synth 8-7129] Port injectdbiterrb in module xpm_memory_base__parameterized9 is either unconnected or has no load [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1986.449 ; gain = 921.934
+Finished RTL Elaboration : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 1956.711 ; gain = 915.664
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1986.449 ; gain = 921.934
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:27 . Memory (MB): peak = 1956.711 ; gain = 915.664
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1986.449 ; gain = 921.934
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:27 . Memory (MB): peak = 1956.711 ; gain = 915.664
 ---------------------------------------------------------------------------------
-INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 2019.352 ; gain = 954.836 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2019.352 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 2019.352 ; gain = 954.836 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2019.352 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2019.352 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:34 ; elapsed = 00:00:39 . Memory (MB): peak = 1975.301 ; gain = 934.254 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1975.301 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:34 ; elapsed = 00:00:39 . Memory (MB): peak = 1975.301 ; gain = 934.254 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1975.301 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1975.301 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
-Netlist sorting complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.931 . Memory (MB): peak = 2035.336 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.974 . Memory (MB): peak = 1992.398 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.156 . Memory (MB): peak = 2048.160 ; gain = 12.824 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.957 . Memory (MB): peak = 2048.160 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2051.141 ; gain = 15.805 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:37 ; elapsed = 00:00:41 . Memory (MB): peak = 2051.141 ; gain = 1356.730 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2051.141 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.490 . Memory (MB): peak = 2061.594 ; gain = 10.453 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.164 . Memory (MB): peak = 2002.422 ; gain = 10.023 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.857 . Memory (MB): peak = 2002.422 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2012.180 ; gain = 19.781 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:40 ; elapsed = 00:00:49 . Memory (MB): peak = 2012.180 ; gain = 1339.277 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2012.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.462 . Memory (MB): peak = 2041.406 ; gain = 29.227 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2072.387 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.130 . Memory (MB): peak = 2072.387 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2072.387 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2072.387 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2077.703 ; gain = 5.316 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2077.703 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.111 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2049.051 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 
 Processing XDC Constraints
 Initializing timing engine
 Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc] for cell 'inst'
-create_clock: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2294.242 ; gain = 62.695
+create_clock: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2251.863 ; gain = 64.797
 Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc] for cell 'inst'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2294.242 ; gain = 62.695 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/ooc.xdc complete. Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2251.863 ; gain = 64.797 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc] for cell 'inst/clk_map/psr0/U0'
 Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc] for cell 'inst/clk_map/psr0/U0'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2294.242 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_1/bd_1f1c_psr0_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2251.863 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc] for cell 'inst/clk_map/psr_aclk/U0'
 Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc] for cell 'inst/clk_map/psr_aclk/U0'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2294.242 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_2/bd_1f1c_psr_aclk_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2251.863 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc] for cell 'inst/clk_map/psr_aclk1/U0'
 Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc] for cell 'inst/clk_map/psr_aclk1/U0'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2294.242 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/bd_0/ip/ip_3/bd_1f1c_psr_aclk1_0_board.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2251.863 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc] for cell 'inst'
 Finished Parsing XDC File [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc] for cell 'inst'
-INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2294.242 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2251.863 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/christian.rivera/Documents/Uart1/Uart1.gen/sources_1/bd/BlockDesign/ip/BlockDesign_axi_ddr_fanout_0/smartconnect.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.094 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2314.613 ; gain = 83.066 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2263.930 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2264.711 ; gain = 77.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/dont_touch.xdc]
 Finished Parsing XDC File [C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/dont_touch.xdc]
-INFO: [Netlist 29-5289] Parse XDC File C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.157 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc].
-Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_async_rst.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.711 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.170 . Memory (MB): peak = 2264.715 ; gain = 0.004 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2314.613 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
-INFO: [Common 17-14] Message 'Netlist 29-5289' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/AMDDesignTools/2026.2/Vivado/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/BlockDesign_axi_ddr_fanout_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-INFO: [Project 1-1714] 82 XPM XDC files have been applied to the design.
+INFO: [Project 1-1714] 61 XPM XDC files have been applied to the design.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2264.715 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2265.762 ; gain = 1.051 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.058 . Memory (MB): peak = 2318.578 ; gain = 0.000
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2265.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:18 ; elapsed = 00:00:17 . Memory (MB): peak = 2265.762 ; gain = 216.711 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.825 . Memory (MB): peak = 2269.598 ; gain = 3.836 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.060 . Memory (MB): peak = 2269.598 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 3 instances were transformed.
   SRL16 => SRL16E: 3 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2340.453 ; gain = 0.000
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2291.477 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2291.477 ; gain = 0.000
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:01:03 ; elapsed = 00:01:05 . Memory (MB): peak = 2340.453 ; gain = 1275.938
+Finished Constraint Validation : Time (s): cpu = 00:01:10 ; elapsed = 00:01:15 . Memory (MB): peak = 2291.477 ; gain = 1250.430
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -553,22 +519,22 @@ Start Loading Part and Timing Information
 Loading part: xcsu45p-sbvd529-1-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:01:03 ; elapsed = 00:01:05 . Memory (MB): peak = 2340.453 ; gain = 1275.938
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:10 ; elapsed = 00:01:15 . Memory (MB): peak = 2291.477 ; gain = 1250.430
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:03 ; elapsed = 00:01:05 . Memory (MB): peak = 2340.453 ; gain = 1275.938
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:11 ; elapsed = 00:01:16 . Memory (MB): peak = 2291.477 ; gain = 1250.430
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
-INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
-INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
 INFO: [Synth 8-802] inferred FSM for state register 'w_state_reg' in module 'sc_exit_v1_0_20_axilite_conv'
 INFO: [Synth 8-802] inferred FSM for state register 'r_state_reg' in module 'sc_exit_v1_0_20_axilite_conv'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
 INFO: [Synth 8-802] inferred FSM for state register 'gen_endpoint.w_state_reg' in module 'sc_mmu_v1_0_17_top'
@@ -616,7 +582,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.w_state_reg' 
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.r_state_reg' using encoding 'sequential' in module 'sc_mmu_v1_0_17_top'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:08 ; elapsed = 00:01:12 . Memory (MB): peak = 2340.453 ; gain = 1275.938
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:15 ; elapsed = 00:01:22 . Memory (MB): peak = 2291.477 ; gain = 1250.430
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -636,53 +602,47 @@ Finished Part Resource Summary
 ---------------------------------------------------------------------------------
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_0/\m00_nodes/m00_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
-INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_0/\m00_nodes/m00_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\m00_nodes/m00_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_0/\m00_nodes/m00_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 18 to 1 
-INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_0/\m00_nodes/m00_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 107 to 90 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_0/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_0/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 157 to 139 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\m01_nodes/m01_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m01_nodes/m01_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 18 to 1 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_0/\m01_nodes/m01_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 18 to 1 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+INFO: [Synth 8-12589] Found 15 bits of RAM  (inst/i_1/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 107 to 92 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\s00_nodes/s00_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\s00_nodes/s00_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 15 bits of RAM  (inst/i_0/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 107 to 92 
-INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_0/\s00_nodes/s00_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
-INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_0/\s00_nodes/s00_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 23 to 5 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
 WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_0/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 23 to 5 
-WARNING: [Synth 8-13161] RAM (inst/i_0/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
-WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
-INFO: [Synth 8-12589] Found 15 bits of RAM  (inst/i_0/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 101 to 86 
-INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_0/\s00_nodes/s00_w_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+INFO: [Synth 8-12589] Found 15 bits of RAM  (inst/i_1/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 101 to 86 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\s00_nodes/s00_w_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:56 ; elapsed = 00:02:01 . Memory (MB): peak = 2340.453 ; gain = 1275.938
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:56 ; elapsed = 00:02:04 . Memory (MB): peak = 2291.477 ; gain = 1250.430
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:03 ; elapsed = 00:02:08 . Memory (MB): peak = 2466.707 ; gain = 1402.191
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:02 ; elapsed = 00:02:10 . Memory (MB): peak = 2432.621 ; gain = 1391.574
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:02:04 ; elapsed = 00:02:10 . Memory (MB): peak = 2519.949 ; gain = 1455.434
+Finished Timing Optimization : Time (s): cpu = 00:02:03 ; elapsed = 00:02:12 . Memory (MB): peak = 2480.957 ; gain = 1439.910
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:02:08 ; elapsed = 00:02:14 . Memory (MB): peak = 2541.695 ; gain = 1477.180
+Finished Technology Mapping : Time (s): cpu = 00:02:06 ; elapsed = 00:02:15 . Memory (MB): peak = 2501.633 ; gain = 1460.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -700,37 +660,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:02:12 ; elapsed = 00:02:19 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished IO Insertion : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:02:12 ; elapsed = 00:02:19 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:13 ; elapsed = 00:02:19 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:02:13 ; elapsed = 00:02:19 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:02:13 ; elapsed = 00:02:20 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:02:13 ; elapsed = 00:02:20 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -746,49 +706,56 @@ Report Cell Usage:
 +------+---------+------+
 |      |Cell     |Count |
 +------+---------+------+
-|1     |LUT1     |   229|
-|2     |LUT2     |   307|
-|3     |LUT3     |   899|
-|4     |LUT4     |   366|
-|5     |LUT5     |   462|
-|6     |LUT6     |   629|
-|7     |RAM32M   |     8|
-|8     |RAM32M16 |    58|
-|9     |RAM32X1D |     4|
+|1     |LUT1     |   173|
+|2     |LUT2     |   173|
+|3     |LUT3     |   391|
+|4     |LUT4     |   282|
+|5     |LUT5     |   348|
+|6     |LUT6     |   452|
+|7     |RAM32M   |     4|
+|8     |RAM32M16 |    32|
+|9     |RAM32X1D |     3|
 |10    |SRL16    |     3|
-|11    |SRL16E   |    33|
+|11    |SRL16E   |    16|
 |12    |FDCE     |   105|
-|13    |FDRE     |  3856|
-|14    |FDSE     |   196|
+|13    |FDRE     |  2166|
+|14    |FDSE     |   146|
 +------+---------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:02:13 ; elapsed = 00:02:20 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:11 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 14 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:01:20 ; elapsed = 00:01:46 . Memory (MB): peak = 2732.098 ; gain = 1313.578
-Synthesis Optimization Complete : Time (s): cpu = 00:02:14 ; elapsed = 00:02:20 . Memory (MB): peak = 2732.098 ; gain = 1667.582
+Synthesis finished with 0 errors, 0 critical warnings and 12 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:12 ; elapsed = 00:01:42 . Memory (MB): peak = 2697.828 ; gain = 1322.016
+Synthesis Optimization Complete : Time (s): cpu = 00:02:12 ; elapsed = 00:02:20 . Memory (MB): peak = 2697.828 ; gain = 1656.781
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.082 . Memory (MB): peak = 2732.098 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 73 Unisim elements for replacement
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2697.828 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Common 17-14] Message 'Netlist 29-5289' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2697.828 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 42 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2743.449 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2705.434 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 73 instances were transformed.
-  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 8 instances
-  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 58 instances
-  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+  A total of 42 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 32 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 3 instances
   SRL16 => SRL16E: 3 instances
 
-Synth Design complete | Checksum: 4459e015
+Synth Design complete | Checksum: 1d62e6ac
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
-340 Infos, 147 Warnings, 0 Critical Warnings and 0 Errors encountered.
+312 Infos, 144 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:02:22 ; elapsed = 00:02:30 . Memory (MB): peak = 2743.484 ; gain = 2049.074
-INFO: [Coretcl 2-1174] Renamed 450 cell refs.
+synth_design: Time (s): cpu = 00:02:19 ; elapsed = 00:02:32 . Memory (MB): peak = 2705.438 ; gain = 2032.566
+INFO: [Coretcl 2-1174] Renamed 339 cell refs.
 INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 2743.484 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2705.438 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/Users/christian.rivera/Documents/Uart1/Uart1.runs/BlockDesign_axi_ddr_fanout_0_synth_1/BlockDesign_axi_ddr_fanout_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file BlockDesign_axi_ddr_fanout_0_utilization_synth.rpt -pb BlockDesign_axi_ddr_fanout_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 15:26:37 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 22 15:21:17 2026...
